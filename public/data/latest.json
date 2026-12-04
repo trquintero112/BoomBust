@@ -18,7 +18,7 @@
     13
   ],
   "scoring": "PPR",
-  "generatedAt": "2026-12-04T08:02:08.687167+00:00",
+  "generatedAt": "2026-12-04T20:59:01.185278+00:00",
   "isDemo": false,
   "providers": [
     {
@@ -5920,39 +5920,6 @@
       "projectionBeforeMatchup": 26.96
     },
     {
-      "id": "6770",
-      "sleeperId": "6770",
-      "name": "Joe Burrow",
-      "team": "CIN",
-      "pos": "QB",
-      "opp": "@ CLE",
-      "injury": "Healthy",
-      "projection": 21.97,
-      "floor": 15.9,
-      "ceiling": 28.0,
-      "boom": 14,
-      "bust": 15,
-      "confidence": 95,
-      "trend": -0.63,
-      "flexEligible": false,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 21.97
-      },
-      "model": {
-        "projection": 25.853576253968253,
-        "weightedAverage": 26.571111111111108,
-        "recentAverage": 25.435,
-        "trend": -0.6269047619047585,
-        "standardDeviation": 6.883291882730032,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.85,
-      "projectionBeforeMatchup": 25.85
-    },
-    {
       "id": "9758",
       "sleeperId": "9758",
       "name": "C.J. Stroud",
@@ -5984,6 +5951,39 @@
       "projectionWeek": 13,
       "matchupModifier": 0.85,
       "projectionBeforeMatchup": 23.61
+    },
+    {
+      "id": "6770",
+      "sleeperId": "6770",
+      "name": "Joe Burrow",
+      "team": "CIN",
+      "pos": "QB",
+      "opp": "@ CLE",
+      "injury": "Questionable",
+      "projection": 18.68,
+      "floor": 12.6,
+      "ceiling": 24.7,
+      "boom": 17,
+      "bust": 19,
+      "confidence": 95,
+      "trend": -0.63,
+      "flexEligible": false,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 18.68
+      },
+      "model": {
+        "projection": 25.853576253968253,
+        "weightedAverage": 26.571111111111108,
+        "recentAverage": 25.435,
+        "trend": -0.6269047619047585,
+        "standardDeviation": 6.883291882730032,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.85,
+      "projectionBeforeMatchup": 21.98
     },
     {
       "id": "12522",
@@ -6745,39 +6745,6 @@
       "projectionBeforeMatchup": 10.12
     },
     {
-      "id": "11559",
-      "sleeperId": "11559",
-      "name": "Michael Penix Jr.",
-      "team": "ATL",
-      "pos": "QB",
-      "opp": "vs DET",
-      "injury": "Healthy",
-      "projection": 10.78,
-      "floor": 2.0,
-      "ceiling": 19.6,
-      "boom": 25,
-      "bust": 28,
-      "confidence": 95,
-      "trend": -1.23,
-      "flexEligible": false,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 10.78
-      },
-      "model": {
-        "projection": 9.905664476190477,
-        "weightedAverage": 11.218333333333334,
-        "recentAverage": 7.655,
-        "trend": -1.2335714285714263,
-        "standardDeviation": 7.750874144249796,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 1.0878,
-      "projectionBeforeMatchup": 9.91
-    },
-    {
       "id": "9230",
       "sleeperId": "9230",
       "name": "Tanner McKee",
@@ -6875,6 +6842,39 @@
       "projectionWeek": 13,
       "matchupModifier": 0.85,
       "projectionBeforeMatchup": 8.61
+    },
+    {
+      "id": "11559",
+      "sleeperId": "11559",
+      "name": "Michael Penix Jr.",
+      "team": "ATL",
+      "pos": "QB",
+      "opp": "vs DET",
+      "injury": "Questionable",
+      "projection": 9.16,
+      "floor": 0.4,
+      "ceiling": 18.0,
+      "boom": 25,
+      "bust": 28,
+      "confidence": 95,
+      "trend": -1.23,
+      "flexEligible": false,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 9.16
+      },
+      "model": {
+        "projection": 9.905664476190477,
+        "weightedAverage": 11.218333333333334,
+        "recentAverage": 7.655,
+        "trend": -1.2335714285714263,
+        "standardDeviation": 7.750874144249796,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 1.0878,
+      "projectionBeforeMatchup": 8.42
     },
     {
       "id": "12470",
@@ -7900,39 +7900,6 @@
       "projectionBeforeMatchup": 0.55
     },
     {
-      "id": "13272",
-      "sleeperId": "13272",
-      "name": "Carson Beck",
-      "team": "ARI",
-      "pos": "QB",
-      "opp": "vs PHI",
-      "injury": "Doubtful",
-      "projection": 0.26,
-      "floor": 0.0,
-      "ceiling": 3.2,
-      "boom": 25,
-      "bust": 51,
-      "confidence": 60,
-      "trend": 0.0,
-      "flexEligible": false,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 0.26
-      },
-      "model": {
-        "projection": 0.4149600000000003,
-        "weightedAverage": 0.42000000000000026,
-        "recentAverage": 0.42000000000000026,
-        "trend": 0.0,
-        "standardDeviation": 2.5,
-        "games": 1,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 1.1207,
-      "projectionBeforeMatchup": 0.23
-    },
-    {
       "id": "7538",
       "sleeperId": "7538",
       "name": "Zach Wilson",
@@ -8046,19 +8013,19 @@
       "id": "11065",
       "sleeperId": "11065",
       "name": "Adrian Martinez",
-      "team": "SEA",
+      "team": "FA",
       "pos": "QB",
-      "opp": "vs DAL",
-      "injury": "Healthy",
+      "opp": "",
+      "injury": "FREE AGENT",
       "projection": 0.0,
-      "floor": 0,
-      "ceiling": 2.6,
-      "boom": 25,
-      "bust": 52,
+      "floor": 0.0,
+      "ceiling": 0.0,
+      "boom": 0,
+      "bust": 100,
       "confidence": 60,
       "trend": 0.0,
       "flexEligible": false,
-      "probabilityMethod": "empirical_position_residuals",
+      "probabilityMethod": "inactive_player",
       "sources": {
         "customNflverseModel": 0.0
       },
@@ -8071,9 +8038,7 @@
         "games": 1,
         "method": "historical_position_model"
       },
-      "projectionWeek": 13,
-      "matchupModifier": 1.15,
-      "projectionBeforeMatchup": 0.0
+      "projectionWeek": 13
     },
     {
       "id": "12361",
@@ -9321,6 +9286,39 @@
       },
       "model": {},
       "projectionWeek": 13
+    },
+    {
+      "id": "13272",
+      "sleeperId": "13272",
+      "name": "Carson Beck",
+      "team": "ARI",
+      "pos": "QB",
+      "opp": "vs PHI",
+      "injury": "Out",
+      "projection": 0.0,
+      "floor": 0,
+      "ceiling": 2.6,
+      "boom": 25,
+      "bust": 52,
+      "confidence": 60,
+      "trend": 0.0,
+      "flexEligible": false,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {
+        "projection": 0.4149600000000003,
+        "weightedAverage": 0.42000000000000026,
+        "recentAverage": 0.42000000000000026,
+        "trend": 0.0,
+        "standardDeviation": 2.5,
+        "games": 1,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 1.1207,
+      "projectionBeforeMatchup": 0.0
     },
     {
       "id": "91",
@@ -19701,6 +19699,39 @@
       "projectionBeforeMatchup": 3.73
     },
     {
+      "id": "9511",
+      "sleeperId": "9511",
+      "name": "Keaton Mitchell",
+      "team": "LAC",
+      "pos": "RB",
+      "opp": "@ TB",
+      "injury": "Healthy",
+      "projection": 3.36,
+      "floor": 0.0,
+      "ceiling": 8.1,
+      "boom": 19,
+      "bust": 23,
+      "confidence": 95,
+      "trend": -1.53,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 3.36
+      },
+      "model": {
+        "projection": 3.6942111111111116,
+        "weightedAverage": 3.9972222222222222,
+        "recentAverage": 3.75,
+        "trend": -1.5345238095238072,
+        "standardDeviation": 4.9639953666376435,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.9115,
+      "projectionBeforeMatchup": 3.69
+    },
+    {
       "id": "6130",
       "sleeperId": "6130",
       "name": "Devin Singletary",
@@ -19866,39 +19897,6 @@
       "projectionBeforeMatchup": 3.37
     },
     {
-      "id": "11647",
-      "sleeperId": "11647",
-      "name": "Kimani Vidal",
-      "team": "LAC",
-      "pos": "RB",
-      "opp": "@ TB",
-      "injury": "Doubtful",
-      "projection": 2.96,
-      "floor": 0.0,
-      "ceiling": 6.0,
-      "boom": 19,
-      "bust": 25,
-      "confidence": 95,
-      "trend": -0.83,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 2.96
-      },
-      "model": {
-        "projection": 5.905744444444445,
-        "weightedAverage": 6.3388888888888895,
-        "recentAverage": 5.575,
-        "trend": -0.8345238095238083,
-        "standardDeviation": 3.2651569640677307,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.9115,
-      "projectionBeforeMatchup": 3.25
-    },
-    {
       "id": "11577",
       "sleeperId": "11577",
       "name": "Will Shipley",
@@ -19930,39 +19928,6 @@
       "projectionWeek": 13,
       "matchupModifier": 1.15,
       "projectionBeforeMatchup": 3.19
-    },
-    {
-      "id": "9511",
-      "sleeperId": "9511",
-      "name": "Keaton Mitchell",
-      "team": "LAC",
-      "pos": "RB",
-      "opp": "@ TB",
-      "injury": "Questionable",
-      "projection": 2.86,
-      "floor": 0.0,
-      "ceiling": 7.6,
-      "boom": 19,
-      "bust": 26,
-      "confidence": 95,
-      "trend": -1.53,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 2.86
-      },
-      "model": {
-        "projection": 3.6942111111111116,
-        "weightedAverage": 3.9972222222222222,
-        "recentAverage": 3.75,
-        "trend": -1.5345238095238072,
-        "standardDeviation": 4.9639953666376435,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.9115,
-      "projectionBeforeMatchup": 3.14
     },
     {
       "id": "13305",
@@ -20724,6 +20689,39 @@
       "projectionBeforeMatchup": 1.38
     },
     {
+      "id": "7204",
+      "sleeperId": "7204",
+      "name": "Reggie Gilliam",
+      "team": "NE",
+      "pos": "RB",
+      "opp": "vs BUF",
+      "injury": "Healthy",
+      "projection": 1.28,
+      "floor": 0.0,
+      "ceiling": 3.7,
+      "boom": 19,
+      "bust": 40,
+      "confidence": 95,
+      "trend": 0.25,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 1.28
+      },
+      "model": {
+        "projection": 1.3742555555555556,
+        "weightedAverage": 1.2611111111111113,
+        "recentAverage": 1.65,
+        "trend": 0.24523809523809517,
+        "standardDeviation": 2.5,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.9365,
+      "projectionBeforeMatchup": 1.37
+    },
+    {
       "id": "11575",
       "sleeperId": "11575",
       "name": "Ray Davis",
@@ -20755,39 +20753,6 @@
       "projectionWeek": 13,
       "matchupModifier": 1.0506,
       "projectionBeforeMatchup": 1.22
-    },
-    {
-      "id": "7204",
-      "sleeperId": "7204",
-      "name": "Reggie Gilliam",
-      "team": "NE",
-      "pos": "RB",
-      "opp": "vs BUF",
-      "injury": "Questionable",
-      "projection": 1.1,
-      "floor": 0.0,
-      "ceiling": 3.6,
-      "boom": 19,
-      "bust": 42,
-      "confidence": 95,
-      "trend": 0.25,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 1.1
-      },
-      "model": {
-        "projection": 1.3742555555555556,
-        "weightedAverage": 1.2611111111111113,
-        "recentAverage": 1.65,
-        "trend": 0.24523809523809517,
-        "standardDeviation": 2.5,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.9365,
-      "projectionBeforeMatchup": 1.17
     },
     {
       "id": "13405",
@@ -32152,6 +32117,39 @@
       "projectionWeek": 13
     },
     {
+      "id": "11647",
+      "sleeperId": "11647",
+      "name": "Kimani Vidal",
+      "team": "LAC",
+      "pos": "RB",
+      "opp": "@ TB",
+      "injury": "Out",
+      "projection": 0.0,
+      "floor": 0,
+      "ceiling": 3.4,
+      "boom": 19,
+      "bust": 58,
+      "confidence": 95,
+      "trend": -0.83,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {
+        "projection": 5.905744444444445,
+        "weightedAverage": 6.3388888888888895,
+        "recentAverage": 5.575,
+        "trend": -0.8345238095238083,
+        "standardDeviation": 3.2651569640677307,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.9115,
+      "projectionBeforeMatchup": 0.0
+    },
+    {
       "id": "1463",
       "sleeperId": "1463",
       "name": "Knile Davis",
@@ -40574,7 +40572,7 @@
       "team": "BUF",
       "pos": "RB",
       "opp": "@ NE",
-      "injury": "Questionable",
+      "injury": "Healthy",
       "projection": 19.74,
       "floor": 16.6,
       "ceiling": 22.9,
@@ -41028,7 +41026,7 @@
       "team": "ARI",
       "pos": "RB",
       "opp": "vs PHI",
-      "injury": "Doubtful",
+      "injury": "Out",
       "projection": null,
       "floor": null,
       "ceiling": null,
@@ -41375,6 +41373,39 @@
       "projectionBeforeMatchup": 7.73
     },
     {
+      "id": "2505",
+      "sleeperId": "2505",
+      "name": "Darren Waller",
+      "team": "CAR",
+      "pos": "TE",
+      "opp": "@ MIN",
+      "injury": "Healthy",
+      "projection": 6.54,
+      "floor": 0.0,
+      "ceiling": 13.1,
+      "boom": 15,
+      "bust": 13,
+      "confidence": 95,
+      "trend": 0.06,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 6.54
+      },
+      "model": {
+        "projection": 7.686038730158729,
+        "weightedAverage": 7.277777777777778,
+        "recentAverage": 9.25,
+        "trend": 0.055952380952381225,
+        "standardDeviation": 7.385011364726723,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.85,
+      "projectionBeforeMatchup": 7.69
+    },
+    {
       "id": "3214",
       "sleeperId": "3214",
       "name": "Hunter Henry",
@@ -41604,39 +41635,6 @@
       "projectionWeek": 13,
       "matchupModifier": 0.85,
       "projectionBeforeMatchup": 6.73
-    },
-    {
-      "id": "2505",
-      "sleeperId": "2505",
-      "name": "Darren Waller",
-      "team": "CAR",
-      "pos": "TE",
-      "opp": "@ MIN",
-      "injury": "Questionable",
-      "projection": 5.55,
-      "floor": 0.0,
-      "ceiling": 12.1,
-      "boom": 15,
-      "bust": 13,
-      "confidence": 95,
-      "trend": 0.06,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 5.55
-      },
-      "model": {
-        "projection": 7.686038730158729,
-        "weightedAverage": 7.277777777777778,
-        "recentAverage": 9.25,
-        "trend": 0.055952380952381225,
-        "standardDeviation": 7.385011364726723,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.85,
-      "projectionBeforeMatchup": 6.53
     },
     {
       "id": "9480",
@@ -41936,6 +41934,39 @@
       "projectionBeforeMatchup": 6.04
     },
     {
+      "id": "7694",
+      "sleeperId": "7694",
+      "name": "Tommy Tremble",
+      "team": "CAR",
+      "pos": "TE",
+      "opp": "@ MIN",
+      "injury": "Healthy",
+      "projection": 4.89,
+      "floor": 0.0,
+      "ceiling": 10.8,
+      "boom": 15,
+      "bust": 13,
+      "confidence": 95,
+      "trend": -1.0,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 4.89
+      },
+      "model": {
+        "projection": 5.750073015873017,
+        "weightedAverage": 5.827777777777778,
+        "recentAverage": 6.375000000000001,
+        "trend": -1.0047619047619039,
+        "standardDeviation": 6.6798203568658945,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.85,
+      "projectionBeforeMatchup": 5.75
+    },
+    {
       "id": "12700",
       "sleeperId": "12700",
       "name": "Gavin Bartholomew",
@@ -42167,39 +42198,6 @@
       "projectionBeforeMatchup": 4.92
     },
     {
-      "id": "7694",
-      "sleeperId": "7694",
-      "name": "Tommy Tremble",
-      "team": "CAR",
-      "pos": "TE",
-      "opp": "@ MIN",
-      "injury": "Questionable",
-      "projection": 4.16,
-      "floor": 0.0,
-      "ceiling": 10.0,
-      "boom": 15,
-      "bust": 14,
-      "confidence": 95,
-      "trend": -1.0,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 4.16
-      },
-      "model": {
-        "projection": 5.750073015873017,
-        "weightedAverage": 5.827777777777778,
-        "recentAverage": 6.375000000000001,
-        "trend": -1.0047619047619039,
-        "standardDeviation": 6.6798203568658945,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.85,
-      "projectionBeforeMatchup": 4.89
-    },
-    {
       "id": "6001",
       "sleeperId": "6001",
       "name": "Drew Sample",
@@ -42365,6 +42363,39 @@
       "projectionBeforeMatchup": 4.5
     },
     {
+      "id": "7002",
+      "sleeperId": "7002",
+      "name": "Juwan Johnson",
+      "team": "NO",
+      "pos": "TE",
+      "opp": "vs GB",
+      "injury": "Healthy",
+      "projection": 3.75,
+      "floor": 0.0,
+      "ceiling": 10.8,
+      "boom": 15,
+      "bust": 16,
+      "confidence": 95,
+      "trend": -2.14,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 3.75
+      },
+      "model": {
+        "projection": 4.41144253968254,
+        "weightedAverage": 4.844444444444445,
+        "recentAverage": 4.4750000000000005,
+        "trend": -2.13690476190476,
+        "standardDeviation": 7.937602642755917,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.85,
+      "projectionBeforeMatchup": 4.41
+    },
+    {
       "id": "7828",
       "sleeperId": "7828",
       "name": "Noah Gray",
@@ -42528,39 +42559,6 @@
       "projectionWeek": 13,
       "matchupModifier": 0.85,
       "projectionBeforeMatchup": 3.88
-    },
-    {
-      "id": "7002",
-      "sleeperId": "7002",
-      "name": "Juwan Johnson",
-      "team": "NO",
-      "pos": "TE",
-      "opp": "vs GB",
-      "injury": "Questionable",
-      "projection": 3.19,
-      "floor": 0.0,
-      "ceiling": 10.2,
-      "boom": 15,
-      "bust": 20,
-      "confidence": 95,
-      "trend": -2.14,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 3.19
-      },
-      "model": {
-        "projection": 4.41144253968254,
-        "weightedAverage": 4.844444444444445,
-        "recentAverage": 4.4750000000000005,
-        "trend": -2.13690476190476,
-        "standardDeviation": 7.937602642755917,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.85,
-      "projectionBeforeMatchup": 3.75
     },
     {
       "id": "4995",
@@ -43355,6 +43353,39 @@
       "projectionBeforeMatchup": 2.34
     },
     {
+      "id": "5857",
+      "sleeperId": "5857",
+      "name": "Noah Fant",
+      "team": "NO",
+      "pos": "TE",
+      "opp": "vs GB",
+      "injury": "Healthy",
+      "projection": 1.82,
+      "floor": 0.0,
+      "ceiling": 7.4,
+      "boom": 15,
+      "bust": 33,
+      "confidence": 95,
+      "trend": -1.33,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 1.82
+      },
+      "model": {
+        "projection": 2.137246349206349,
+        "weightedAverage": 2.461111111111111,
+        "recentAverage": 2.0,
+        "trend": -1.3297619047619038,
+        "standardDeviation": 6.32284689496297,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.85,
+      "projectionBeforeMatchup": 2.14
+    },
+    {
       "id": "11082",
       "sleeperId": "11082",
       "name": "Ben Sims",
@@ -43513,39 +43544,6 @@
         "trend": 0.7028571428571425,
         "standardDeviation": 2.5,
         "games": 6,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.85,
-      "projectionBeforeMatchup": 1.82
-    },
-    {
-      "id": "5857",
-      "sleeperId": "5857",
-      "name": "Noah Fant",
-      "team": "NO",
-      "pos": "TE",
-      "opp": "vs GB",
-      "injury": "Questionable",
-      "projection": 1.55,
-      "floor": 0.0,
-      "ceiling": 7.2,
-      "boom": 15,
-      "bust": 36,
-      "confidence": 95,
-      "trend": -1.33,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 1.55
-      },
-      "model": {
-        "projection": 2.137246349206349,
-        "weightedAverage": 2.461111111111111,
-        "recentAverage": 2.0,
-        "trend": -1.3297619047619038,
-        "standardDeviation": 6.32284689496297,
-        "games": 8,
         "method": "historical_position_model"
       },
       "projectionWeek": 13,
@@ -50554,7 +50552,7 @@
       "team": "CAR",
       "pos": "TE",
       "opp": "@ MIN",
-      "injury": "Healthy",
+      "injury": "Questionable",
       "projection": 0.0,
       "floor": 0,
       "ceiling": 2.6,
@@ -62958,6 +62956,39 @@
       "projectionBeforeMatchup": 10.91
     },
     {
+      "id": "4177",
+      "sleeperId": "4177",
+      "name": "Mack Hollins",
+      "team": "NE",
+      "pos": "WR",
+      "opp": "vs BUF",
+      "injury": "Healthy",
+      "projection": 9.13,
+      "floor": 5.3,
+      "ceiling": 13.0,
+      "boom": 17,
+      "bust": 16,
+      "confidence": 95,
+      "trend": -0.19,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 9.13
+      },
+      "model": {
+        "projection": 10.535427380952378,
+        "weightedAverage": 10.819444444444443,
+        "recentAverage": 10.725,
+        "trend": -0.18690476190476135,
+        "standardDeviation": 4.2778290555574365,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.8658,
+      "projectionBeforeMatchup": 10.54
+    },
+    {
       "id": "13294",
       "sleeperId": "13294",
       "name": "Makai Lemon",
@@ -63255,39 +63286,6 @@
       "projectionBeforeMatchup": 9.07
     },
     {
-      "id": "4177",
-      "sleeperId": "4177",
-      "name": "Mack Hollins",
-      "team": "NE",
-      "pos": "WR",
-      "opp": "vs BUF",
-      "injury": "Questionable",
-      "projection": 7.76,
-      "floor": 3.9,
-      "ceiling": 11.6,
-      "boom": 17,
-      "bust": 16,
-      "confidence": 95,
-      "trend": -0.19,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 7.76
-      },
-      "model": {
-        "projection": 10.535427380952378,
-        "weightedAverage": 10.819444444444443,
-        "recentAverage": 10.725,
-        "trend": -0.18690476190476135,
-        "standardDeviation": 4.2778290555574365,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.8658,
-      "projectionBeforeMatchup": 8.96
-    },
-    {
       "id": "12492",
       "sleeperId": "12492",
       "name": "Pat Bryant",
@@ -63385,6 +63383,72 @@
       "projectionWeek": 13,
       "matchupModifier": 0.8898,
       "projectionBeforeMatchup": 8.79
+    },
+    {
+      "id": "6783",
+      "sleeperId": "6783",
+      "name": "Jerry Jeudy",
+      "team": "CLE",
+      "pos": "WR",
+      "opp": "vs CIN",
+      "injury": "Healthy",
+      "projection": 8.51,
+      "floor": 3.1,
+      "ceiling": 13.9,
+      "boom": 17,
+      "bust": 16,
+      "confidence": 95,
+      "trend": 0.96,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 8.51
+      },
+      "model": {
+        "projection": 8.559518095238095,
+        "weightedAverage": 8.819444444444445,
+        "recentAverage": 8.275,
+        "trend": 0.9595238095238094,
+        "standardDeviation": 5.266063859414219,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.9939,
+      "projectionBeforeMatchup": 8.56
+    },
+    {
+      "id": "5846",
+      "sleeperId": "5846",
+      "name": "DK Metcalf",
+      "team": "PIT",
+      "pos": "WR",
+      "opp": "vs HOU",
+      "injury": "Healthy",
+      "projection": 8.38,
+      "floor": 0.9,
+      "ceiling": 15.9,
+      "boom": 17,
+      "bust": 16,
+      "confidence": 95,
+      "trend": -0.82,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 8.38
+      },
+      "model": {
+        "projection": 8.382973571428572,
+        "weightedAverage": 9.083333333333334,
+        "recentAverage": 7.65,
+        "trend": -0.8178571428571413,
+        "standardDeviation": 7.20613577842819,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.9995,
+      "projectionBeforeMatchup": 8.38
     },
     {
       "id": "5947",
@@ -63585,39 +63649,6 @@
       "projectionBeforeMatchup": 7.67
     },
     {
-      "id": "12540",
-      "sleeperId": "12540",
-      "name": "Chimere Dike",
-      "team": "TEN",
-      "pos": "WR",
-      "opp": "vs WAS",
-      "injury": "Questionable",
-      "projection": 6.48,
-      "floor": 0.8,
-      "ceiling": 12.2,
-      "boom": 17,
-      "bust": 16,
-      "confidence": 95,
-      "trend": 1.34,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 6.48
-      },
-      "model": {
-        "projection": 8.969346666666665,
-        "weightedAverage": 8.152777777777779,
-        "recentAverage": 11.1,
-        "trend": 1.3416666666666663,
-        "standardDeviation": 6.4724553742323,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.85,
-      "projectionBeforeMatchup": 7.62
-    },
-    {
       "id": "4039",
       "sleeperId": "4039",
       "name": "Cooper Kupp",
@@ -63783,39 +63814,6 @@
       "projectionBeforeMatchup": 7.43
     },
     {
-      "id": "6783",
-      "sleeperId": "6783",
-      "name": "Jerry Jeudy",
-      "team": "CLE",
-      "pos": "WR",
-      "opp": "vs CIN",
-      "injury": "Questionable",
-      "projection": 7.24,
-      "floor": 1.8,
-      "ceiling": 12.7,
-      "boom": 17,
-      "bust": 16,
-      "confidence": 95,
-      "trend": 0.96,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 7.24
-      },
-      "model": {
-        "projection": 8.559518095238095,
-        "weightedAverage": 8.819444444444445,
-        "recentAverage": 8.275,
-        "trend": 0.9595238095238094,
-        "standardDeviation": 5.266063859414219,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.9939,
-      "projectionBeforeMatchup": 7.28
-    },
-    {
       "id": "10221",
       "sleeperId": "10221",
       "name": "Ronnie Bell",
@@ -63913,39 +63911,6 @@
       "projectionWeek": 13,
       "matchupModifier": 0.9995,
       "projectionBeforeMatchup": 7.15
-    },
-    {
-      "id": "5846",
-      "sleeperId": "5846",
-      "name": "DK Metcalf",
-      "team": "PIT",
-      "pos": "WR",
-      "opp": "vs HOU",
-      "injury": "Questionable",
-      "projection": 7.13,
-      "floor": 0.0,
-      "ceiling": 14.6,
-      "boom": 17,
-      "bust": 16,
-      "confidence": 95,
-      "trend": -0.82,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 7.13
-      },
-      "model": {
-        "projection": 8.382973571428572,
-        "weightedAverage": 9.083333333333334,
-        "recentAverage": 7.65,
-        "trend": -0.8178571428571413,
-        "standardDeviation": 7.20613577842819,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.9995,
-      "projectionBeforeMatchup": 7.13
     },
     {
       "id": "12483",
@@ -64177,39 +64142,6 @@
       "projectionWeek": 13,
       "matchupModifier": 1.0715,
       "projectionBeforeMatchup": 6.5
-    },
-    {
-      "id": "8119",
-      "sleeperId": "8119",
-      "name": "Jahan Dotson",
-      "team": "ATL",
-      "pos": "WR",
-      "opp": "vs DET",
-      "injury": "Questionable",
-      "projection": 6.5,
-      "floor": 0.5,
-      "ceiling": 12.5,
-      "boom": 17,
-      "bust": 16,
-      "confidence": 95,
-      "trend": -0.03,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 6.5
-      },
-      "model": {
-        "projection": 7.580780714285715,
-        "weightedAverage": 8.291666666666668,
-        "recentAverage": 6.5,
-        "trend": -0.02857142857142822,
-        "standardDeviation": 5.7549357697793395,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 1.009,
-      "projectionBeforeMatchup": 6.44
     },
     {
       "id": "10213",
@@ -64771,39 +64703,6 @@
       "projectionWeek": 13,
       "matchupModifier": 1.15,
       "projectionBeforeMatchup": 5.11
-    },
-    {
-      "id": "8917",
-      "sleeperId": "8917",
-      "name": "KaVontae Turpin",
-      "team": "DAL",
-      "pos": "WR",
-      "opp": "@ SEA",
-      "injury": "Questionable",
-      "projection": 4.26,
-      "floor": 0.1,
-      "ceiling": 8.4,
-      "boom": 17,
-      "bust": 16,
-      "confidence": 95,
-      "trend": 1.05,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 4.26
-      },
-      "model": {
-        "projection": 5.8903154761904775,
-        "weightedAverage": 5.872222222222224,
-        "recentAverage": 6.025,
-        "trend": 1.0476190476190474,
-        "standardDeviation": 4.716839135329022,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.85,
-      "projectionBeforeMatchup": 5.01
     },
     {
       "id": "13075",
@@ -66687,39 +66586,6 @@
       "projectionBeforeMatchup": 2.01
     },
     {
-      "id": "13380",
-      "sleeperId": "13380",
-      "name": "Brenen Thompson",
-      "team": "LAC",
-      "pos": "WR",
-      "opp": "@ TB",
-      "injury": "Questionable",
-      "projection": 2.06,
-      "floor": 0.0,
-      "ceiling": 4.9,
-      "boom": 17,
-      "bust": 35,
-      "confidence": 60,
-      "trend": 0.0,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 2.06
-      },
-      "model": {
-        "projection": 2.2493999999999996,
-        "weightedAverage": 2.3,
-        "recentAverage": 2.3,
-        "trend": 0.0,
-        "standardDeviation": 2.5,
-        "games": 1,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 1.0783,
-      "projectionBeforeMatchup": 1.91
-    },
-    {
       "id": "8756",
       "sleeperId": "8756",
       "name": "Brandon Johnson",
@@ -66949,39 +66815,6 @@
       "projectionWeek": 13,
       "matchupModifier": 1.15,
       "projectionBeforeMatchup": 1.46
-    },
-    {
-      "id": "11056",
-      "sleeperId": "11056",
-      "name": "Jared Wayne",
-      "team": "MIA",
-      "pos": "WR",
-      "opp": "@ DEN",
-      "injury": "Questionable",
-      "projection": 1.3,
-      "floor": 0.0,
-      "ceiling": 3.6,
-      "boom": 17,
-      "bust": 40,
-      "confidence": 85,
-      "trend": -0.83,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 1.3
-      },
-      "model": {
-        "projection": 1.711430142857143,
-        "weightedAverage": 1.7285714285714289,
-        "recentAverage": 2.075,
-        "trend": -0.8257142857142858,
-        "standardDeviation": 2.5,
-        "games": 6,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.8966,
-      "projectionBeforeMatchup": 1.45
     },
     {
       "id": "5374",
@@ -67281,39 +67114,6 @@
       "projectionBeforeMatchup": 1.22
     },
     {
-      "id": "11617",
-      "sleeperId": "11617",
-      "name": "Malachi Corley",
-      "team": "CLE",
-      "pos": "WR",
-      "opp": "vs CIN",
-      "injury": "Questionable",
-      "projection": 1.2,
-      "floor": 0.0,
-      "ceiling": 3.8,
-      "boom": 17,
-      "bust": 43,
-      "confidence": 95,
-      "trend": 0.4,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 1.2
-      },
-      "model": {
-        "projection": 1.422330238095238,
-        "weightedAverage": 1.3027777777777778,
-        "recentAverage": 1.675,
-        "trend": 0.3988095238095237,
-        "standardDeviation": 2.5,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.9939,
-      "projectionBeforeMatchup": 1.21
-    },
-    {
       "id": "8223",
       "sleeperId": "8223",
       "name": "Velus Jones Jr.",
@@ -67345,39 +67145,6 @@
       "projectionWeek": 13,
       "matchupModifier": 1.15,
       "projectionBeforeMatchup": 1.21
-    },
-    {
-      "id": "10234",
-      "sleeperId": "10234",
-      "name": "Derius Davis",
-      "team": "LAC",
-      "pos": "WR",
-      "opp": "@ TB",
-      "injury": "Questionable",
-      "projection": 1.29,
-      "floor": 0.0,
-      "ceiling": 4.6,
-      "boom": 17,
-      "bust": 43,
-      "confidence": 95,
-      "trend": -0.07,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 1.29
-      },
-      "model": {
-        "projection": 1.4102992857142855,
-        "weightedAverage": 1.1916666666666667,
-        "recentAverage": 2.05,
-        "trend": -0.07142857142857144,
-        "standardDeviation": 2.977414986191881,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 1.0783,
-      "projectionBeforeMatchup": 1.2
     },
     {
       "id": "5773",
@@ -68170,39 +67937,6 @@
       "projectionWeek": 13,
       "matchupModifier": 0.9775,
       "projectionBeforeMatchup": 0.24
-    },
-    {
-      "id": "11650",
-      "sleeperId": "11650",
-      "name": "Luke McCaffrey",
-      "team": "WAS",
-      "pos": "WR",
-      "opp": "@ TEN",
-      "injury": "Questionable",
-      "projection": 0.26,
-      "floor": 0.0,
-      "ceiling": 3.2,
-      "boom": 17,
-      "bust": 54,
-      "confidence": 95,
-      "trend": 0.02,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 0.26
-      },
-      "model": {
-        "projection": 0.2713561904761904,
-        "weightedAverage": 0.2222222222222222,
-        "recentAverage": 0.4,
-        "trend": 0.01904761904761904,
-        "standardDeviation": 2.5,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 1.15,
-      "projectionBeforeMatchup": 0.23
     },
     {
       "id": "8527",
@@ -71825,6 +71559,39 @@
       "projectionWeek": 13
     },
     {
+      "id": "13380",
+      "sleeperId": "13380",
+      "name": "Brenen Thompson",
+      "team": "LAC",
+      "pos": "WR",
+      "opp": "@ TB",
+      "injury": "Out",
+      "projection": 0.0,
+      "floor": 0,
+      "ceiling": 2.6,
+      "boom": 17,
+      "bust": 60,
+      "confidence": 60,
+      "trend": 0.0,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {
+        "projection": 2.2493999999999996,
+        "weightedAverage": 2.3,
+        "recentAverage": 2.3,
+        "trend": 0.0,
+        "standardDeviation": 2.5,
+        "games": 1,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 1.0783,
+      "projectionBeforeMatchup": 0.0
+    },
+    {
       "id": "7584",
       "sleeperId": "7584",
       "name": "Brennan Eagles",
@@ -73532,6 +73299,39 @@
       },
       "model": {},
       "projectionWeek": 13
+    },
+    {
+      "id": "12540",
+      "sleeperId": "12540",
+      "name": "Chimere Dike",
+      "team": "TEN",
+      "pos": "WR",
+      "opp": "vs WAS",
+      "injury": "Out",
+      "projection": 0.0,
+      "floor": 0,
+      "ceiling": 6.7,
+      "boom": 17,
+      "bust": 60,
+      "confidence": 95,
+      "trend": 1.34,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {
+        "projection": 8.969346666666665,
+        "weightedAverage": 8.152777777777779,
+        "recentAverage": 11.1,
+        "trend": 1.3416666666666663,
+        "standardDeviation": 6.4724553742323,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.85,
+      "projectionBeforeMatchup": 0.0
     },
     {
       "id": "12100",
@@ -77622,6 +77422,39 @@
       },
       "model": {},
       "projectionWeek": 13
+    },
+    {
+      "id": "10234",
+      "sleeperId": "10234",
+      "name": "Derius Davis",
+      "team": "LAC",
+      "pos": "WR",
+      "opp": "@ TB",
+      "injury": "Out",
+      "projection": 0.0,
+      "floor": 0,
+      "ceiling": 3.1,
+      "boom": 17,
+      "bust": 60,
+      "confidence": 95,
+      "trend": -0.07,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {
+        "projection": 1.4102992857142855,
+        "weightedAverage": 1.1916666666666667,
+        "recentAverage": 2.05,
+        "trend": -0.07142857142857144,
+        "standardDeviation": 2.977414986191881,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 1.0783,
+      "projectionBeforeMatchup": 0.0
     },
     {
       "id": "7100",
@@ -82916,6 +82749,39 @@
       "projectionWeek": 13
     },
     {
+      "id": "8119",
+      "sleeperId": "8119",
+      "name": "Jahan Dotson",
+      "team": "ATL",
+      "pos": "WR",
+      "opp": "vs DET",
+      "injury": "Out",
+      "projection": 0.0,
+      "floor": 0,
+      "ceiling": 6.0,
+      "boom": 17,
+      "bust": 60,
+      "confidence": 95,
+      "trend": -0.03,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {
+        "projection": 7.580780714285715,
+        "weightedAverage": 8.291666666666668,
+        "recentAverage": 6.5,
+        "trend": -0.02857142857142822,
+        "standardDeviation": 5.7549357697793395,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 1.009,
+      "projectionBeforeMatchup": 0.0
+    },
+    {
       "id": "13041",
       "sleeperId": "13041",
       "name": "Jahmal Banks",
@@ -84242,6 +84108,39 @@
       },
       "model": {},
       "projectionWeek": 13
+    },
+    {
+      "id": "11056",
+      "sleeperId": "11056",
+      "name": "Jared Wayne",
+      "team": "MIA",
+      "pos": "WR",
+      "opp": "@ DEN",
+      "injury": "Out",
+      "projection": 0.0,
+      "floor": 0,
+      "ceiling": 2.6,
+      "boom": 17,
+      "bust": 60,
+      "confidence": 85,
+      "trend": -0.83,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {
+        "projection": 1.711430142857143,
+        "weightedAverage": 1.7285714285714289,
+        "recentAverage": 2.075,
+        "trend": -0.8257142857142858,
+        "standardDeviation": 2.5,
+        "games": 6,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.8966,
+      "projectionBeforeMatchup": 0.0
     },
     {
       "id": "1215",
@@ -88471,6 +88370,39 @@
       "projectionWeek": 13
     },
     {
+      "id": "8917",
+      "sleeperId": "8917",
+      "name": "KaVontae Turpin",
+      "team": "DAL",
+      "pos": "WR",
+      "opp": "@ SEA",
+      "injury": "Out",
+      "projection": 0.0,
+      "floor": 0,
+      "ceiling": 4.9,
+      "boom": 17,
+      "bust": 60,
+      "confidence": 95,
+      "trend": 1.05,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {
+        "projection": 5.8903154761904775,
+        "weightedAverage": 5.872222222222224,
+        "recentAverage": 6.025,
+        "trend": 1.0476190476190474,
+        "standardDeviation": 4.716839135329022,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.85,
+      "projectionBeforeMatchup": 0.0
+    },
+    {
       "id": "7606",
       "sleeperId": "7606",
       "name": "Kadarius Toney",
@@ -91757,6 +91689,39 @@
       "projectionWeek": 13
     },
     {
+      "id": "11650",
+      "sleeperId": "11650",
+      "name": "Luke McCaffrey",
+      "team": "WAS",
+      "pos": "WR",
+      "opp": "@ TEN",
+      "injury": "Out",
+      "projection": 0.0,
+      "floor": 0,
+      "ceiling": 2.6,
+      "boom": 17,
+      "bust": 60,
+      "confidence": 95,
+      "trend": 0.02,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {
+        "projection": 0.2713561904761904,
+        "weightedAverage": 0.2222222222222222,
+        "recentAverage": 0.4,
+        "trend": 0.01904761904761904,
+        "standardDeviation": 2.5,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 1.15,
+      "projectionBeforeMatchup": 0.0
+    },
+    {
       "id": "13617",
       "sleeperId": "13617",
       "name": "Luke Wysong",
@@ -91916,6 +91881,39 @@
       },
       "model": {},
       "projectionWeek": 13
+    },
+    {
+      "id": "11617",
+      "sleeperId": "11617",
+      "name": "Malachi Corley",
+      "team": "CLE",
+      "pos": "WR",
+      "opp": "vs CIN",
+      "injury": "Out",
+      "projection": 0.0,
+      "floor": 0,
+      "ceiling": 2.6,
+      "boom": 17,
+      "bust": 60,
+      "confidence": 95,
+      "trend": 0.4,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {
+        "projection": 1.422330238095238,
+        "weightedAverage": 1.3027777777777778,
+        "recentAverage": 1.675,
+        "trend": 0.3988095238095237,
+        "standardDeviation": 2.5,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.9939,
+      "projectionBeforeMatchup": 0.0
     },
     {
       "id": "4243",
@@ -105278,7 +105276,7 @@
       "team": "CLE",
       "pos": "WR",
       "opp": "vs CIN",
-      "injury": "Questionable",
+      "injury": "Healthy",
       "projection": 12.11,
       "floor": 5.0,
       "ceiling": 19.2,
@@ -114045,19 +114043,19 @@
           "id": "11065",
           "sleeperId": "11065",
           "name": "Adrian Martinez",
-          "team": "SEA",
+          "team": "FA",
           "pos": "QB",
-          "opp": "vs NE",
-          "injury": "Historical",
+          "opp": "",
+          "injury": "FREE AGENT",
           "projection": 0.0,
-          "floor": 0,
-          "ceiling": 2.6,
-          "boom": 24,
-          "bust": 53,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
           "confidence": 60,
           "trend": 0.0,
           "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
+          "probabilityMethod": "inactive_player",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -114070,9 +114068,7 @@
             "games": 1,
             "method": "historical_position_model"
           },
-          "projectionWeek": 1,
-          "matchupModifier": 0.85,
-          "projectionBeforeMatchup": 0.0
+          "projectionWeek": 1
         },
         {
           "id": "12361",
@@ -218840,19 +218836,19 @@
           "id": "11065",
           "sleeperId": "11065",
           "name": "Adrian Martinez",
-          "team": "SEA",
+          "team": "FA",
           "pos": "QB",
-          "opp": "@ ARI",
-          "injury": "Historical",
+          "opp": "",
+          "injury": "FREE AGENT",
           "projection": 0.0,
-          "floor": 0,
-          "ceiling": 2.6,
-          "boom": 24,
-          "bust": 52,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
           "confidence": 60,
           "trend": 0.0,
           "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
+          "probabilityMethod": "inactive_player",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -218865,9 +218861,7 @@
             "games": 1,
             "method": "historical_position_model"
           },
-          "projectionWeek": 2,
-          "matchupModifier": 1.15,
-          "projectionBeforeMatchup": 0.0
+          "projectionWeek": 2
         },
         {
           "id": "12361",
@@ -324090,19 +324084,19 @@
           "id": "11065",
           "sleeperId": "11065",
           "name": "Adrian Martinez",
-          "team": "SEA",
+          "team": "FA",
           "pos": "QB",
-          "opp": "@ WAS",
-          "injury": "Historical",
+          "opp": "",
+          "injury": "FREE AGENT",
           "projection": 0.0,
-          "floor": 0,
-          "ceiling": 2.6,
-          "boom": 25,
-          "bust": 52,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
           "confidence": 60,
           "trend": 0.0,
           "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
+          "probabilityMethod": "inactive_player",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -324115,9 +324109,7 @@
             "games": 1,
             "method": "historical_position_model"
           },
-          "projectionWeek": 3,
-          "matchupModifier": 1.15,
-          "projectionBeforeMatchup": 0.0
+          "projectionWeek": 3
         },
         {
           "id": "12361",
@@ -429536,19 +429528,19 @@
           "id": "11065",
           "sleeperId": "11065",
           "name": "Adrian Martinez",
-          "team": "SEA",
+          "team": "FA",
           "pos": "QB",
-          "opp": "vs LAC",
-          "injury": "Historical",
+          "opp": "",
+          "injury": "FREE AGENT",
           "projection": 0.0,
-          "floor": 0,
-          "ceiling": 2.6,
-          "boom": 25,
-          "bust": 52,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
           "confidence": 60,
           "trend": 0.0,
           "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
+          "probabilityMethod": "inactive_player",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -429561,9 +429553,7 @@
             "games": 1,
             "method": "historical_position_model"
           },
-          "projectionWeek": 4,
-          "matchupModifier": 0.9579,
-          "projectionBeforeMatchup": 0.0
+          "projectionWeek": 4
         },
         {
           "id": "12361",
@@ -535112,19 +535102,19 @@
           "id": "11065",
           "sleeperId": "11065",
           "name": "Adrian Martinez",
-          "team": "SEA",
+          "team": "FA",
           "pos": "QB",
-          "opp": "vs SF",
-          "injury": "Historical",
+          "opp": "",
+          "injury": "FREE AGENT",
           "projection": 0.0,
-          "floor": 0,
-          "ceiling": 2.6,
-          "boom": 25,
-          "bust": 52,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
           "confidence": 60,
           "trend": 0.0,
           "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
+          "probabilityMethod": "inactive_player",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -535137,9 +535127,7 @@
             "games": 1,
             "method": "historical_position_model"
           },
-          "projectionWeek": 5,
-          "matchupModifier": 0.85,
-          "projectionBeforeMatchup": 0.0
+          "projectionWeek": 5
         },
         {
           "id": "12361",
@@ -640725,19 +640713,19 @@
           "id": "11065",
           "sleeperId": "11065",
           "name": "Adrian Martinez",
-          "team": "SEA",
+          "team": "FA",
           "pos": "QB",
-          "opp": "@ DEN",
-          "injury": "Historical",
+          "opp": "",
+          "injury": "FREE AGENT",
           "projection": 0.0,
-          "floor": 0,
-          "ceiling": 2.6,
-          "boom": 25,
-          "bust": 52,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
           "confidence": 60,
           "trend": 0.0,
           "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
+          "probabilityMethod": "inactive_player",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -640750,9 +640738,7 @@
             "games": 1,
             "method": "historical_position_model"
           },
-          "projectionWeek": 6,
-          "matchupModifier": 0.9476,
-          "projectionBeforeMatchup": 0.0
+          "projectionWeek": 6
         },
         {
           "id": "12361",
@@ -746373,19 +746359,19 @@
           "id": "11065",
           "sleeperId": "11065",
           "name": "Adrian Martinez",
-          "team": "SEA",
+          "team": "FA",
           "pos": "QB",
-          "opp": "vs KC",
-          "injury": "Historical",
+          "opp": "",
+          "injury": "FREE AGENT",
           "projection": 0.0,
-          "floor": 0,
-          "ceiling": 2.6,
-          "boom": 25,
-          "bust": 52,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
           "confidence": 60,
           "trend": 0.0,
           "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
+          "probabilityMethod": "inactive_player",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -746398,9 +746384,7 @@
             "games": 1,
             "method": "historical_position_model"
           },
-          "projectionWeek": 7,
-          "matchupModifier": 0.85,
-          "projectionBeforeMatchup": 0.0
+          "projectionWeek": 7
         },
         {
           "id": "12361",
@@ -852051,19 +852035,19 @@
           "id": "11065",
           "sleeperId": "11065",
           "name": "Adrian Martinez",
-          "team": "SEA",
+          "team": "FA",
           "pos": "QB",
-          "opp": "vs CHI",
-          "injury": "Historical",
+          "opp": "",
+          "injury": "FREE AGENT",
           "projection": 0.0,
-          "floor": 0,
-          "ceiling": 2.6,
-          "boom": 25,
-          "bust": 52,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
           "confidence": 60,
           "trend": 0.0,
           "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
+          "probabilityMethod": "inactive_player",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -852076,9 +852060,7 @@
             "games": 1,
             "method": "historical_position_model"
           },
-          "projectionWeek": 8,
-          "matchupModifier": 1.1054,
-          "projectionBeforeMatchup": 0.0
+          "projectionWeek": 8
         },
         {
           "id": "12361",
@@ -957749,19 +957731,19 @@
           "id": "11065",
           "sleeperId": "11065",
           "name": "Adrian Martinez",
-          "team": "SEA",
+          "team": "FA",
           "pos": "QB",
-          "opp": "vs ARI",
-          "injury": "Historical",
+          "opp": "",
+          "injury": "FREE AGENT",
           "projection": 0.0,
-          "floor": 0,
-          "ceiling": 2.6,
-          "boom": 25,
-          "bust": 52,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
           "confidence": 60,
           "trend": 0.0,
           "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
+          "probabilityMethod": "inactive_player",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -957774,9 +957756,7 @@
             "games": 1,
             "method": "historical_position_model"
           },
-          "projectionWeek": 9,
-          "matchupModifier": 1.15,
-          "projectionBeforeMatchup": 0.0
+          "projectionWeek": 9
         },
         {
           "id": "12361",
@@ -1063556,19 +1063536,19 @@
           "id": "11065",
           "sleeperId": "11065",
           "name": "Adrian Martinez",
-          "team": "SEA",
+          "team": "FA",
           "pos": "QB",
-          "opp": "@ LV",
-          "injury": "Historical",
+          "opp": "",
+          "injury": "FREE AGENT",
           "projection": 0.0,
-          "floor": 0,
-          "ceiling": 2.6,
-          "boom": 24,
-          "bust": 52,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
           "confidence": 60,
           "trend": 0.0,
           "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
+          "probabilityMethod": "inactive_player",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -1063581,9 +1063561,7 @@
             "games": 1,
             "method": "historical_position_model"
           },
-          "projectionWeek": 10,
-          "matchupModifier": 1.15,
-          "projectionBeforeMatchup": 0.0
+          "projectionWeek": 10
         },
         {
           "id": "12361",
@@ -1169529,19 +1169507,19 @@
           "id": "11065",
           "sleeperId": "11065",
           "name": "Adrian Martinez",
-          "team": "SEA",
+          "team": "FA",
           "pos": "QB",
-          "opp": "@ LAR",
-          "injury": "Historical",
+          "opp": "",
+          "injury": "FREE AGENT",
           "projection": 0.0,
-          "floor": 0,
-          "ceiling": 2.6,
-          "boom": 25,
-          "bust": 52,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
           "confidence": 60,
           "trend": 0.0,
           "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
+          "probabilityMethod": "inactive_player",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -1169554,9 +1169532,7 @@
             "games": 1,
             "method": "historical_position_model"
           },
-          "projectionWeek": 11,
-          "matchupModifier": 0.9016,
-          "projectionBeforeMatchup": 0.0
+          "projectionWeek": 11
         },
         {
           "id": "12361",
@@ -1275503,19 +1275479,19 @@
           "id": "11065",
           "sleeperId": "11065",
           "name": "Adrian Martinez",
-          "team": "SEA",
+          "team": "FA",
           "pos": "QB",
-          "opp": "@ SF",
-          "injury": "Historical",
+          "opp": "",
+          "injury": "FREE AGENT",
           "projection": 0.0,
-          "floor": 0,
-          "ceiling": 2.6,
-          "boom": 25,
-          "bust": 52,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
           "confidence": 60,
           "trend": 0.0,
           "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
+          "probabilityMethod": "inactive_player",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -1275528,9 +1275504,7 @@
             "games": 1,
             "method": "historical_position_model"
           },
-          "projectionWeek": 12,
-          "matchupModifier": 1.1015,
-          "projectionBeforeMatchup": 0.0
+          "projectionWeek": 12
         },
         {
           "id": "12361",
@@ -1379051,39 +1379025,6 @@
           "projectionBeforeMatchup": 26.96
         },
         {
-          "id": "6770",
-          "sleeperId": "6770",
-          "name": "Joe Burrow",
-          "team": "CIN",
-          "pos": "QB",
-          "opp": "@ CLE",
-          "injury": "Healthy",
-          "projection": 21.97,
-          "floor": 15.9,
-          "ceiling": 28.0,
-          "boom": 14,
-          "bust": 15,
-          "confidence": 95,
-          "trend": -0.63,
-          "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 21.97
-          },
-          "model": {
-            "projection": 25.853576253968253,
-            "weightedAverage": 26.571111111111108,
-            "recentAverage": 25.435,
-            "trend": -0.6269047619047585,
-            "standardDeviation": 6.883291882730032,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.85,
-          "projectionBeforeMatchup": 25.85
-        },
-        {
           "id": "9758",
           "sleeperId": "9758",
           "name": "C.J. Stroud",
@@ -1379115,6 +1379056,39 @@
           "projectionWeek": 13,
           "matchupModifier": 0.85,
           "projectionBeforeMatchup": 23.61
+        },
+        {
+          "id": "6770",
+          "sleeperId": "6770",
+          "name": "Joe Burrow",
+          "team": "CIN",
+          "pos": "QB",
+          "opp": "@ CLE",
+          "injury": "Questionable",
+          "projection": 18.68,
+          "floor": 12.6,
+          "ceiling": 24.7,
+          "boom": 17,
+          "bust": 19,
+          "confidence": 95,
+          "trend": -0.63,
+          "flexEligible": false,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 18.68
+          },
+          "model": {
+            "projection": 25.853576253968253,
+            "weightedAverage": 26.571111111111108,
+            "recentAverage": 25.435,
+            "trend": -0.6269047619047585,
+            "standardDeviation": 6.883291882730032,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.85,
+          "projectionBeforeMatchup": 21.98
         },
         {
           "id": "12522",
@@ -1379876,39 +1379850,6 @@
           "projectionBeforeMatchup": 10.12
         },
         {
-          "id": "11559",
-          "sleeperId": "11559",
-          "name": "Michael Penix Jr.",
-          "team": "ATL",
-          "pos": "QB",
-          "opp": "vs DET",
-          "injury": "Healthy",
-          "projection": 10.78,
-          "floor": 2.0,
-          "ceiling": 19.6,
-          "boom": 25,
-          "bust": 28,
-          "confidence": 95,
-          "trend": -1.23,
-          "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 10.78
-          },
-          "model": {
-            "projection": 9.905664476190477,
-            "weightedAverage": 11.218333333333334,
-            "recentAverage": 7.655,
-            "trend": -1.2335714285714263,
-            "standardDeviation": 7.750874144249796,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 1.0878,
-          "projectionBeforeMatchup": 9.91
-        },
-        {
           "id": "9230",
           "sleeperId": "9230",
           "name": "Tanner McKee",
@@ -1380006,6 +1379947,39 @@
           "projectionWeek": 13,
           "matchupModifier": 0.85,
           "projectionBeforeMatchup": 8.61
+        },
+        {
+          "id": "11559",
+          "sleeperId": "11559",
+          "name": "Michael Penix Jr.",
+          "team": "ATL",
+          "pos": "QB",
+          "opp": "vs DET",
+          "injury": "Questionable",
+          "projection": 9.16,
+          "floor": 0.4,
+          "ceiling": 18.0,
+          "boom": 25,
+          "bust": 28,
+          "confidence": 95,
+          "trend": -1.23,
+          "flexEligible": false,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 9.16
+          },
+          "model": {
+            "projection": 9.905664476190477,
+            "weightedAverage": 11.218333333333334,
+            "recentAverage": 7.655,
+            "trend": -1.2335714285714263,
+            "standardDeviation": 7.750874144249796,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 1.0878,
+          "projectionBeforeMatchup": 8.42
         },
         {
           "id": "12470",
@@ -1381031,39 +1381005,6 @@
           "projectionBeforeMatchup": 0.55
         },
         {
-          "id": "13272",
-          "sleeperId": "13272",
-          "name": "Carson Beck",
-          "team": "ARI",
-          "pos": "QB",
-          "opp": "vs PHI",
-          "injury": "Doubtful",
-          "projection": 0.26,
-          "floor": 0.0,
-          "ceiling": 3.2,
-          "boom": 25,
-          "bust": 51,
-          "confidence": 60,
-          "trend": 0.0,
-          "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 0.26
-          },
-          "model": {
-            "projection": 0.4149600000000003,
-            "weightedAverage": 0.42000000000000026,
-            "recentAverage": 0.42000000000000026,
-            "trend": 0.0,
-            "standardDeviation": 2.5,
-            "games": 1,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 1.1207,
-          "projectionBeforeMatchup": 0.23
-        },
-        {
           "id": "7538",
           "sleeperId": "7538",
           "name": "Zach Wilson",
@@ -1381177,19 +1381118,19 @@
           "id": "11065",
           "sleeperId": "11065",
           "name": "Adrian Martinez",
-          "team": "SEA",
+          "team": "FA",
           "pos": "QB",
-          "opp": "vs DAL",
-          "injury": "Healthy",
+          "opp": "",
+          "injury": "FREE AGENT",
           "projection": 0.0,
-          "floor": 0,
-          "ceiling": 2.6,
-          "boom": 25,
-          "bust": 52,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
           "confidence": 60,
           "trend": 0.0,
           "flexEligible": false,
-          "probabilityMethod": "empirical_position_residuals",
+          "probabilityMethod": "inactive_player",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -1381202,9 +1381143,7 @@
             "games": 1,
             "method": "historical_position_model"
           },
-          "projectionWeek": 13,
-          "matchupModifier": 1.15,
-          "projectionBeforeMatchup": 0.0
+          "projectionWeek": 13
         },
         {
           "id": "12361",
@@ -1382452,6 +1382391,39 @@
           },
           "model": {},
           "projectionWeek": 13
+        },
+        {
+          "id": "13272",
+          "sleeperId": "13272",
+          "name": "Carson Beck",
+          "team": "ARI",
+          "pos": "QB",
+          "opp": "vs PHI",
+          "injury": "Out",
+          "projection": 0.0,
+          "floor": 0,
+          "ceiling": 2.6,
+          "boom": 25,
+          "bust": 52,
+          "confidence": 60,
+          "trend": 0.0,
+          "flexEligible": false,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 0.4149600000000003,
+            "weightedAverage": 0.42000000000000026,
+            "recentAverage": 0.42000000000000026,
+            "trend": 0.0,
+            "standardDeviation": 2.5,
+            "games": 1,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 1.1207,
+          "projectionBeforeMatchup": 0.0
         },
         {
           "id": "91",
@@ -1392832,6 +1392804,39 @@
           "projectionBeforeMatchup": 3.73
         },
         {
+          "id": "9511",
+          "sleeperId": "9511",
+          "name": "Keaton Mitchell",
+          "team": "LAC",
+          "pos": "RB",
+          "opp": "@ TB",
+          "injury": "Healthy",
+          "projection": 3.36,
+          "floor": 0.0,
+          "ceiling": 8.1,
+          "boom": 19,
+          "bust": 23,
+          "confidence": 95,
+          "trend": -1.53,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 3.36
+          },
+          "model": {
+            "projection": 3.6942111111111116,
+            "weightedAverage": 3.9972222222222222,
+            "recentAverage": 3.75,
+            "trend": -1.5345238095238072,
+            "standardDeviation": 4.9639953666376435,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.9115,
+          "projectionBeforeMatchup": 3.69
+        },
+        {
           "id": "6130",
           "sleeperId": "6130",
           "name": "Devin Singletary",
@@ -1392997,39 +1393002,6 @@
           "projectionBeforeMatchup": 3.37
         },
         {
-          "id": "11647",
-          "sleeperId": "11647",
-          "name": "Kimani Vidal",
-          "team": "LAC",
-          "pos": "RB",
-          "opp": "@ TB",
-          "injury": "Doubtful",
-          "projection": 2.96,
-          "floor": 0.0,
-          "ceiling": 6.0,
-          "boom": 19,
-          "bust": 25,
-          "confidence": 95,
-          "trend": -0.83,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 2.96
-          },
-          "model": {
-            "projection": 5.905744444444445,
-            "weightedAverage": 6.3388888888888895,
-            "recentAverage": 5.575,
-            "trend": -0.8345238095238083,
-            "standardDeviation": 3.2651569640677307,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.9115,
-          "projectionBeforeMatchup": 3.25
-        },
-        {
           "id": "11577",
           "sleeperId": "11577",
           "name": "Will Shipley",
@@ -1393061,39 +1393033,6 @@
           "projectionWeek": 13,
           "matchupModifier": 1.15,
           "projectionBeforeMatchup": 3.19
-        },
-        {
-          "id": "9511",
-          "sleeperId": "9511",
-          "name": "Keaton Mitchell",
-          "team": "LAC",
-          "pos": "RB",
-          "opp": "@ TB",
-          "injury": "Questionable",
-          "projection": 2.86,
-          "floor": 0.0,
-          "ceiling": 7.6,
-          "boom": 19,
-          "bust": 26,
-          "confidence": 95,
-          "trend": -1.53,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 2.86
-          },
-          "model": {
-            "projection": 3.6942111111111116,
-            "weightedAverage": 3.9972222222222222,
-            "recentAverage": 3.75,
-            "trend": -1.5345238095238072,
-            "standardDeviation": 4.9639953666376435,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.9115,
-          "projectionBeforeMatchup": 3.14
         },
         {
           "id": "13305",
@@ -1393855,6 +1393794,39 @@
           "projectionBeforeMatchup": 1.38
         },
         {
+          "id": "7204",
+          "sleeperId": "7204",
+          "name": "Reggie Gilliam",
+          "team": "NE",
+          "pos": "RB",
+          "opp": "vs BUF",
+          "injury": "Healthy",
+          "projection": 1.28,
+          "floor": 0.0,
+          "ceiling": 3.7,
+          "boom": 19,
+          "bust": 40,
+          "confidence": 95,
+          "trend": 0.25,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 1.28
+          },
+          "model": {
+            "projection": 1.3742555555555556,
+            "weightedAverage": 1.2611111111111113,
+            "recentAverage": 1.65,
+            "trend": 0.24523809523809517,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.9365,
+          "projectionBeforeMatchup": 1.37
+        },
+        {
           "id": "11575",
           "sleeperId": "11575",
           "name": "Ray Davis",
@@ -1393886,39 +1393858,6 @@
           "projectionWeek": 13,
           "matchupModifier": 1.0506,
           "projectionBeforeMatchup": 1.22
-        },
-        {
-          "id": "7204",
-          "sleeperId": "7204",
-          "name": "Reggie Gilliam",
-          "team": "NE",
-          "pos": "RB",
-          "opp": "vs BUF",
-          "injury": "Questionable",
-          "projection": 1.1,
-          "floor": 0.0,
-          "ceiling": 3.6,
-          "boom": 19,
-          "bust": 42,
-          "confidence": 95,
-          "trend": 0.25,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 1.1
-          },
-          "model": {
-            "projection": 1.3742555555555556,
-            "weightedAverage": 1.2611111111111113,
-            "recentAverage": 1.65,
-            "trend": 0.24523809523809517,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.9365,
-          "projectionBeforeMatchup": 1.17
         },
         {
           "id": "13405",
@@ -1405283,6 +1405222,39 @@
           "projectionWeek": 13
         },
         {
+          "id": "11647",
+          "sleeperId": "11647",
+          "name": "Kimani Vidal",
+          "team": "LAC",
+          "pos": "RB",
+          "opp": "@ TB",
+          "injury": "Out",
+          "projection": 0.0,
+          "floor": 0,
+          "ceiling": 3.4,
+          "boom": 19,
+          "bust": 58,
+          "confidence": 95,
+          "trend": -0.83,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 5.905744444444445,
+            "weightedAverage": 6.3388888888888895,
+            "recentAverage": 5.575,
+            "trend": -0.8345238095238083,
+            "standardDeviation": 3.2651569640677307,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.9115,
+          "projectionBeforeMatchup": 0.0
+        },
+        {
           "id": "1463",
           "sleeperId": "1463",
           "name": "Knile Davis",
@@ -1413705,7 +1413677,7 @@
           "team": "BUF",
           "pos": "RB",
           "opp": "@ NE",
-          "injury": "Questionable",
+          "injury": "Healthy",
           "projection": 19.74,
           "floor": 16.6,
           "ceiling": 22.9,
@@ -1414159,7 +1414131,7 @@
           "team": "ARI",
           "pos": "RB",
           "opp": "vs PHI",
-          "injury": "Doubtful",
+          "injury": "Out",
           "projection": null,
           "floor": null,
           "ceiling": null,
@@ -1414506,6 +1414478,39 @@
           "projectionBeforeMatchup": 7.73
         },
         {
+          "id": "2505",
+          "sleeperId": "2505",
+          "name": "Darren Waller",
+          "team": "CAR",
+          "pos": "TE",
+          "opp": "@ MIN",
+          "injury": "Healthy",
+          "projection": 6.54,
+          "floor": 0.0,
+          "ceiling": 13.1,
+          "boom": 15,
+          "bust": 13,
+          "confidence": 95,
+          "trend": 0.06,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 6.54
+          },
+          "model": {
+            "projection": 7.686038730158729,
+            "weightedAverage": 7.277777777777778,
+            "recentAverage": 9.25,
+            "trend": 0.055952380952381225,
+            "standardDeviation": 7.385011364726723,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.85,
+          "projectionBeforeMatchup": 7.69
+        },
+        {
           "id": "3214",
           "sleeperId": "3214",
           "name": "Hunter Henry",
@@ -1414735,39 +1414740,6 @@
           "projectionWeek": 13,
           "matchupModifier": 0.85,
           "projectionBeforeMatchup": 6.73
-        },
-        {
-          "id": "2505",
-          "sleeperId": "2505",
-          "name": "Darren Waller",
-          "team": "CAR",
-          "pos": "TE",
-          "opp": "@ MIN",
-          "injury": "Questionable",
-          "projection": 5.55,
-          "floor": 0.0,
-          "ceiling": 12.1,
-          "boom": 15,
-          "bust": 13,
-          "confidence": 95,
-          "trend": 0.06,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 5.55
-          },
-          "model": {
-            "projection": 7.686038730158729,
-            "weightedAverage": 7.277777777777778,
-            "recentAverage": 9.25,
-            "trend": 0.055952380952381225,
-            "standardDeviation": 7.385011364726723,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.85,
-          "projectionBeforeMatchup": 6.53
         },
         {
           "id": "9480",
@@ -1415067,6 +1415039,39 @@
           "projectionBeforeMatchup": 6.04
         },
         {
+          "id": "7694",
+          "sleeperId": "7694",
+          "name": "Tommy Tremble",
+          "team": "CAR",
+          "pos": "TE",
+          "opp": "@ MIN",
+          "injury": "Healthy",
+          "projection": 4.89,
+          "floor": 0.0,
+          "ceiling": 10.8,
+          "boom": 15,
+          "bust": 13,
+          "confidence": 95,
+          "trend": -1.0,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 4.89
+          },
+          "model": {
+            "projection": 5.750073015873017,
+            "weightedAverage": 5.827777777777778,
+            "recentAverage": 6.375000000000001,
+            "trend": -1.0047619047619039,
+            "standardDeviation": 6.6798203568658945,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.85,
+          "projectionBeforeMatchup": 5.75
+        },
+        {
           "id": "12700",
           "sleeperId": "12700",
           "name": "Gavin Bartholomew",
@@ -1415298,39 +1415303,6 @@
           "projectionBeforeMatchup": 4.92
         },
         {
-          "id": "7694",
-          "sleeperId": "7694",
-          "name": "Tommy Tremble",
-          "team": "CAR",
-          "pos": "TE",
-          "opp": "@ MIN",
-          "injury": "Questionable",
-          "projection": 4.16,
-          "floor": 0.0,
-          "ceiling": 10.0,
-          "boom": 15,
-          "bust": 14,
-          "confidence": 95,
-          "trend": -1.0,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 4.16
-          },
-          "model": {
-            "projection": 5.750073015873017,
-            "weightedAverage": 5.827777777777778,
-            "recentAverage": 6.375000000000001,
-            "trend": -1.0047619047619039,
-            "standardDeviation": 6.6798203568658945,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.85,
-          "projectionBeforeMatchup": 4.89
-        },
-        {
           "id": "6001",
           "sleeperId": "6001",
           "name": "Drew Sample",
@@ -1415496,6 +1415468,39 @@
           "projectionBeforeMatchup": 4.5
         },
         {
+          "id": "7002",
+          "sleeperId": "7002",
+          "name": "Juwan Johnson",
+          "team": "NO",
+          "pos": "TE",
+          "opp": "vs GB",
+          "injury": "Healthy",
+          "projection": 3.75,
+          "floor": 0.0,
+          "ceiling": 10.8,
+          "boom": 15,
+          "bust": 16,
+          "confidence": 95,
+          "trend": -2.14,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 3.75
+          },
+          "model": {
+            "projection": 4.41144253968254,
+            "weightedAverage": 4.844444444444445,
+            "recentAverage": 4.4750000000000005,
+            "trend": -2.13690476190476,
+            "standardDeviation": 7.937602642755917,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.85,
+          "projectionBeforeMatchup": 4.41
+        },
+        {
           "id": "7828",
           "sleeperId": "7828",
           "name": "Noah Gray",
@@ -1415659,39 +1415664,6 @@
           "projectionWeek": 13,
           "matchupModifier": 0.85,
           "projectionBeforeMatchup": 3.88
-        },
-        {
-          "id": "7002",
-          "sleeperId": "7002",
-          "name": "Juwan Johnson",
-          "team": "NO",
-          "pos": "TE",
-          "opp": "vs GB",
-          "injury": "Questionable",
-          "projection": 3.19,
-          "floor": 0.0,
-          "ceiling": 10.2,
-          "boom": 15,
-          "bust": 20,
-          "confidence": 95,
-          "trend": -2.14,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 3.19
-          },
-          "model": {
-            "projection": 4.41144253968254,
-            "weightedAverage": 4.844444444444445,
-            "recentAverage": 4.4750000000000005,
-            "trend": -2.13690476190476,
-            "standardDeviation": 7.937602642755917,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.85,
-          "projectionBeforeMatchup": 3.75
         },
         {
           "id": "4995",
@@ -1416486,6 +1416458,39 @@
           "projectionBeforeMatchup": 2.34
         },
         {
+          "id": "5857",
+          "sleeperId": "5857",
+          "name": "Noah Fant",
+          "team": "NO",
+          "pos": "TE",
+          "opp": "vs GB",
+          "injury": "Healthy",
+          "projection": 1.82,
+          "floor": 0.0,
+          "ceiling": 7.4,
+          "boom": 15,
+          "bust": 33,
+          "confidence": 95,
+          "trend": -1.33,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 1.82
+          },
+          "model": {
+            "projection": 2.137246349206349,
+            "weightedAverage": 2.461111111111111,
+            "recentAverage": 2.0,
+            "trend": -1.3297619047619038,
+            "standardDeviation": 6.32284689496297,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.85,
+          "projectionBeforeMatchup": 2.14
+        },
+        {
           "id": "11082",
           "sleeperId": "11082",
           "name": "Ben Sims",
@@ -1416644,39 +1416649,6 @@
             "trend": 0.7028571428571425,
             "standardDeviation": 2.5,
             "games": 6,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.85,
-          "projectionBeforeMatchup": 1.82
-        },
-        {
-          "id": "5857",
-          "sleeperId": "5857",
-          "name": "Noah Fant",
-          "team": "NO",
-          "pos": "TE",
-          "opp": "vs GB",
-          "injury": "Questionable",
-          "projection": 1.55,
-          "floor": 0.0,
-          "ceiling": 7.2,
-          "boom": 15,
-          "bust": 36,
-          "confidence": 95,
-          "trend": -1.33,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 1.55
-          },
-          "model": {
-            "projection": 2.137246349206349,
-            "weightedAverage": 2.461111111111111,
-            "recentAverage": 2.0,
-            "trend": -1.3297619047619038,
-            "standardDeviation": 6.32284689496297,
-            "games": 8,
             "method": "historical_position_model"
           },
           "projectionWeek": 13,
@@ -1423685,7 +1423657,7 @@
           "team": "CAR",
           "pos": "TE",
           "opp": "@ MIN",
-          "injury": "Healthy",
+          "injury": "Questionable",
           "projection": 0.0,
           "floor": 0,
           "ceiling": 2.6,
@@ -1436089,6 +1436061,39 @@
           "projectionBeforeMatchup": 10.91
         },
         {
+          "id": "4177",
+          "sleeperId": "4177",
+          "name": "Mack Hollins",
+          "team": "NE",
+          "pos": "WR",
+          "opp": "vs BUF",
+          "injury": "Healthy",
+          "projection": 9.13,
+          "floor": 5.3,
+          "ceiling": 13.0,
+          "boom": 17,
+          "bust": 16,
+          "confidence": 95,
+          "trend": -0.19,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 9.13
+          },
+          "model": {
+            "projection": 10.535427380952378,
+            "weightedAverage": 10.819444444444443,
+            "recentAverage": 10.725,
+            "trend": -0.18690476190476135,
+            "standardDeviation": 4.2778290555574365,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.8658,
+          "projectionBeforeMatchup": 10.54
+        },
+        {
           "id": "13294",
           "sleeperId": "13294",
           "name": "Makai Lemon",
@@ -1436386,39 +1436391,6 @@
           "projectionBeforeMatchup": 9.07
         },
         {
-          "id": "4177",
-          "sleeperId": "4177",
-          "name": "Mack Hollins",
-          "team": "NE",
-          "pos": "WR",
-          "opp": "vs BUF",
-          "injury": "Questionable",
-          "projection": 7.76,
-          "floor": 3.9,
-          "ceiling": 11.6,
-          "boom": 17,
-          "bust": 16,
-          "confidence": 95,
-          "trend": -0.19,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 7.76
-          },
-          "model": {
-            "projection": 10.535427380952378,
-            "weightedAverage": 10.819444444444443,
-            "recentAverage": 10.725,
-            "trend": -0.18690476190476135,
-            "standardDeviation": 4.2778290555574365,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.8658,
-          "projectionBeforeMatchup": 8.96
-        },
-        {
           "id": "12492",
           "sleeperId": "12492",
           "name": "Pat Bryant",
@@ -1436516,6 +1436488,72 @@
           "projectionWeek": 13,
           "matchupModifier": 0.8898,
           "projectionBeforeMatchup": 8.79
+        },
+        {
+          "id": "6783",
+          "sleeperId": "6783",
+          "name": "Jerry Jeudy",
+          "team": "CLE",
+          "pos": "WR",
+          "opp": "vs CIN",
+          "injury": "Healthy",
+          "projection": 8.51,
+          "floor": 3.1,
+          "ceiling": 13.9,
+          "boom": 17,
+          "bust": 16,
+          "confidence": 95,
+          "trend": 0.96,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 8.51
+          },
+          "model": {
+            "projection": 8.559518095238095,
+            "weightedAverage": 8.819444444444445,
+            "recentAverage": 8.275,
+            "trend": 0.9595238095238094,
+            "standardDeviation": 5.266063859414219,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.9939,
+          "projectionBeforeMatchup": 8.56
+        },
+        {
+          "id": "5846",
+          "sleeperId": "5846",
+          "name": "DK Metcalf",
+          "team": "PIT",
+          "pos": "WR",
+          "opp": "vs HOU",
+          "injury": "Healthy",
+          "projection": 8.38,
+          "floor": 0.9,
+          "ceiling": 15.9,
+          "boom": 17,
+          "bust": 16,
+          "confidence": 95,
+          "trend": -0.82,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 8.38
+          },
+          "model": {
+            "projection": 8.382973571428572,
+            "weightedAverage": 9.083333333333334,
+            "recentAverage": 7.65,
+            "trend": -0.8178571428571413,
+            "standardDeviation": 7.20613577842819,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.9995,
+          "projectionBeforeMatchup": 8.38
         },
         {
           "id": "5947",
@@ -1436716,39 +1436754,6 @@
           "projectionBeforeMatchup": 7.67
         },
         {
-          "id": "12540",
-          "sleeperId": "12540",
-          "name": "Chimere Dike",
-          "team": "TEN",
-          "pos": "WR",
-          "opp": "vs WAS",
-          "injury": "Questionable",
-          "projection": 6.48,
-          "floor": 0.8,
-          "ceiling": 12.2,
-          "boom": 17,
-          "bust": 16,
-          "confidence": 95,
-          "trend": 1.34,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 6.48
-          },
-          "model": {
-            "projection": 8.969346666666665,
-            "weightedAverage": 8.152777777777779,
-            "recentAverage": 11.1,
-            "trend": 1.3416666666666663,
-            "standardDeviation": 6.4724553742323,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.85,
-          "projectionBeforeMatchup": 7.62
-        },
-        {
           "id": "4039",
           "sleeperId": "4039",
           "name": "Cooper Kupp",
@@ -1436914,39 +1436919,6 @@
           "projectionBeforeMatchup": 7.43
         },
         {
-          "id": "6783",
-          "sleeperId": "6783",
-          "name": "Jerry Jeudy",
-          "team": "CLE",
-          "pos": "WR",
-          "opp": "vs CIN",
-          "injury": "Questionable",
-          "projection": 7.24,
-          "floor": 1.8,
-          "ceiling": 12.7,
-          "boom": 17,
-          "bust": 16,
-          "confidence": 95,
-          "trend": 0.96,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 7.24
-          },
-          "model": {
-            "projection": 8.559518095238095,
-            "weightedAverage": 8.819444444444445,
-            "recentAverage": 8.275,
-            "trend": 0.9595238095238094,
-            "standardDeviation": 5.266063859414219,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.9939,
-          "projectionBeforeMatchup": 7.28
-        },
-        {
           "id": "10221",
           "sleeperId": "10221",
           "name": "Ronnie Bell",
@@ -1437044,39 +1437016,6 @@
           "projectionWeek": 13,
           "matchupModifier": 0.9995,
           "projectionBeforeMatchup": 7.15
-        },
-        {
-          "id": "5846",
-          "sleeperId": "5846",
-          "name": "DK Metcalf",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "vs HOU",
-          "injury": "Questionable",
-          "projection": 7.13,
-          "floor": 0.0,
-          "ceiling": 14.6,
-          "boom": 17,
-          "bust": 16,
-          "confidence": 95,
-          "trend": -0.82,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 7.13
-          },
-          "model": {
-            "projection": 8.382973571428572,
-            "weightedAverage": 9.083333333333334,
-            "recentAverage": 7.65,
-            "trend": -0.8178571428571413,
-            "standardDeviation": 7.20613577842819,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.9995,
-          "projectionBeforeMatchup": 7.13
         },
         {
           "id": "12483",
@@ -1437308,39 +1437247,6 @@
           "projectionWeek": 13,
           "matchupModifier": 1.0715,
           "projectionBeforeMatchup": 6.5
-        },
-        {
-          "id": "8119",
-          "sleeperId": "8119",
-          "name": "Jahan Dotson",
-          "team": "ATL",
-          "pos": "WR",
-          "opp": "vs DET",
-          "injury": "Questionable",
-          "projection": 6.5,
-          "floor": 0.5,
-          "ceiling": 12.5,
-          "boom": 17,
-          "bust": 16,
-          "confidence": 95,
-          "trend": -0.03,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 6.5
-          },
-          "model": {
-            "projection": 7.580780714285715,
-            "weightedAverage": 8.291666666666668,
-            "recentAverage": 6.5,
-            "trend": -0.02857142857142822,
-            "standardDeviation": 5.7549357697793395,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 1.009,
-          "projectionBeforeMatchup": 6.44
         },
         {
           "id": "10213",
@@ -1437902,39 +1437808,6 @@
           "projectionWeek": 13,
           "matchupModifier": 1.15,
           "projectionBeforeMatchup": 5.11
-        },
-        {
-          "id": "8917",
-          "sleeperId": "8917",
-          "name": "KaVontae Turpin",
-          "team": "DAL",
-          "pos": "WR",
-          "opp": "@ SEA",
-          "injury": "Questionable",
-          "projection": 4.26,
-          "floor": 0.1,
-          "ceiling": 8.4,
-          "boom": 17,
-          "bust": 16,
-          "confidence": 95,
-          "trend": 1.05,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 4.26
-          },
-          "model": {
-            "projection": 5.8903154761904775,
-            "weightedAverage": 5.872222222222224,
-            "recentAverage": 6.025,
-            "trend": 1.0476190476190474,
-            "standardDeviation": 4.716839135329022,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.85,
-          "projectionBeforeMatchup": 5.01
         },
         {
           "id": "13075",
@@ -1439818,39 +1439691,6 @@
           "projectionBeforeMatchup": 2.01
         },
         {
-          "id": "13380",
-          "sleeperId": "13380",
-          "name": "Brenen Thompson",
-          "team": "LAC",
-          "pos": "WR",
-          "opp": "@ TB",
-          "injury": "Questionable",
-          "projection": 2.06,
-          "floor": 0.0,
-          "ceiling": 4.9,
-          "boom": 17,
-          "bust": 35,
-          "confidence": 60,
-          "trend": 0.0,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 2.06
-          },
-          "model": {
-            "projection": 2.2493999999999996,
-            "weightedAverage": 2.3,
-            "recentAverage": 2.3,
-            "trend": 0.0,
-            "standardDeviation": 2.5,
-            "games": 1,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 1.0783,
-          "projectionBeforeMatchup": 1.91
-        },
-        {
           "id": "8756",
           "sleeperId": "8756",
           "name": "Brandon Johnson",
@@ -1440080,39 +1439920,6 @@
           "projectionWeek": 13,
           "matchupModifier": 1.15,
           "projectionBeforeMatchup": 1.46
-        },
-        {
-          "id": "11056",
-          "sleeperId": "11056",
-          "name": "Jared Wayne",
-          "team": "MIA",
-          "pos": "WR",
-          "opp": "@ DEN",
-          "injury": "Questionable",
-          "projection": 1.3,
-          "floor": 0.0,
-          "ceiling": 3.6,
-          "boom": 17,
-          "bust": 40,
-          "confidence": 85,
-          "trend": -0.83,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 1.3
-          },
-          "model": {
-            "projection": 1.711430142857143,
-            "weightedAverage": 1.7285714285714289,
-            "recentAverage": 2.075,
-            "trend": -0.8257142857142858,
-            "standardDeviation": 2.5,
-            "games": 6,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.8966,
-          "projectionBeforeMatchup": 1.45
         },
         {
           "id": "5374",
@@ -1440412,39 +1440219,6 @@
           "projectionBeforeMatchup": 1.22
         },
         {
-          "id": "11617",
-          "sleeperId": "11617",
-          "name": "Malachi Corley",
-          "team": "CLE",
-          "pos": "WR",
-          "opp": "vs CIN",
-          "injury": "Questionable",
-          "projection": 1.2,
-          "floor": 0.0,
-          "ceiling": 3.8,
-          "boom": 17,
-          "bust": 43,
-          "confidence": 95,
-          "trend": 0.4,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 1.2
-          },
-          "model": {
-            "projection": 1.422330238095238,
-            "weightedAverage": 1.3027777777777778,
-            "recentAverage": 1.675,
-            "trend": 0.3988095238095237,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.9939,
-          "projectionBeforeMatchup": 1.21
-        },
-        {
           "id": "8223",
           "sleeperId": "8223",
           "name": "Velus Jones Jr.",
@@ -1440476,39 +1440250,6 @@
           "projectionWeek": 13,
           "matchupModifier": 1.15,
           "projectionBeforeMatchup": 1.21
-        },
-        {
-          "id": "10234",
-          "sleeperId": "10234",
-          "name": "Derius Davis",
-          "team": "LAC",
-          "pos": "WR",
-          "opp": "@ TB",
-          "injury": "Questionable",
-          "projection": 1.29,
-          "floor": 0.0,
-          "ceiling": 4.6,
-          "boom": 17,
-          "bust": 43,
-          "confidence": 95,
-          "trend": -0.07,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 1.29
-          },
-          "model": {
-            "projection": 1.4102992857142855,
-            "weightedAverage": 1.1916666666666667,
-            "recentAverage": 2.05,
-            "trend": -0.07142857142857144,
-            "standardDeviation": 2.977414986191881,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 1.0783,
-          "projectionBeforeMatchup": 1.2
         },
         {
           "id": "5773",
@@ -1441301,39 +1441042,6 @@
           "projectionWeek": 13,
           "matchupModifier": 0.9775,
           "projectionBeforeMatchup": 0.24
-        },
-        {
-          "id": "11650",
-          "sleeperId": "11650",
-          "name": "Luke McCaffrey",
-          "team": "WAS",
-          "pos": "WR",
-          "opp": "@ TEN",
-          "injury": "Questionable",
-          "projection": 0.26,
-          "floor": 0.0,
-          "ceiling": 3.2,
-          "boom": 17,
-          "bust": 54,
-          "confidence": 95,
-          "trend": 0.02,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 0.26
-          },
-          "model": {
-            "projection": 0.2713561904761904,
-            "weightedAverage": 0.2222222222222222,
-            "recentAverage": 0.4,
-            "trend": 0.01904761904761904,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 1.15,
-          "projectionBeforeMatchup": 0.23
         },
         {
           "id": "8527",
@@ -1444956,6 +1444664,39 @@
           "projectionWeek": 13
         },
         {
+          "id": "13380",
+          "sleeperId": "13380",
+          "name": "Brenen Thompson",
+          "team": "LAC",
+          "pos": "WR",
+          "opp": "@ TB",
+          "injury": "Out",
+          "projection": 0.0,
+          "floor": 0,
+          "ceiling": 2.6,
+          "boom": 17,
+          "bust": 60,
+          "confidence": 60,
+          "trend": 0.0,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 2.2493999999999996,
+            "weightedAverage": 2.3,
+            "recentAverage": 2.3,
+            "trend": 0.0,
+            "standardDeviation": 2.5,
+            "games": 1,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 1.0783,
+          "projectionBeforeMatchup": 0.0
+        },
+        {
           "id": "7584",
           "sleeperId": "7584",
           "name": "Brennan Eagles",
@@ -1446663,6 +1446404,39 @@
           },
           "model": {},
           "projectionWeek": 13
+        },
+        {
+          "id": "12540",
+          "sleeperId": "12540",
+          "name": "Chimere Dike",
+          "team": "TEN",
+          "pos": "WR",
+          "opp": "vs WAS",
+          "injury": "Out",
+          "projection": 0.0,
+          "floor": 0,
+          "ceiling": 6.7,
+          "boom": 17,
+          "bust": 60,
+          "confidence": 95,
+          "trend": 1.34,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 8.969346666666665,
+            "weightedAverage": 8.152777777777779,
+            "recentAverage": 11.1,
+            "trend": 1.3416666666666663,
+            "standardDeviation": 6.4724553742323,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.85,
+          "projectionBeforeMatchup": 0.0
         },
         {
           "id": "12100",
@@ -1450753,6 +1450527,39 @@
           },
           "model": {},
           "projectionWeek": 13
+        },
+        {
+          "id": "10234",
+          "sleeperId": "10234",
+          "name": "Derius Davis",
+          "team": "LAC",
+          "pos": "WR",
+          "opp": "@ TB",
+          "injury": "Out",
+          "projection": 0.0,
+          "floor": 0,
+          "ceiling": 3.1,
+          "boom": 17,
+          "bust": 60,
+          "confidence": 95,
+          "trend": -0.07,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 1.4102992857142855,
+            "weightedAverage": 1.1916666666666667,
+            "recentAverage": 2.05,
+            "trend": -0.07142857142857144,
+            "standardDeviation": 2.977414986191881,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 1.0783,
+          "projectionBeforeMatchup": 0.0
         },
         {
           "id": "7100",
@@ -1456047,6 +1455854,39 @@
           "projectionWeek": 13
         },
         {
+          "id": "8119",
+          "sleeperId": "8119",
+          "name": "Jahan Dotson",
+          "team": "ATL",
+          "pos": "WR",
+          "opp": "vs DET",
+          "injury": "Out",
+          "projection": 0.0,
+          "floor": 0,
+          "ceiling": 6.0,
+          "boom": 17,
+          "bust": 60,
+          "confidence": 95,
+          "trend": -0.03,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 7.580780714285715,
+            "weightedAverage": 8.291666666666668,
+            "recentAverage": 6.5,
+            "trend": -0.02857142857142822,
+            "standardDeviation": 5.7549357697793395,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 1.009,
+          "projectionBeforeMatchup": 0.0
+        },
+        {
           "id": "13041",
           "sleeperId": "13041",
           "name": "Jahmal Banks",
@@ -1457373,6 +1457213,39 @@
           },
           "model": {},
           "projectionWeek": 13
+        },
+        {
+          "id": "11056",
+          "sleeperId": "11056",
+          "name": "Jared Wayne",
+          "team": "MIA",
+          "pos": "WR",
+          "opp": "@ DEN",
+          "injury": "Out",
+          "projection": 0.0,
+          "floor": 0,
+          "ceiling": 2.6,
+          "boom": 17,
+          "bust": 60,
+          "confidence": 85,
+          "trend": -0.83,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 1.711430142857143,
+            "weightedAverage": 1.7285714285714289,
+            "recentAverage": 2.075,
+            "trend": -0.8257142857142858,
+            "standardDeviation": 2.5,
+            "games": 6,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.8966,
+          "projectionBeforeMatchup": 0.0
         },
         {
           "id": "1215",
@@ -1461602,6 +1461475,39 @@
           "projectionWeek": 13
         },
         {
+          "id": "8917",
+          "sleeperId": "8917",
+          "name": "KaVontae Turpin",
+          "team": "DAL",
+          "pos": "WR",
+          "opp": "@ SEA",
+          "injury": "Out",
+          "projection": 0.0,
+          "floor": 0,
+          "ceiling": 4.9,
+          "boom": 17,
+          "bust": 60,
+          "confidence": 95,
+          "trend": 1.05,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 5.8903154761904775,
+            "weightedAverage": 5.872222222222224,
+            "recentAverage": 6.025,
+            "trend": 1.0476190476190474,
+            "standardDeviation": 4.716839135329022,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.85,
+          "projectionBeforeMatchup": 0.0
+        },
+        {
           "id": "7606",
           "sleeperId": "7606",
           "name": "Kadarius Toney",
@@ -1464888,6 +1464794,39 @@
           "projectionWeek": 13
         },
         {
+          "id": "11650",
+          "sleeperId": "11650",
+          "name": "Luke McCaffrey",
+          "team": "WAS",
+          "pos": "WR",
+          "opp": "@ TEN",
+          "injury": "Out",
+          "projection": 0.0,
+          "floor": 0,
+          "ceiling": 2.6,
+          "boom": 17,
+          "bust": 60,
+          "confidence": 95,
+          "trend": 0.02,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 0.2713561904761904,
+            "weightedAverage": 0.2222222222222222,
+            "recentAverage": 0.4,
+            "trend": 0.01904761904761904,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 1.15,
+          "projectionBeforeMatchup": 0.0
+        },
+        {
           "id": "13617",
           "sleeperId": "13617",
           "name": "Luke Wysong",
@@ -1465047,6 +1464986,39 @@
           },
           "model": {},
           "projectionWeek": 13
+        },
+        {
+          "id": "11617",
+          "sleeperId": "11617",
+          "name": "Malachi Corley",
+          "team": "CLE",
+          "pos": "WR",
+          "opp": "vs CIN",
+          "injury": "Out",
+          "projection": 0.0,
+          "floor": 0,
+          "ceiling": 2.6,
+          "boom": 17,
+          "bust": 60,
+          "confidence": 95,
+          "trend": 0.4,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 1.422330238095238,
+            "weightedAverage": 1.3027777777777778,
+            "recentAverage": 1.675,
+            "trend": 0.3988095238095237,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.9939,
+          "projectionBeforeMatchup": 0.0
         },
         {
           "id": "4243",
@@ -1478409,7 +1478381,7 @@
           "team": "CLE",
           "pos": "WR",
           "opp": "vs CIN",
-          "injury": "Questionable",
+          "injury": "Healthy",
           "projection": 12.11,
           "floor": 5.0,
           "ceiling": 19.2,
@@ -1479669,7 +1479641,7 @@
               "lineupSlotId": 4,
               "lineupSlot": "WR",
               "starter": true,
-              "injuryStatus": "QUESTIONABLE",
+              "injuryStatus": "OUT",
               "eligibleSlots": [
                 3,
                 4,
@@ -1479682,9 +1479654,9 @@
               "matchMethod": "exact_name",
               "matchConfidence": 0.99,
               "modelPlayerId": "12540",
-              "projection": 6.48,
+              "projection": 0.0,
               "boom": 17,
-              "bust": 16,
+              "bust": 60,
               "confidence": 95
             },
             {
@@ -1480580,7 +1480552,7 @@
               "lineupSlotId": 6,
               "lineupSlot": "TE",
               "starter": true,
-              "injuryStatus": "QUESTIONABLE",
+              "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 5,
                 6,
@@ -1480592,7 +1480564,7 @@
               "matchMethod": "espn_id",
               "matchConfidence": 1.0,
               "modelPlayerId": "2505",
-              "projection": 5.55,
+              "projection": 6.54,
               "boom": 15,
               "bust": 13,
               "confidence": 95
@@ -1481348,7 +1481320,7 @@
               "lineupSlotId": 4,
               "lineupSlot": "WR",
               "starter": true,
-              "injuryStatus": "QUESTIONABLE",
+              "injuryStatus": "OUT",
               "eligibleSlots": [
                 3,
                 4,
@@ -1481825,7 +1481797,7 @@
               "lineupSlotId": 20,
               "lineupSlot": "BENCH",
               "starter": false,
-              "injuryStatus": "QUESTIONABLE",
+              "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 25,
                 3,
@@ -1483386,7 +1483358,7 @@
               "lineupSlotId": 2,
               "lineupSlot": "RB",
               "starter": true,
-              "injuryStatus": "QUESTIONABLE",
+              "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 2,
                 3,
@@ -1483622,7 +1483594,7 @@
               "lineupSlotId": 0,
               "lineupSlot": "QB",
               "starter": true,
-              "injuryStatus": "ACTIVE",
+              "injuryStatus": "QUESTIONABLE",
               "eligibleSlots": [
                 0,
                 7,
@@ -1483632,9 +1483604,9 @@
               "matchMethod": "espn_id",
               "matchConfidence": 1.0,
               "modelPlayerId": "6770",
-              "projection": 21.97,
-              "boom": 14,
-              "bust": 15,
+              "projection": 18.68,
+              "boom": 17,
+              "bust": 19,
               "confidence": 95
             },
             {
@@ -1484615,7 +1484587,7 @@
               "lineupSlotId": 23,
               "lineupSlot": "FLEX",
               "starter": true,
-              "injuryStatus": "QUESTIONABLE",
+              "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 3,
                 4,
@@ -1484628,7 +1484600,7 @@
               "matchMethod": "espn_id",
               "matchConfidence": 1.0,
               "modelPlayerId": "5846",
-              "projection": 7.13,
+              "projection": 8.38,
               "boom": 17,
               "bust": 16,
               "confidence": 95
@@ -1484698,7 +1484670,7 @@
               "lineupSlotId": 20,
               "lineupSlot": "BENCH",
               "starter": false,
-              "injuryStatus": "QUESTIONABLE",
+              "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 0,
                 7,
@@ -1484874,31 +1484846,6 @@
               "confidence": 95
             },
             {
-              "espnId": "4363538",
-              "sleeperId": "10955",
-              "name": "Chad Ryland",
-              "nameKey": "chad ryland",
-              "canonicalName": "chad ryland",
-              "proTeam": "ARI",
-              "position": "K",
-              "lineupSlotId": 17,
-              "lineupSlot": "K",
-              "starter": true,
-              "injuryStatus": "ACTIVE",
-              "eligibleSlots": [
-                17,
-                20,
-                21
-              ],
-              "matchMethod": "exact_name",
-              "matchConfidence": 0.99,
-              "modelPlayerId": "10955",
-              "projection": 5.43,
-              "boom": 17,
-              "bust": 14,
-              "confidence": 95
-            },
-            {
               "espnId": "4243331",
               "sleeperId": "8111",
               "name": "Cade Otton",
@@ -1484923,6 +1484870,32 @@
               "modelPlayerId": "8111",
               "projection": 4.33,
               "boom": 15,
+              "bust": 14,
+              "confidence": 95
+            },
+            {
+              "espnId": "5082424",
+              "sleeperId": "13833",
+              "name": "Dominic Zvada",
+              "nameKey": "dominic zvada",
+              "canonicalName": "dominic zvada",
+              "proTeam": "NYG",
+              "position": "K",
+              "lineupSlotId": 17,
+              "lineupSlot": "K",
+              "starter": true,
+              "injuryStatus": "ACTIVE",
+              "eligibleSlots": [
+                25,
+                17,
+                20,
+                21
+              ],
+              "matchMethod": "exact_name",
+              "matchConfidence": 0.99,
+              "modelPlayerId": "13833",
+              "projection": 10.48,
+              "boom": 17,
               "bust": 14,
               "confidence": 95
             }
@@ -1486522,7 +1486495,7 @@
           "matchMethod": "dst_team",
           "matchConfidence": 1.0
         },
-        "10955": {
+        "8111": {
           "isRostered": true,
           "ownerTeamId": 12,
           "ownerTeamName": "Team 12",
@@ -1486530,7 +1486503,7 @@
           "matchMethod": "exact_name",
           "matchConfidence": 0.99
         },
-        "8111": {
+        "13833": {
           "isRostered": true,
           "ownerTeamId": 12,
           "ownerTeamName": "Team 12",
@@ -1487255,35 +1487228,6 @@
               "confidence": 95
             },
             {
-              "espnId": "2976212",
-              "sleeperId": "2449",
-              "name": "Stefon Diggs",
-              "nameKey": "stefon diggs",
-              "canonicalName": "stefon diggs",
-              "proTeam": "WAS",
-              "position": "WR",
-              "lineupSlotId": 23,
-              "lineupSlot": "FLEX",
-              "starter": true,
-              "injuryStatus": "ACTIVE",
-              "eligibleSlots": [
-                3,
-                4,
-                5,
-                23,
-                7,
-                20,
-                21
-              ],
-              "matchMethod": "espn_id",
-              "matchConfidence": 1.0,
-              "modelPlayerId": "2449",
-              "projection": 14.28,
-              "boom": 17,
-              "bust": 16,
-              "confidence": 95
-            },
-            {
               "espnId": "4608686",
               "sleeperId": "12534",
               "name": "Kyle Monangai",
@@ -1487474,6 +1487418,34 @@
               "boom": 19,
               "bust": 16,
               "confidence": 95
+            },
+            {
+              "espnId": "4685382",
+              "sleeperId": "12507",
+              "name": "Omarion Hampton",
+              "nameKey": "omarion hampton",
+              "canonicalName": "omarion hampton",
+              "proTeam": "LAC",
+              "position": "RB",
+              "lineupSlotId": 23,
+              "lineupSlot": "FLEX",
+              "starter": true,
+              "injuryStatus": "ACTIVE",
+              "eligibleSlots": [
+                2,
+                3,
+                23,
+                7,
+                20,
+                21
+              ],
+              "matchMethod": "exact_name",
+              "matchConfidence": 0.99,
+              "modelPlayerId": "12507",
+              "projection": 11.21,
+              "boom": 19,
+              "bust": 16,
+              "confidence": 95
             }
           ]
         },
@@ -1487609,7 +1487581,7 @@
               "lineupSlotId": 0,
               "lineupSlot": "QB",
               "starter": true,
-              "injuryStatus": "ACTIVE",
+              "injuryStatus": "QUESTIONABLE",
               "eligibleSlots": [
                 0,
                 7,
@@ -1487619,9 +1487591,9 @@
               "matchMethod": "espn_id",
               "matchConfidence": 1.0,
               "modelPlayerId": "6770",
-              "projection": 21.97,
-              "boom": 14,
-              "bust": 15,
+              "projection": 18.68,
+              "boom": 17,
+              "bust": 19,
               "confidence": 95
             },
             {
@@ -1488675,7 +1488647,7 @@
               "lineupSlotId": 20,
               "lineupSlot": "BENCH",
               "starter": false,
-              "injuryStatus": "QUESTIONABLE",
+              "injuryStatus": "OUT",
               "eligibleSlots": [
                 3,
                 4,
@@ -1489149,7 +1489121,7 @@
               "lineupSlotId": 20,
               "lineupSlot": "BENCH",
               "starter": false,
-              "injuryStatus": "QUESTIONABLE",
+              "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 25,
                 3,
@@ -1489761,34 +1489733,6 @@
               "confidence": 95
             },
             {
-              "espnId": "4685382",
-              "sleeperId": "12507",
-              "name": "Omarion Hampton",
-              "nameKey": "omarion hampton",
-              "canonicalName": "omarion hampton",
-              "proTeam": "LAC",
-              "position": "RB",
-              "lineupSlotId": 20,
-              "lineupSlot": "BENCH",
-              "starter": false,
-              "injuryStatus": "ACTIVE",
-              "eligibleSlots": [
-                2,
-                3,
-                23,
-                7,
-                20,
-                21
-              ],
-              "matchMethod": "exact_name",
-              "matchConfidence": 0.99,
-              "modelPlayerId": "12507",
-              "projection": 11.21,
-              "boom": 19,
-              "bust": 16,
-              "confidence": 95
-            },
-            {
               "espnId": "4879194",
               "sleeperId": "13394",
               "name": "Josh Cameron",
@@ -1489796,9 +1489740,9 @@
               "canonicalName": "josh cameron",
               "proTeam": "JAX",
               "position": "WR",
-              "lineupSlotId": 4,
-              "lineupSlot": "WR",
-              "starter": true,
+              "lineupSlotId": 20,
+              "lineupSlot": "BENCH",
+              "starter": false,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 25,
@@ -1489814,6 +1489758,35 @@
               "matchConfidence": 0.99,
               "modelPlayerId": "13394",
               "projection": 8.04,
+              "boom": 17,
+              "bust": 16,
+              "confidence": 95
+            },
+            {
+              "espnId": "2976212",
+              "sleeperId": "2449",
+              "name": "Stefon Diggs",
+              "nameKey": "stefon diggs",
+              "canonicalName": "stefon diggs",
+              "proTeam": "WAS",
+              "position": "WR",
+              "lineupSlotId": 4,
+              "lineupSlot": "WR",
+              "starter": true,
+              "injuryStatus": "ACTIVE",
+              "eligibleSlots": [
+                3,
+                4,
+                5,
+                23,
+                7,
+                20,
+                21
+              ],
+              "matchMethod": "espn_id",
+              "matchConfidence": 1.0,
+              "modelPlayerId": "2449",
+              "projection": 14.28,
               "boom": 17,
               "bust": 16,
               "confidence": 95
@@ -1490314,7 +1490287,7 @@
               "lineupSlotId": 2,
               "lineupSlot": "RB",
               "starter": true,
-              "injuryStatus": "QUESTIONABLE",
+              "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 2,
                 3,
@@ -1490540,7 +1490513,7 @@
               "lineupSlotId": 4,
               "lineupSlot": "WR",
               "starter": true,
-              "injuryStatus": "QUESTIONABLE",
+              "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 3,
                 4,
@@ -1490553,7 +1490526,7 @@
               "matchMethod": "espn_id",
               "matchConfidence": 1.0,
               "modelPlayerId": "5846",
-              "projection": 7.13,
+              "projection": 8.38,
               "boom": 17,
               "bust": 16,
               "confidence": 95
@@ -1491080,7 +1491053,7 @@
               "lineupSlotId": 0,
               "lineupSlot": "QB",
               "starter": true,
-              "injuryStatus": "QUESTIONABLE",
+              "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 0,
                 7,
@@ -1491435,14 +1491408,6 @@
           "matchMethod": "exact_name",
           "matchConfidence": 0.99
         },
-        "2449": {
-          "isRostered": true,
-          "ownerTeamId": 2,
-          "ownerTeamName": "Team 2",
-          "isMyTeam": false,
-          "matchMethod": "espn_id",
-          "matchConfidence": 1.0
-        },
         "12534": {
           "isRostered": true,
           "ownerTeamId": 2,
@@ -1491498,6 +1491463,14 @@
           "isMyTeam": false,
           "matchMethod": "espn_id",
           "matchConfidence": 1.0
+        },
+        "12507": {
+          "isRostered": true,
+          "ownerTeamId": 2,
+          "ownerTeamName": "Team 2",
+          "isMyTeam": false,
+          "matchMethod": "exact_name",
+          "matchConfidence": 0.99
         },
         "4866": {
           "isRostered": true,
@@ -1492147,14 +1492120,6 @@
           "matchMethod": "dst_team",
           "matchConfidence": 1.0
         },
-        "12507": {
-          "isRostered": true,
-          "ownerTeamId": 9,
-          "ownerTeamName": "Team 9",
-          "isMyTeam": true,
-          "matchMethod": "exact_name",
-          "matchConfidence": 0.99
-        },
         "13394": {
           "isRostered": true,
           "ownerTeamId": 9,
@@ -1492162,6 +1492127,14 @@
           "isMyTeam": true,
           "matchMethod": "exact_name",
           "matchConfidence": 0.99
+        },
+        "2449": {
+          "isRostered": true,
+          "ownerTeamId": 9,
+          "ownerTeamName": "Team 9",
+          "isMyTeam": true,
+          "matchMethod": "espn_id",
+          "matchConfidence": 1.0
         },
         "9493": {
           "isRostered": true,
