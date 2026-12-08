@@ -18,7 +18,7 @@
     13
   ],
   "scoring": "PPR",
-  "generatedAt": "2026-12-07T08:32:18.054047+00:00",
+  "generatedAt": "2026-12-08T02:17:45.519413+00:00",
   "isDemo": false,
   "providers": [
     {
@@ -8165,29 +8165,6 @@
       "projectionWeek": 13
     },
     {
-      "id": "11931",
-      "sleeperId": "11931",
-      "name": "Austin Reed",
-      "team": "FA",
-      "pos": "QB",
-      "opp": "",
-      "injury": "FREE AGENT",
-      "projection": 0.0,
-      "floor": 0.0,
-      "ceiling": 0.0,
-      "boom": 0,
-      "bust": 100,
-      "confidence": 0,
-      "trend": null,
-      "flexEligible": false,
-      "probabilityMethod": "inactive_player",
-      "sources": {
-        "customNflverseModel": 0.0
-      },
-      "model": {},
-      "projectionWeek": 13
-    },
-    {
       "id": "3953",
       "sleeperId": "3953",
       "name": "Austin Trainor",
@@ -14452,7 +14429,7 @@
       "team": "SEA",
       "pos": "QB",
       "opp": "vs DAL",
-      "injury": "Healthy",
+      "injury": "Out",
       "projection": 0.0,
       "floor": 0,
       "ceiling": 2.6,
@@ -16861,6 +16838,29 @@
       "projectionBeforeMatchup": 6.21
     },
     {
+      "id": "11931",
+      "sleeperId": "11931",
+      "name": "Austin Reed",
+      "team": "BAL",
+      "pos": "QB",
+      "opp": "vs CIN",
+      "injury": "Healthy",
+      "projection": null,
+      "floor": null,
+      "ceiling": null,
+      "boom": null,
+      "bust": null,
+      "confidence": 0,
+      "trend": null,
+      "flexEligible": false,
+      "probabilityMethod": "no_projection",
+      "sources": {
+        "customNflverseModel": null
+      },
+      "model": {},
+      "projectionWeek": 13
+    },
+    {
       "id": "138",
       "sleeperId": "138",
       "name": "Ben Roethlisberger",
@@ -18445,39 +18445,6 @@
       "projectionBeforeMatchup": 12.07
     },
     {
-      "id": "8150",
-      "sleeperId": "8150",
-      "name": "Kyren Williams",
-      "team": "LAR",
-      "pos": "RB",
-      "opp": "vs KC",
-      "injury": "Healthy",
-      "projection": 10.04,
-      "floor": 1.4,
-      "ceiling": 18.6,
-      "boom": 19,
-      "bust": 16,
-      "confidence": 95,
-      "trend": -2.62,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 10.04
-      },
-      "model": {
-        "projection": 11.813744444444444,
-        "weightedAverage": 12.913888888888888,
-        "recentAverage": 10.925,
-        "trend": -2.6238095238095216,
-        "standardDeviation": 9.707544930178207,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.85,
-      "projectionBeforeMatchup": 11.81
-    },
-    {
       "id": "8155",
       "sleeperId": "8155",
       "name": "Breece Hall",
@@ -18707,6 +18674,39 @@
       "projectionWeek": 13,
       "matchupModifier": 1.1005,
       "projectionBeforeMatchup": 10.15
+    },
+    {
+      "id": "8150",
+      "sleeperId": "8150",
+      "name": "Kyren Williams",
+      "team": "LAR",
+      "pos": "RB",
+      "opp": "vs KC",
+      "injury": "Questionable",
+      "projection": 8.53,
+      "floor": 0.0,
+      "ceiling": 17.1,
+      "boom": 19,
+      "bust": 16,
+      "confidence": 95,
+      "trend": -2.62,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 8.53
+      },
+      "model": {
+        "projection": 11.813744444444444,
+        "weightedAverage": 12.913888888888888,
+        "recentAverage": 10.925,
+        "trend": -2.6238095238095216,
+        "standardDeviation": 9.707544930178207,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.85,
+      "projectionBeforeMatchup": 10.04
     },
     {
       "id": "10219",
@@ -19466,6 +19466,39 @@
       "projectionWeek": 13,
       "matchupModifier": 0.9365,
       "projectionBeforeMatchup": 4.6
+    },
+    {
+      "id": "6806",
+      "sleeperId": "6806",
+      "name": "J.K. Dobbins",
+      "team": "JAX",
+      "pos": "RB",
+      "opp": "@ CHI",
+      "injury": "Healthy",
+      "projection": 4.92,
+      "floor": 0.0,
+      "ceiling": 11.2,
+      "boom": 19,
+      "bust": 19,
+      "confidence": 95,
+      "trend": -1.33,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 4.92
+      },
+      "model": {
+        "projection": 4.488205555555555,
+        "weightedAverage": 5.361111111111111,
+        "recentAverage": 3.2,
+        "trend": -1.3297619047619043,
+        "standardDeviation": 5.5059545688541345,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 1.0954,
+      "projectionBeforeMatchup": 4.49
     },
     {
       "id": "10235",
@@ -20524,39 +20557,6 @@
       "projectionBeforeMatchup": 1.38
     },
     {
-      "id": "7204",
-      "sleeperId": "7204",
-      "name": "Reggie Gilliam",
-      "team": "NE",
-      "pos": "RB",
-      "opp": "vs BUF",
-      "injury": "Healthy",
-      "projection": 1.28,
-      "floor": 0.0,
-      "ceiling": 3.7,
-      "boom": 19,
-      "bust": 40,
-      "confidence": 95,
-      "trend": 0.25,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 1.28
-      },
-      "model": {
-        "projection": 1.3742555555555556,
-        "weightedAverage": 1.2611111111111113,
-        "recentAverage": 1.65,
-        "trend": 0.24523809523809517,
-        "standardDeviation": 2.5,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.9365,
-      "projectionBeforeMatchup": 1.37
-    },
-    {
       "id": "11575",
       "sleeperId": "11575",
       "name": "Ray Davis",
@@ -20588,6 +20588,39 @@
       "projectionWeek": 13,
       "matchupModifier": 1.0506,
       "projectionBeforeMatchup": 1.22
+    },
+    {
+      "id": "7204",
+      "sleeperId": "7204",
+      "name": "Reggie Gilliam",
+      "team": "NE",
+      "pos": "RB",
+      "opp": "vs BUF",
+      "injury": "Questionable",
+      "projection": 1.1,
+      "floor": 0.0,
+      "ceiling": 3.6,
+      "boom": 19,
+      "bust": 42,
+      "confidence": 95,
+      "trend": 0.25,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 1.1
+      },
+      "model": {
+        "projection": 1.3742555555555556,
+        "weightedAverage": 1.2611111111111113,
+        "recentAverage": 1.65,
+        "trend": 0.24523809523809517,
+        "standardDeviation": 2.5,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.9365,
+      "projectionBeforeMatchup": 1.17
     },
     {
       "id": "13405",
@@ -28389,37 +28422,6 @@
         "customNflverseModel": 0.0
       },
       "model": {},
-      "projectionWeek": 13
-    },
-    {
-      "id": "6806",
-      "sleeperId": "6806",
-      "name": "J.K. Dobbins",
-      "team": "FA",
-      "pos": "RB",
-      "opp": "",
-      "injury": "FREE AGENT",
-      "projection": 0.0,
-      "floor": 0.0,
-      "ceiling": 0.0,
-      "boom": 0,
-      "bust": 100,
-      "confidence": 95,
-      "trend": -1.33,
-      "flexEligible": true,
-      "probabilityMethod": "inactive_player",
-      "sources": {
-        "customNflverseModel": 0.0
-      },
-      "model": {
-        "projection": 4.488205555555555,
-        "weightedAverage": 5.361111111111111,
-        "recentAverage": 3.2,
-        "trend": -1.3297619047619043,
-        "standardDeviation": 5.5059545688541345,
-        "games": 8,
-        "method": "historical_position_model"
-      },
       "projectionWeek": 13
     },
     {
@@ -58682,7 +58684,7 @@
       "team": "MIA",
       "pos": "TE",
       "opp": "@ DEN",
-      "injury": "Questionable",
+      "injury": "Out",
       "projection": 0.0,
       "floor": 0,
       "ceiling": 2.6,
@@ -63121,39 +63123,6 @@
       "projectionBeforeMatchup": 9.6
     },
     {
-      "id": "9501",
-      "sleeperId": "9501",
-      "name": "DeMario Douglas",
-      "team": "NE",
-      "pos": "WR",
-      "opp": "vs BUF",
-      "injury": "Healthy",
-      "projection": 7.93,
-      "floor": 0.4,
-      "ceiling": 15.4,
-      "boom": 17,
-      "bust": 16,
-      "confidence": 95,
-      "trend": -1.24,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 7.93
-      },
-      "model": {
-        "projection": 9.15889238095238,
-        "weightedAverage": 9.569444444444445,
-        "recentAverage": 9.3,
-        "trend": -1.236904761904761,
-        "standardDeviation": 8.324737233090303,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 0.8658,
-      "projectionBeforeMatchup": 9.16
-    },
-    {
       "id": "11834",
       "sleeperId": "11834",
       "name": "Devaughn Vele",
@@ -63649,6 +63618,39 @@
       "projectionBeforeMatchup": 7.86
     },
     {
+      "id": "9501",
+      "sleeperId": "9501",
+      "name": "DeMario Douglas",
+      "team": "NE",
+      "pos": "WR",
+      "opp": "vs BUF",
+      "injury": "Questionable",
+      "projection": 6.74,
+      "floor": 0.0,
+      "ceiling": 14.2,
+      "boom": 17,
+      "bust": 16,
+      "confidence": 95,
+      "trend": -1.24,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 6.74
+      },
+      "model": {
+        "projection": 9.15889238095238,
+        "weightedAverage": 9.569444444444445,
+        "recentAverage": 9.3,
+        "trend": -1.236904761904761,
+        "standardDeviation": 8.324737233090303,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.8658,
+      "projectionBeforeMatchup": 7.79
+    },
+    {
       "id": "10218",
       "sleeperId": "10218",
       "name": "Xavier Hutchinson",
@@ -63680,39 +63682,6 @@
       "projectionWeek": 13,
       "matchupModifier": 0.9775,
       "projectionBeforeMatchup": 7.7
-    },
-    {
-      "id": "9756",
-      "sleeperId": "9756",
-      "name": "Jordan Addison",
-      "team": "MIN",
-      "pos": "WR",
-      "opp": "vs CAR",
-      "injury": "Healthy",
-      "projection": 8.84,
-      "floor": 1.1,
-      "ceiling": 16.6,
-      "boom": 17,
-      "bust": 16,
-      "confidence": 95,
-      "trend": 0.82,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 8.84
-      },
-      "model": {
-        "projection": 7.685566428571429,
-        "weightedAverage": 7.916666666666667,
-        "recentAverage": 7.450000000000001,
-        "trend": 0.8178571428571427,
-        "standardDeviation": 6.449127848011699,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 13,
-      "matchupModifier": 1.15,
-      "projectionBeforeMatchup": 7.69
     },
     {
       "id": "13394",
@@ -63977,6 +63946,39 @@
       "projectionWeek": 13,
       "matchupModifier": 1.0791,
       "projectionBeforeMatchup": 7.05
+    },
+    {
+      "id": "9756",
+      "sleeperId": "9756",
+      "name": "Jordan Addison",
+      "team": "MIN",
+      "pos": "WR",
+      "opp": "vs CAR",
+      "injury": "Questionable",
+      "projection": 7.51,
+      "floor": 0.0,
+      "ceiling": 15.2,
+      "boom": 17,
+      "bust": 16,
+      "confidence": 95,
+      "trend": 0.82,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 7.51
+      },
+      "model": {
+        "projection": 7.685566428571429,
+        "weightedAverage": 7.916666666666667,
+        "recentAverage": 7.450000000000001,
+        "trend": 0.8178571428571427,
+        "standardDeviation": 6.449127848011699,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 1.15,
+      "projectionBeforeMatchup": 6.53
     },
     {
       "id": "8200",
@@ -66551,6 +66553,39 @@
       "projectionWeek": 13,
       "matchupModifier": 0.8898,
       "projectionBeforeMatchup": 1.86
+    },
+    {
+      "id": "6847",
+      "sleeperId": "6847",
+      "name": "Devin Duvernay",
+      "team": "BAL",
+      "pos": "WR",
+      "opp": "vs CIN",
+      "injury": "Healthy",
+      "projection": 1.77,
+      "floor": 0.0,
+      "ceiling": 4.4,
+      "boom": 17,
+      "bust": 37,
+      "confidence": 95,
+      "trend": 0.19,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 1.77
+      },
+      "model": {
+        "projection": 1.779727142857143,
+        "weightedAverage": 1.6833333333333333,
+        "recentAverage": 2.075,
+        "trend": 0.18928571428571425,
+        "standardDeviation": 2.5,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 13,
+      "matchupModifier": 0.9939,
+      "projectionBeforeMatchup": 1.78
     },
     {
       "id": "4351",
@@ -77407,37 +77442,6 @@
         "customNflverseModel": 0.0
       },
       "model": {},
-      "projectionWeek": 13
-    },
-    {
-      "id": "6847",
-      "sleeperId": "6847",
-      "name": "Devin Duvernay",
-      "team": "FA",
-      "pos": "WR",
-      "opp": "",
-      "injury": "FREE AGENT",
-      "projection": 0.0,
-      "floor": 0.0,
-      "ceiling": 0.0,
-      "boom": 0,
-      "bust": 100,
-      "confidence": 95,
-      "trend": 0.19,
-      "flexEligible": true,
-      "probabilityMethod": "inactive_player",
-      "sources": {
-        "customNflverseModel": 0.0
-      },
-      "model": {
-        "projection": 1.779727142857143,
-        "weightedAverage": 1.6833333333333333,
-        "recentAverage": 2.075,
-        "trend": 0.18928571428571425,
-        "standardDeviation": 2.5,
-        "games": 8,
-        "method": "historical_position_model"
-      },
       "projectionWeek": 13
     },
     {
@@ -114393,29 +114397,6 @@
           "projectionWeek": 1
         },
         {
-          "id": "11931",
-          "sleeperId": "11931",
-          "name": "Austin Reed",
-          "team": "FA",
-          "pos": "QB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": false,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {},
-          "projectionWeek": 1
-        },
-        {
           "id": "3953",
           "sleeperId": "3953",
           "name": "Austin Trainor",
@@ -122452,6 +122433,29 @@
           "projectionWeek": 1
         },
         {
+          "id": "11931",
+          "sleeperId": "11931",
+          "name": "Austin Reed",
+          "team": "BAL",
+          "pos": "QB",
+          "opp": "@ IND",
+          "injury": "Historical",
+          "projection": null,
+          "floor": null,
+          "ceiling": null,
+          "boom": null,
+          "bust": null,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": false,
+          "probabilityMethod": "no_projection",
+          "sources": {
+            "customNflverseModel": null
+          },
+          "model": {},
+          "projectionWeek": 1
+        },
+        {
           "id": "13295",
           "sleeperId": "13295",
           "name": "Behren Morton",
@@ -124663,6 +124667,39 @@
           "projectionWeek": 1,
           "matchupModifier": 0.85,
           "projectionBeforeMatchup": 9.62
+        },
+        {
+          "id": "6806",
+          "sleeperId": "6806",
+          "name": "J.K. Dobbins",
+          "team": "JAX",
+          "pos": "RB",
+          "opp": "vs CLE",
+          "injury": "Historical",
+          "projection": 10.99,
+          "floor": 6.1,
+          "ceiling": 16.0,
+          "boom": 18,
+          "bust": 17,
+          "confidence": 95,
+          "trend": -0.75,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 10.99
+          },
+          "model": {
+            "projection": 9.56021111111111,
+            "weightedAverage": 9.822222222222223,
+            "recentAverage": 9.85,
+            "trend": -0.7523809523809513,
+            "standardDeviation": 4.129337546317638,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 1,
+          "matchupModifier": 1.15,
+          "projectionBeforeMatchup": 9.56
         },
         {
           "id": "5850",
@@ -134057,37 +134094,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 1
-        },
-        {
-          "id": "6806",
-          "sleeperId": "6806",
-          "name": "J.K. Dobbins",
-          "team": "FA",
-          "pos": "RB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": -0.75,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 9.56021111111111,
-            "weightedAverage": 9.822222222222223,
-            "recentAverage": 9.85,
-            "trend": -0.7523809523809513,
-            "standardDeviation": 4.129337546317638,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 1
         },
         {
@@ -173260,6 +173266,39 @@
           "projectionBeforeMatchup": 0.12
         },
         {
+          "id": "6847",
+          "sleeperId": "6847",
+          "name": "Devin Duvernay",
+          "team": "BAL",
+          "pos": "WR",
+          "opp": "@ IND",
+          "injury": "Historical",
+          "projection": 0.13,
+          "floor": 0.0,
+          "ceiling": 3.2,
+          "boom": 17,
+          "bust": 56,
+          "confidence": 95,
+          "trend": -0.2,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.13
+          },
+          "model": {
+            "projection": 0.11084000000000001,
+            "weightedAverage": 0.1888888888888889,
+            "recentAverage": 0.0,
+            "trend": -0.20238095238095227,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 1,
+          "matchupModifier": 1.15,
+          "projectionBeforeMatchup": 0.11
+        },
+        {
           "id": "8527",
           "sleeperId": "8527",
           "name": "Dareke Young",
@@ -182464,37 +182503,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 1
-        },
-        {
-          "id": "6847",
-          "sleeperId": "6847",
-          "name": "Devin Duvernay",
-          "team": "FA",
-          "pos": "WR",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": -0.2,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 0.11084000000000001,
-            "weightedAverage": 0.1888888888888889,
-            "recentAverage": 0.0,
-            "trend": -0.20238095238095227,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 1
         },
         {
@@ -219186,29 +219194,6 @@
           "projectionWeek": 2
         },
         {
-          "id": "11931",
-          "sleeperId": "11931",
-          "name": "Austin Reed",
-          "team": "FA",
-          "pos": "QB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": false,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {},
-          "projectionWeek": 2
-        },
-        {
           "id": "3953",
           "sleeperId": "3953",
           "name": "Austin Trainor",
@@ -227245,6 +227230,29 @@
           "projectionWeek": 2
         },
         {
+          "id": "11931",
+          "sleeperId": "11931",
+          "name": "Austin Reed",
+          "team": "BAL",
+          "pos": "QB",
+          "opp": "vs NO",
+          "injury": "Historical",
+          "projection": null,
+          "floor": null,
+          "ceiling": null,
+          "boom": null,
+          "bust": null,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": false,
+          "probabilityMethod": "no_projection",
+          "sources": {
+            "customNflverseModel": null
+          },
+          "model": {},
+          "projectionWeek": 2
+        },
+        {
           "id": "13295",
           "sleeperId": "13295",
           "name": "Behren Morton",
@@ -229740,6 +229748,39 @@
           "projectionWeek": 2,
           "matchupModifier": 1.0876,
           "projectionBeforeMatchup": 8.08
+        },
+        {
+          "id": "6806",
+          "sleeperId": "6806",
+          "name": "J.K. Dobbins",
+          "team": "JAX",
+          "pos": "RB",
+          "opp": "@ DEN",
+          "injury": "Historical",
+          "projection": 6.86,
+          "floor": 3.1,
+          "ceiling": 10.7,
+          "boom": 18,
+          "bust": 17,
+          "confidence": 95,
+          "trend": -0.85,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 6.86
+          },
+          "model": {
+            "projection": 8.071272222222223,
+            "weightedAverage": 8.244444444444445,
+            "recentAverage": 8.5,
+            "trend": -0.8511904761904752,
+            "standardDeviation": 4.334228387416348,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 2,
+          "matchupModifier": 0.85,
+          "projectionBeforeMatchup": 8.07
         },
         {
           "id": "12474",
@@ -239241,37 +239282,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 2
-        },
-        {
-          "id": "6806",
-          "sleeperId": "6806",
-          "name": "J.K. Dobbins",
-          "team": "FA",
-          "pos": "RB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": -0.85,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 8.071272222222223,
-            "weightedAverage": 8.244444444444445,
-            "recentAverage": 8.5,
-            "trend": -0.8511904761904752,
-            "standardDeviation": 4.334228387416348,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 2
         },
         {
@@ -278816,6 +278826,39 @@
           "projectionBeforeMatchup": 0.12
         },
         {
+          "id": "6847",
+          "sleeperId": "6847",
+          "name": "Devin Duvernay",
+          "team": "BAL",
+          "pos": "WR",
+          "opp": "vs NO",
+          "injury": "Historical",
+          "projection": 0.05,
+          "floor": 0.0,
+          "ceiling": 2.3,
+          "boom": 17,
+          "bust": 57,
+          "confidence": 95,
+          "trend": -0.28,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.05
+          },
+          "model": {
+            "projection": 0.055420000000000004,
+            "weightedAverage": 0.09444444444444446,
+            "recentAverage": 0.0,
+            "trend": -0.28333333333333316,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 2,
+          "matchupModifier": 0.85,
+          "projectionBeforeMatchup": 0.06
+        },
+        {
           "id": "830",
           "sleeperId": "830",
           "name": "A.J. Green",
@@ -288053,37 +288096,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 2
-        },
-        {
-          "id": "6847",
-          "sleeperId": "6847",
-          "name": "Devin Duvernay",
-          "team": "FA",
-          "pos": "WR",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": -0.28,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 0.055420000000000004,
-            "weightedAverage": 0.09444444444444446,
-            "recentAverage": 0.0,
-            "trend": -0.28333333333333316,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 2
         },
         {
@@ -324434,29 +324446,6 @@
           "projectionWeek": 3
         },
         {
-          "id": "11931",
-          "sleeperId": "11931",
-          "name": "Austin Reed",
-          "team": "FA",
-          "pos": "QB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": false,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {},
-          "projectionWeek": 3
-        },
-        {
           "id": "3953",
           "sleeperId": "3953",
           "name": "Austin Trainor",
@@ -332526,6 +332515,29 @@
           "projectionWeek": 3
         },
         {
+          "id": "11931",
+          "sleeperId": "11931",
+          "name": "Austin Reed",
+          "team": "BAL",
+          "pos": "QB",
+          "opp": "@ DAL",
+          "injury": "Historical",
+          "projection": null,
+          "floor": null,
+          "ceiling": null,
+          "boom": null,
+          "bust": null,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": false,
+          "probabilityMethod": "no_projection",
+          "sources": {
+            "customNflverseModel": null
+          },
+          "model": {},
+          "projectionWeek": 3
+        },
+        {
           "id": "13295",
           "sleeperId": "13295",
           "name": "Behren Morton",
@@ -335328,6 +335340,39 @@
           "projectionWeek": 3,
           "matchupModifier": 0.9994,
           "projectionBeforeMatchup": 6.64
+        },
+        {
+          "id": "6806",
+          "sleeperId": "6806",
+          "name": "J.K. Dobbins",
+          "team": "JAX",
+          "pos": "RB",
+          "opp": "vs NE",
+          "injury": "Historical",
+          "projection": 5.46,
+          "floor": 1.4,
+          "ceiling": 9.5,
+          "boom": 18,
+          "bust": 17,
+          "confidence": 95,
+          "trend": -1.08,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 5.46
+          },
+          "model": {
+            "projection": 6.417833333333333,
+            "weightedAverage": 6.991666666666667,
+            "recentAverage": 5.875000000000001,
+            "trend": -1.0785714285714274,
+            "standardDeviation": 4.634652090502588,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 3,
+          "matchupModifier": 0.85,
+          "projectionBeforeMatchup": 6.42
         },
         {
           "id": "13337",
@@ -344664,37 +344709,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 3
-        },
-        {
-          "id": "6806",
-          "sleeperId": "6806",
-          "name": "J.K. Dobbins",
-          "team": "FA",
-          "pos": "RB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": -1.08,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 6.417833333333333,
-            "weightedAverage": 6.991666666666667,
-            "recentAverage": 5.875000000000001,
-            "trend": -1.0785714285714274,
-            "standardDeviation": 4.634652090502588,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 3
         },
         {
@@ -393575,19 +393589,19 @@
           "id": "6847",
           "sleeperId": "6847",
           "name": "Devin Duvernay",
-          "team": "FA",
+          "team": "BAL",
           "pos": "WR",
-          "opp": "",
-          "injury": "FREE AGENT",
+          "opp": "@ DAL",
+          "injury": "Historical",
           "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
+          "floor": 0,
+          "ceiling": 2.6,
+          "boom": 17,
+          "bust": 61,
           "confidence": 95,
           "trend": 0.0,
           "flexEligible": true,
-          "probabilityMethod": "inactive_player",
+          "probabilityMethod": "empirical_position_residuals",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -393600,7 +393614,9 @@
             "games": 8,
             "method": "historical_position_model"
           },
-          "projectionWeek": 3
+          "projectionWeek": 3,
+          "matchupModifier": 1.15,
+          "projectionBeforeMatchup": 0.0
         },
         {
           "id": "3393",
@@ -429878,29 +429894,6 @@
           "projectionWeek": 4
         },
         {
-          "id": "11931",
-          "sleeperId": "11931",
-          "name": "Austin Reed",
-          "team": "FA",
-          "pos": "QB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": false,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {},
-          "projectionWeek": 4
-        },
-        {
           "id": "3953",
           "sleeperId": "3953",
           "name": "Austin Trainor",
@@ -438003,6 +437996,29 @@
           "projectionWeek": 4
         },
         {
+          "id": "11931",
+          "sleeperId": "11931",
+          "name": "Austin Reed",
+          "team": "BAL",
+          "pos": "QB",
+          "opp": "vs TEN",
+          "injury": "Historical",
+          "projection": null,
+          "floor": null,
+          "ceiling": null,
+          "boom": null,
+          "bust": null,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": false,
+          "probabilityMethod": "no_projection",
+          "sources": {
+            "customNflverseModel": null
+          },
+          "model": {},
+          "projectionWeek": 4
+        },
+        {
           "id": "13295",
           "sleeperId": "13295",
           "name": "Behren Morton",
@@ -440670,6 +440686,39 @@
           "projectionWeek": 4,
           "matchupModifier": 0.85,
           "projectionBeforeMatchup": 6.24
+        },
+        {
+          "id": "6806",
+          "sleeperId": "6806",
+          "name": "J.K. Dobbins",
+          "team": "JAX",
+          "pos": "RB",
+          "opp": "@ CIN",
+          "injury": "Historical",
+          "projection": 5.51,
+          "floor": 2.2,
+          "ceiling": 8.9,
+          "boom": 18,
+          "bust": 17,
+          "confidence": 95,
+          "trend": -0.47,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 5.51
+          },
+          "model": {
+            "projection": 6.1356166666666665,
+            "weightedAverage": 6.558333333333334,
+            "recentAverage": 5.7250000000000005,
+            "trend": -0.47499999999999964,
+            "standardDeviation": 3.6388528412124614,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 4,
+          "matchupModifier": 0.8973,
+          "projectionBeforeMatchup": 6.14
         },
         {
           "id": "9508",
@@ -450138,37 +450187,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 4
-        },
-        {
-          "id": "6806",
-          "sleeperId": "6806",
-          "name": "J.K. Dobbins",
-          "team": "FA",
-          "pos": "RB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": -0.47,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 6.1356166666666665,
-            "weightedAverage": 6.558333333333334,
-            "recentAverage": 5.7250000000000005,
-            "trend": -0.47499999999999964,
-            "standardDeviation": 3.6388528412124614,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 4
         },
         {
@@ -499132,19 +499150,19 @@
           "id": "6847",
           "sleeperId": "6847",
           "name": "Devin Duvernay",
-          "team": "FA",
+          "team": "BAL",
           "pos": "WR",
-          "opp": "",
-          "injury": "FREE AGENT",
+          "opp": "vs TEN",
+          "injury": "Historical",
           "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
+          "floor": 0,
+          "ceiling": 2.6,
+          "boom": 17,
+          "bust": 61,
           "confidence": 95,
           "trend": 0.0,
           "flexEligible": true,
-          "probabilityMethod": "inactive_player",
+          "probabilityMethod": "empirical_position_residuals",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -499157,7 +499175,9 @@
             "games": 8,
             "method": "historical_position_model"
           },
-          "projectionWeek": 4
+          "projectionWeek": 4,
+          "matchupModifier": 1.0742,
+          "projectionBeforeMatchup": 0.0
         },
         {
           "id": "3393",
@@ -535452,29 +535472,6 @@
           "projectionWeek": 5
         },
         {
-          "id": "11931",
-          "sleeperId": "11931",
-          "name": "Austin Reed",
-          "team": "FA",
-          "pos": "QB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": false,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {},
-          "projectionWeek": 5
-        },
-        {
           "id": "3953",
           "sleeperId": "3953",
           "name": "Austin Trainor",
@@ -543521,6 +543518,29 @@
           "projectionBeforeMatchup": 1.57
         },
         {
+          "id": "11931",
+          "sleeperId": "11931",
+          "name": "Austin Reed",
+          "team": "BAL",
+          "pos": "QB",
+          "opp": "@ ATL",
+          "injury": "Historical",
+          "projection": null,
+          "floor": null,
+          "ceiling": null,
+          "boom": null,
+          "bust": null,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": false,
+          "probabilityMethod": "no_projection",
+          "sources": {
+            "customNflverseModel": null
+          },
+          "model": {},
+          "projectionWeek": 5
+        },
+        {
           "id": "13295",
           "sleeperId": "13295",
           "name": "Behren Morton",
@@ -546254,6 +546274,39 @@
           "projectionWeek": 5,
           "matchupModifier": 0.9419,
           "projectionBeforeMatchup": 6.24
+        },
+        {
+          "id": "6806",
+          "sleeperId": "6806",
+          "name": "J.K. Dobbins",
+          "team": "JAX",
+          "pos": "RB",
+          "opp": "vs PHI",
+          "injury": "Historical",
+          "projection": 6.37,
+          "floor": 2.6,
+          "ceiling": 10.2,
+          "boom": 18,
+          "bust": 17,
+          "confidence": 95,
+          "trend": -0.8,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 6.37
+          },
+          "model": {
+            "projection": 5.955288888888889,
+            "weightedAverage": 6.577777777777778,
+            "recentAverage": 5.175,
+            "trend": -0.8011904761904753,
+            "standardDeviation": 3.4169483043039612,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 5,
+          "matchupModifier": 1.0691,
+          "projectionBeforeMatchup": 5.96
         },
         {
           "id": "11576",
@@ -555656,37 +555709,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 5
-        },
-        {
-          "id": "6806",
-          "sleeperId": "6806",
-          "name": "J.K. Dobbins",
-          "team": "FA",
-          "pos": "RB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": -0.8,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 5.955288888888889,
-            "weightedAverage": 6.577777777777778,
-            "recentAverage": 5.175,
-            "trend": -0.8011904761904753,
-            "standardDeviation": 3.4169483043039612,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 5
         },
         {
@@ -604789,19 +604811,19 @@
           "id": "6847",
           "sleeperId": "6847",
           "name": "Devin Duvernay",
-          "team": "FA",
+          "team": "BAL",
           "pos": "WR",
-          "opp": "",
-          "injury": "FREE AGENT",
+          "opp": "@ ATL",
+          "injury": "Historical",
           "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
+          "floor": 0,
+          "ceiling": 2.6,
+          "boom": 18,
+          "bust": 61,
           "confidence": 95,
           "trend": 0.0,
           "flexEligible": true,
-          "probabilityMethod": "inactive_player",
+          "probabilityMethod": "empirical_position_residuals",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -604814,7 +604836,9 @@
             "games": 8,
             "method": "historical_position_model"
           },
-          "projectionWeek": 5
+          "projectionWeek": 5,
+          "matchupModifier": 1.1293,
+          "projectionBeforeMatchup": 0.0
         },
         {
           "id": "3393",
@@ -641063,29 +641087,6 @@
           "projectionWeek": 6
         },
         {
-          "id": "11931",
-          "sleeperId": "11931",
-          "name": "Austin Reed",
-          "team": "FA",
-          "pos": "QB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": false,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {},
-          "projectionWeek": 6
-        },
-        {
           "id": "3953",
           "sleeperId": "3953",
           "name": "Austin Trainor",
@@ -649132,6 +649133,29 @@
           "projectionBeforeMatchup": 1.57
         },
         {
+          "id": "11931",
+          "sleeperId": "11931",
+          "name": "Austin Reed",
+          "team": "BAL",
+          "pos": "QB",
+          "opp": "@ CLE",
+          "injury": "Historical",
+          "projection": null,
+          "floor": null,
+          "ceiling": null,
+          "boom": null,
+          "bust": null,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": false,
+          "probabilityMethod": "no_projection",
+          "sources": {
+            "customNflverseModel": null
+          },
+          "model": {},
+          "projectionWeek": 6
+        },
+        {
           "id": "13295",
           "sleeperId": "13295",
           "name": "Behren Morton",
@@ -651512,6 +651536,39 @@
           "projectionWeek": 6,
           "matchupModifier": 0.9697,
           "projectionBeforeMatchup": 8.56
+        },
+        {
+          "id": "6806",
+          "sleeperId": "6806",
+          "name": "J.K. Dobbins",
+          "team": "JAX",
+          "pos": "RB",
+          "opp": "vs HOU",
+          "injury": "Historical",
+          "projection": 6.89,
+          "floor": 3.0,
+          "ceiling": 10.8,
+          "boom": 18,
+          "bust": 17,
+          "confidence": 95,
+          "trend": 0.02,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 6.89
+          },
+          "model": {
+            "projection": 8.105027777777776,
+            "weightedAverage": 8.330555555555556,
+            "recentAverage": 8.125,
+            "trend": 0.015476190476190992,
+            "standardDeviation": 4.4176391561880335,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 6,
+          "matchupModifier": 0.85,
+          "projectionBeforeMatchup": 8.11
         },
         {
           "id": "11586",
@@ -661252,37 +661309,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 6
-        },
-        {
-          "id": "6806",
-          "sleeperId": "6806",
-          "name": "J.K. Dobbins",
-          "team": "FA",
-          "pos": "RB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": 0.02,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 8.105027777777776,
-            "weightedAverage": 8.330555555555556,
-            "recentAverage": 8.125,
-            "trend": 0.015476190476190992,
-            "standardDeviation": 4.4176391561880335,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 6
         },
         {
@@ -710481,19 +710507,19 @@
           "id": "6847",
           "sleeperId": "6847",
           "name": "Devin Duvernay",
-          "team": "FA",
+          "team": "BAL",
           "pos": "WR",
-          "opp": "",
-          "injury": "FREE AGENT",
+          "opp": "@ CLE",
+          "injury": "Historical",
           "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
+          "floor": 0,
+          "ceiling": 2.6,
+          "boom": 18,
+          "bust": 60,
           "confidence": 95,
           "trend": 0.0,
           "flexEligible": true,
-          "probabilityMethod": "inactive_player",
+          "probabilityMethod": "empirical_position_residuals",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -710506,7 +710532,9 @@
             "games": 8,
             "method": "historical_position_model"
           },
-          "projectionWeek": 6
+          "projectionWeek": 6,
+          "matchupModifier": 1.0072,
+          "projectionBeforeMatchup": 0.0
         },
         {
           "id": "3393",
@@ -746709,29 +746737,6 @@
           "projectionWeek": 7
         },
         {
-          "id": "11931",
-          "sleeperId": "11931",
-          "name": "Austin Reed",
-          "team": "FA",
-          "pos": "QB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": false,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {},
-          "projectionWeek": 7
-        },
-        {
           "id": "3953",
           "sleeperId": "3953",
           "name": "Austin Trainor",
@@ -754778,6 +754783,29 @@
           "projectionBeforeMatchup": 1.57
         },
         {
+          "id": "11931",
+          "sleeperId": "11931",
+          "name": "Austin Reed",
+          "team": "BAL",
+          "pos": "QB",
+          "opp": "vs CIN",
+          "injury": "Historical",
+          "projection": null,
+          "floor": null,
+          "ceiling": null,
+          "boom": null,
+          "bust": null,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": false,
+          "probabilityMethod": "no_projection",
+          "sources": {
+            "customNflverseModel": null
+          },
+          "model": {},
+          "projectionWeek": 7
+        },
+        {
           "id": "13295",
           "sleeperId": "13295",
           "name": "Behren Morton",
@@ -756795,6 +756823,39 @@
           "projectionWeek": 7,
           "matchupModifier": 0.85,
           "projectionBeforeMatchup": 9.91
+        },
+        {
+          "id": "6806",
+          "sleeperId": "6806",
+          "name": "J.K. Dobbins",
+          "team": "JAX",
+          "pos": "RB",
+          "opp": "vs LAR",
+          "injury": "Historical",
+          "projection": 9.18,
+          "floor": 5.0,
+          "ceiling": 13.4,
+          "boom": 18,
+          "bust": 16,
+          "confidence": 95,
+          "trend": 1.08,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 9.18
+          },
+          "model": {
+            "projection": 9.750027777777778,
+            "weightedAverage": 9.505555555555556,
+            "recentAverage": 10.625,
+            "trend": 1.0761904761904764,
+            "standardDeviation": 4.3266615305567875,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 7,
+          "matchupModifier": 0.942,
+          "projectionBeforeMatchup": 9.75
         },
         {
           "id": "8136",
@@ -766865,37 +766926,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 7
-        },
-        {
-          "id": "6806",
-          "sleeperId": "6806",
-          "name": "J.K. Dobbins",
-          "team": "FA",
-          "pos": "RB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": 1.08,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 9.750027777777778,
-            "weightedAverage": 9.505555555555556,
-            "recentAverage": 10.625,
-            "trend": 1.0761904761904764,
-            "standardDeviation": 4.3266615305567875,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 7
         },
         {
@@ -816193,19 +816223,19 @@
           "id": "6847",
           "sleeperId": "6847",
           "name": "Devin Duvernay",
-          "team": "FA",
+          "team": "BAL",
           "pos": "WR",
-          "opp": "",
-          "injury": "FREE AGENT",
+          "opp": "vs CIN",
+          "injury": "Historical",
           "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
+          "floor": 0,
+          "ceiling": 2.6,
+          "boom": 18,
+          "bust": 60,
           "confidence": 95,
           "trend": 0.0,
           "flexEligible": true,
-          "probabilityMethod": "inactive_player",
+          "probabilityMethod": "empirical_position_residuals",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -816218,7 +816248,9 @@
             "games": 8,
             "method": "historical_position_model"
           },
-          "projectionWeek": 7
+          "projectionWeek": 7,
+          "matchupModifier": 0.8642,
+          "projectionBeforeMatchup": 0.0
         },
         {
           "id": "3393",
@@ -852385,29 +852417,6 @@
           "projectionWeek": 8
         },
         {
-          "id": "11931",
-          "sleeperId": "11931",
-          "name": "Austin Reed",
-          "team": "FA",
-          "pos": "QB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": false,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {},
-          "projectionWeek": 8
-        },
-        {
           "id": "3953",
           "sleeperId": "3953",
           "name": "Austin Trainor",
@@ -860454,6 +860463,29 @@
           "projectionBeforeMatchup": 1.57
         },
         {
+          "id": "11931",
+          "sleeperId": "11931",
+          "name": "Austin Reed",
+          "team": "BAL",
+          "pos": "QB",
+          "opp": "@ BUF",
+          "injury": "Historical",
+          "projection": null,
+          "floor": null,
+          "ceiling": null,
+          "boom": null,
+          "bust": null,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": false,
+          "probabilityMethod": "no_projection",
+          "sources": {
+            "customNflverseModel": null
+          },
+          "model": {},
+          "projectionWeek": 8
+        },
+        {
           "id": "13295",
           "sleeperId": "13295",
           "name": "Behren Morton",
@@ -862537,6 +862569,39 @@
           "projectionWeek": 8,
           "matchupModifier": 1.0161,
           "projectionBeforeMatchup": 10.15
+        },
+        {
+          "id": "6806",
+          "sleeperId": "6806",
+          "name": "J.K. Dobbins",
+          "team": "JAX",
+          "pos": "RB",
+          "opp": "vs IND",
+          "injury": "Historical",
+          "projection": 9.57,
+          "floor": 5.2,
+          "ceiling": 13.9,
+          "boom": 19,
+          "bust": 16,
+          "confidence": 95,
+          "trend": 0.94,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 9.57
+          },
+          "model": {
+            "projection": 9.890883333333333,
+            "weightedAverage": 9.516666666666667,
+            "recentAverage": 11.125,
+            "trend": 0.9357142857142859,
+            "standardDeviation": 4.292435206266951,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 8,
+          "matchupModifier": 0.9675,
+          "projectionBeforeMatchup": 9.89
         },
         {
           "id": "8136",
@@ -872541,37 +872606,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 8
-        },
-        {
-          "id": "6806",
-          "sleeperId": "6806",
-          "name": "J.K. Dobbins",
-          "team": "FA",
-          "pos": "RB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": 0.94,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 9.890883333333333,
-            "weightedAverage": 9.516666666666667,
-            "recentAverage": 11.125,
-            "trend": 0.9357142857142859,
-            "standardDeviation": 4.292435206266951,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 8
         },
         {
@@ -921912,19 +921946,19 @@
           "id": "6847",
           "sleeperId": "6847",
           "name": "Devin Duvernay",
-          "team": "FA",
+          "team": "BAL",
           "pos": "WR",
-          "opp": "",
-          "injury": "FREE AGENT",
+          "opp": "@ BUF",
+          "injury": "Historical",
           "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
+          "floor": 0,
+          "ceiling": 2.6,
+          "boom": 17,
+          "bust": 61,
           "confidence": 95,
           "trend": 0.0,
           "flexEligible": true,
-          "probabilityMethod": "inactive_player",
+          "probabilityMethod": "empirical_position_residuals",
           "sources": {
             "customNflverseModel": 0.0
           },
@@ -921937,7 +921971,9 @@
             "games": 8,
             "method": "historical_position_model"
           },
-          "projectionWeek": 8
+          "projectionWeek": 8,
+          "matchupModifier": 1.15,
+          "projectionBeforeMatchup": 0.0
         },
         {
           "id": "3393",
@@ -958081,29 +958117,6 @@
           "projectionWeek": 9
         },
         {
-          "id": "11931",
-          "sleeperId": "11931",
-          "name": "Austin Reed",
-          "team": "FA",
-          "pos": "QB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": false,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {},
-          "projectionWeek": 9
-        },
-        {
           "id": "3953",
           "sleeperId": "3953",
           "name": "Austin Trainor",
@@ -966183,6 +966196,29 @@
           "projectionBeforeMatchup": 1.08
         },
         {
+          "id": "11931",
+          "sleeperId": "11931",
+          "name": "Austin Reed",
+          "team": "BAL",
+          "pos": "QB",
+          "opp": "vs JAX",
+          "injury": "Historical",
+          "projection": null,
+          "floor": null,
+          "ceiling": null,
+          "boom": null,
+          "bust": null,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": false,
+          "probabilityMethod": "no_projection",
+          "sources": {
+            "customNflverseModel": null
+          },
+          "model": {},
+          "projectionWeek": 9
+        },
+        {
           "id": "13295",
           "sleeperId": "13295",
           "name": "Behren Morton",
@@ -968606,6 +968642,39 @@
           "projectionWeek": 9,
           "matchupModifier": 0.8961,
           "projectionBeforeMatchup": 8.73
+        },
+        {
+          "id": "6806",
+          "sleeperId": "6806",
+          "name": "J.K. Dobbins",
+          "team": "JAX",
+          "pos": "RB",
+          "opp": "@ BAL",
+          "injury": "Historical",
+          "projection": 7.38,
+          "floor": 2.8,
+          "ceiling": 12.0,
+          "boom": 19,
+          "bust": 16,
+          "confidence": 95,
+          "trend": 0.45,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 7.38
+          },
+          "model": {
+            "projection": 8.323116666666666,
+            "weightedAverage": 7.933333333333334,
+            "recentAverage": 9.649999999999999,
+            "trend": 0.44642857142857145,
+            "standardDeviation": 4.936579932359187,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 9,
+          "matchupModifier": 0.8869,
+          "projectionBeforeMatchup": 8.32
         },
         {
           "id": "7567",
@@ -978288,37 +978357,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 9
-        },
-        {
-          "id": "6806",
-          "sleeperId": "6806",
-          "name": "J.K. Dobbins",
-          "team": "FA",
-          "pos": "RB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": 0.45,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 8.323116666666666,
-            "weightedAverage": 7.933333333333334,
-            "recentAverage": 9.649999999999999,
-            "trend": 0.44642857142857145,
-            "standardDeviation": 4.936579932359187,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 9
         },
         {
@@ -1017606,6 +1017644,39 @@
           "projectionBeforeMatchup": 0.82
         },
         {
+          "id": "6847",
+          "sleeperId": "6847",
+          "name": "Devin Duvernay",
+          "team": "BAL",
+          "pos": "WR",
+          "opp": "vs JAX",
+          "injury": "Historical",
+          "projection": 0.91,
+          "floor": 0.0,
+          "ceiling": 3.9,
+          "boom": 17,
+          "bust": 48,
+          "confidence": 95,
+          "trend": 0.28,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.91
+          },
+          "model": {
+            "projection": 0.7943533333333334,
+            "weightedAverage": 0.7555555555555556,
+            "recentAverage": 0.8500000000000001,
+            "trend": 0.28333333333333327,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 9,
+          "matchupModifier": 1.15,
+          "projectionBeforeMatchup": 0.79
+        },
+        {
           "id": "10225",
           "sleeperId": "10225",
           "name": "Jonathan Mingo",
@@ -1027701,37 +1027772,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 9
-        },
-        {
-          "id": "6847",
-          "sleeperId": "6847",
-          "name": "Devin Duvernay",
-          "team": "FA",
-          "pos": "WR",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": 0.28,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 0.7943533333333334,
-            "weightedAverage": 0.7555555555555556,
-            "recentAverage": 0.8500000000000001,
-            "trend": 0.28333333333333327,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 9
         },
         {
@@ -1063886,29 +1063926,6 @@
           "projectionWeek": 10
         },
         {
-          "id": "11931",
-          "sleeperId": "11931",
-          "name": "Austin Reed",
-          "team": "FA",
-          "pos": "QB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": false,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {},
-          "projectionWeek": 10
-        },
-        {
           "id": "3953",
           "sleeperId": "3953",
           "name": "Austin Trainor",
@@ -1071988,6 +1072005,29 @@
           "projectionBeforeMatchup": 1.08
         },
         {
+          "id": "11931",
+          "sleeperId": "11931",
+          "name": "Austin Reed",
+          "team": "BAL",
+          "pos": "QB",
+          "opp": "vs LAC",
+          "injury": "Historical",
+          "projection": null,
+          "floor": null,
+          "ceiling": null,
+          "boom": null,
+          "bust": null,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": false,
+          "probabilityMethod": "no_projection",
+          "sources": {
+            "customNflverseModel": null
+          },
+          "model": {},
+          "projectionWeek": 10
+        },
+        {
           "id": "13295",
           "sleeperId": "13295",
           "name": "Behren Morton",
@@ -1074685,6 +1074725,39 @@
           "projectionWeek": 10,
           "matchupModifier": 0.8731,
           "projectionBeforeMatchup": 6.73
+        },
+        {
+          "id": "6806",
+          "sleeperId": "6806",
+          "name": "J.K. Dobbins",
+          "team": "JAX",
+          "pos": "RB",
+          "opp": "@ TEN",
+          "injury": "Historical",
+          "projection": 6.64,
+          "floor": 1.5,
+          "ceiling": 11.8,
+          "boom": 18,
+          "bust": 16,
+          "confidence": 95,
+          "trend": -0.31,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 6.64
+          },
+          "model": {
+            "projection": 6.709811111111111,
+            "weightedAverage": 6.997222222222223,
+            "recentAverage": 6.6000000000000005,
+            "trend": -0.31309523809523726,
+            "standardDeviation": 4.982523026969942,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 10,
+          "matchupModifier": 0.9893,
+          "projectionBeforeMatchup": 6.71
         },
         {
           "id": "6039",
@@ -1084136,37 +1084209,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 10
-        },
-        {
-          "id": "6806",
-          "sleeperId": "6806",
-          "name": "J.K. Dobbins",
-          "team": "FA",
-          "pos": "RB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": -0.31,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 6.709811111111111,
-            "weightedAverage": 6.997222222222223,
-            "recentAverage": 6.6000000000000005,
-            "trend": -0.31309523809523726,
-            "standardDeviation": 4.982523026969942,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 10
         },
         {
@@ -1123075,6 +1123117,39 @@
           "projectionBeforeMatchup": 1.4
         },
         {
+          "id": "6847",
+          "sleeperId": "6847",
+          "name": "Devin Duvernay",
+          "team": "BAL",
+          "pos": "WR",
+          "opp": "vs LAC",
+          "injury": "Historical",
+          "projection": 1.59,
+          "floor": 0.0,
+          "ceiling": 4.6,
+          "boom": 17,
+          "bust": 40,
+          "confidence": 95,
+          "trend": 0.44,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 1.59
+          },
+          "model": {
+            "projection": 1.3759528571428572,
+            "weightedAverage": 1.2833333333333334,
+            "recentAverage": 1.55,
+            "trend": 0.43571428571428555,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 10,
+          "matchupModifier": 1.15,
+          "projectionBeforeMatchup": 1.38
+        },
+        {
           "id": "12523",
           "sleeperId": "12523",
           "name": "Jimmy Horn Jr.",
@@ -1133599,37 +1133674,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 10
-        },
-        {
-          "id": "6847",
-          "sleeperId": "6847",
-          "name": "Devin Duvernay",
-          "team": "FA",
-          "pos": "WR",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": 0.44,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 1.3759528571428572,
-            "weightedAverage": 1.2833333333333334,
-            "recentAverage": 1.55,
-            "trend": 0.43571428571428555,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 10
         },
         {
@@ -1169857,29 +1169901,6 @@
           "projectionWeek": 11
         },
         {
-          "id": "11931",
-          "sleeperId": "11931",
-          "name": "Austin Reed",
-          "team": "FA",
-          "pos": "QB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": false,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {},
-          "projectionWeek": 11
-        },
-        {
           "id": "3953",
           "sleeperId": "3953",
           "name": "Austin Trainor",
@@ -1177959,6 +1177980,29 @@
           "projectionBeforeMatchup": 1.08
         },
         {
+          "id": "11931",
+          "sleeperId": "11931",
+          "name": "Austin Reed",
+          "team": "BAL",
+          "pos": "QB",
+          "opp": "@ CAR",
+          "injury": "Historical",
+          "projection": null,
+          "floor": null,
+          "ceiling": null,
+          "boom": null,
+          "bust": null,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": false,
+          "probabilityMethod": "no_projection",
+          "sources": {
+            "customNflverseModel": null
+          },
+          "model": {},
+          "projectionWeek": 11
+        },
+        {
           "id": "13295",
           "sleeperId": "13295",
           "name": "Behren Morton",
@@ -1180686,6 +1180730,39 @@
           "projectionWeek": 11,
           "matchupModifier": 1.15,
           "projectionBeforeMatchup": 6.81
+        },
+        {
+          "id": "6806",
+          "sleeperId": "6806",
+          "name": "J.K. Dobbins",
+          "team": "JAX",
+          "pos": "RB",
+          "opp": "@ NYG",
+          "injury": "Historical",
+          "projection": 5.7,
+          "floor": 1.3,
+          "ceiling": 10.1,
+          "boom": 18,
+          "bust": 16,
+          "confidence": 95,
+          "trend": -0.31,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 5.7
+          },
+          "model": {
+            "projection": 6.709811111111111,
+            "weightedAverage": 6.997222222222223,
+            "recentAverage": 6.6000000000000005,
+            "trend": -0.31309523809523726,
+            "standardDeviation": 4.982523026969942,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 11,
+          "matchupModifier": 0.85,
+          "projectionBeforeMatchup": 6.71
         },
         {
           "id": "8800",
@@ -1190137,37 +1190214,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 11
-        },
-        {
-          "id": "6806",
-          "sleeperId": "6806",
-          "name": "J.K. Dobbins",
-          "team": "FA",
-          "pos": "RB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": -0.31,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 6.709811111111111,
-            "weightedAverage": 6.997222222222223,
-            "recentAverage": 6.6000000000000005,
-            "trend": -0.31309523809523726,
-            "standardDeviation": 4.982523026969942,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 11
         },
         {
@@ -1228073,6 +1228119,39 @@
           "projectionBeforeMatchup": 2.54
         },
         {
+          "id": "6847",
+          "sleeperId": "6847",
+          "name": "Devin Duvernay",
+          "team": "BAL",
+          "pos": "WR",
+          "opp": "@ CAR",
+          "injury": "Historical",
+          "projection": 2.44,
+          "floor": 0.0,
+          "ceiling": 4.9,
+          "boom": 17,
+          "bust": 31,
+          "confidence": 95,
+          "trend": 0.75,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 2.44
+          },
+          "model": {
+            "projection": 2.528595714285714,
+            "weightedAverage": 2.3333333333333335,
+            "recentAverage": 2.925,
+            "trend": 0.7464285714285712,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 11,
+          "matchupModifier": 0.9655,
+          "projectionBeforeMatchup": 2.53
+        },
+        {
           "id": "13320",
           "sleeperId": "13320",
           "name": "Zachariah Branch",
@@ -1239653,37 +1239732,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 11
-        },
-        {
-          "id": "6847",
-          "sleeperId": "6847",
-          "name": "Devin Duvernay",
-          "team": "FA",
-          "pos": "WR",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": 0.75,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 2.528595714285714,
-            "weightedAverage": 2.3333333333333335,
-            "recentAverage": 2.925,
-            "trend": 0.7464285714285712,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 11
         },
         {
@@ -1275829,29 +1275877,6 @@
           "projectionWeek": 12
         },
         {
-          "id": "11931",
-          "sleeperId": "11931",
-          "name": "Austin Reed",
-          "team": "FA",
-          "pos": "QB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": false,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {},
-          "projectionWeek": 12
-        },
-        {
           "id": "3953",
           "sleeperId": "3953",
           "name": "Austin Trainor",
@@ -1283931,6 +1283956,29 @@
           "projectionBeforeMatchup": 0.73
         },
         {
+          "id": "11931",
+          "sleeperId": "11931",
+          "name": "Austin Reed",
+          "team": "BAL",
+          "pos": "QB",
+          "opp": "@ HOU",
+          "injury": "Historical",
+          "projection": null,
+          "floor": null,
+          "ceiling": null,
+          "boom": null,
+          "bust": null,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": false,
+          "probabilityMethod": "no_projection",
+          "sources": {
+            "customNflverseModel": null
+          },
+          "model": {},
+          "projectionWeek": 12
+        },
+        {
           "id": "13295",
           "sleeperId": "13295",
           "name": "Behren Morton",
@@ -1287186,6 +1287234,39 @@
           "projectionWeek": 12,
           "matchupModifier": 0.85,
           "projectionBeforeMatchup": 4.52
+        },
+        {
+          "id": "6806",
+          "sleeperId": "6806",
+          "name": "J.K. Dobbins",
+          "team": "JAX",
+          "pos": "RB",
+          "opp": "vs TEN",
+          "injury": "Historical",
+          "projection": 4.58,
+          "floor": 0.0,
+          "ceiling": 10.4,
+          "boom": 18,
+          "bust": 19,
+          "confidence": 95,
+          "trend": -1.33,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 4.58
+          },
+          "model": {
+            "projection": 4.488205555555555,
+            "weightedAverage": 5.361111111111111,
+            "recentAverage": 3.2,
+            "trend": -1.3297619047619043,
+            "standardDeviation": 5.5059545688541345,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 12,
+          "matchupModifier": 1.0206,
+          "projectionBeforeMatchup": 4.49
         },
         {
           "id": "10235",
@@ -1296142,37 +1296223,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 12
-        },
-        {
-          "id": "6806",
-          "sleeperId": "6806",
-          "name": "J.K. Dobbins",
-          "team": "FA",
-          "pos": "RB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": -1.33,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 4.488205555555555,
-            "weightedAverage": 5.361111111111111,
-            "recentAverage": 3.2,
-            "trend": -1.3297619047619043,
-            "standardDeviation": 5.5059545688541345,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 12
         },
         {
@@ -1334484,6 +1334534,39 @@
           "projectionBeforeMatchup": 2.42
         },
         {
+          "id": "6847",
+          "sleeperId": "6847",
+          "name": "Devin Duvernay",
+          "team": "BAL",
+          "pos": "WR",
+          "opp": "@ HOU",
+          "injury": "Historical",
+          "projection": 2.32,
+          "floor": 0.0,
+          "ceiling": 5.0,
+          "boom": 18,
+          "bust": 32,
+          "confidence": 95,
+          "trend": 0.47,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 2.32
+          },
+          "model": {
+            "projection": 2.2788564285714283,
+            "weightedAverage": 2.0083333333333333,
+            "recentAverage": 2.925,
+            "trend": 0.46785714285714275,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 12,
+          "matchupModifier": 1.0182,
+          "projectionBeforeMatchup": 2.28
+        },
+        {
           "id": "13380",
           "sleeperId": "13380",
           "name": "Brenen Thompson",
@@ -1345701,37 +1345784,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 12
-        },
-        {
-          "id": "6847",
-          "sleeperId": "6847",
-          "name": "Devin Duvernay",
-          "team": "FA",
-          "pos": "WR",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": 0.47,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 2.2788564285714283,
-            "weightedAverage": 2.0083333333333333,
-            "recentAverage": 2.925,
-            "trend": 0.46785714285714275,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 12
         },
         {
@@ -1381270,29 +1381322,6 @@
           "projectionWeek": 13
         },
         {
-          "id": "11931",
-          "sleeperId": "11931",
-          "name": "Austin Reed",
-          "team": "FA",
-          "pos": "QB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": false,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {},
-          "projectionWeek": 13
-        },
-        {
           "id": "3953",
           "sleeperId": "3953",
           "name": "Austin Trainor",
@@ -1387557,7 +1387586,7 @@
           "team": "SEA",
           "pos": "QB",
           "opp": "vs DAL",
-          "injury": "Healthy",
+          "injury": "Out",
           "projection": 0.0,
           "floor": 0,
           "ceiling": 2.6,
@@ -1389966,6 +1389995,29 @@
           "projectionBeforeMatchup": 6.21
         },
         {
+          "id": "11931",
+          "sleeperId": "11931",
+          "name": "Austin Reed",
+          "team": "BAL",
+          "pos": "QB",
+          "opp": "vs CIN",
+          "injury": "Healthy",
+          "projection": null,
+          "floor": null,
+          "ceiling": null,
+          "boom": null,
+          "bust": null,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": false,
+          "probabilityMethod": "no_projection",
+          "sources": {
+            "customNflverseModel": null
+          },
+          "model": {},
+          "projectionWeek": 13
+        },
+        {
           "id": "138",
           "sleeperId": "138",
           "name": "Ben Roethlisberger",
@@ -1391550,39 +1391602,6 @@
           "projectionBeforeMatchup": 12.07
         },
         {
-          "id": "8150",
-          "sleeperId": "8150",
-          "name": "Kyren Williams",
-          "team": "LAR",
-          "pos": "RB",
-          "opp": "vs KC",
-          "injury": "Healthy",
-          "projection": 10.04,
-          "floor": 1.4,
-          "ceiling": 18.6,
-          "boom": 19,
-          "bust": 16,
-          "confidence": 95,
-          "trend": -2.62,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 10.04
-          },
-          "model": {
-            "projection": 11.813744444444444,
-            "weightedAverage": 12.913888888888888,
-            "recentAverage": 10.925,
-            "trend": -2.6238095238095216,
-            "standardDeviation": 9.707544930178207,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.85,
-          "projectionBeforeMatchup": 11.81
-        },
-        {
           "id": "8155",
           "sleeperId": "8155",
           "name": "Breece Hall",
@@ -1391812,6 +1391831,39 @@
           "projectionWeek": 13,
           "matchupModifier": 1.1005,
           "projectionBeforeMatchup": 10.15
+        },
+        {
+          "id": "8150",
+          "sleeperId": "8150",
+          "name": "Kyren Williams",
+          "team": "LAR",
+          "pos": "RB",
+          "opp": "vs KC",
+          "injury": "Questionable",
+          "projection": 8.53,
+          "floor": 0.0,
+          "ceiling": 17.1,
+          "boom": 19,
+          "bust": 16,
+          "confidence": 95,
+          "trend": -2.62,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 8.53
+          },
+          "model": {
+            "projection": 11.813744444444444,
+            "weightedAverage": 12.913888888888888,
+            "recentAverage": 10.925,
+            "trend": -2.6238095238095216,
+            "standardDeviation": 9.707544930178207,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.85,
+          "projectionBeforeMatchup": 10.04
         },
         {
           "id": "10219",
@@ -1392571,6 +1392623,39 @@
           "projectionWeek": 13,
           "matchupModifier": 0.9365,
           "projectionBeforeMatchup": 4.6
+        },
+        {
+          "id": "6806",
+          "sleeperId": "6806",
+          "name": "J.K. Dobbins",
+          "team": "JAX",
+          "pos": "RB",
+          "opp": "@ CHI",
+          "injury": "Healthy",
+          "projection": 4.92,
+          "floor": 0.0,
+          "ceiling": 11.2,
+          "boom": 19,
+          "bust": 19,
+          "confidence": 95,
+          "trend": -1.33,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 4.92
+          },
+          "model": {
+            "projection": 4.488205555555555,
+            "weightedAverage": 5.361111111111111,
+            "recentAverage": 3.2,
+            "trend": -1.3297619047619043,
+            "standardDeviation": 5.5059545688541345,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 1.0954,
+          "projectionBeforeMatchup": 4.49
         },
         {
           "id": "10235",
@@ -1393629,39 +1393714,6 @@
           "projectionBeforeMatchup": 1.38
         },
         {
-          "id": "7204",
-          "sleeperId": "7204",
-          "name": "Reggie Gilliam",
-          "team": "NE",
-          "pos": "RB",
-          "opp": "vs BUF",
-          "injury": "Healthy",
-          "projection": 1.28,
-          "floor": 0.0,
-          "ceiling": 3.7,
-          "boom": 19,
-          "bust": 40,
-          "confidence": 95,
-          "trend": 0.25,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 1.28
-          },
-          "model": {
-            "projection": 1.3742555555555556,
-            "weightedAverage": 1.2611111111111113,
-            "recentAverage": 1.65,
-            "trend": 0.24523809523809517,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.9365,
-          "projectionBeforeMatchup": 1.37
-        },
-        {
           "id": "11575",
           "sleeperId": "11575",
           "name": "Ray Davis",
@@ -1393693,6 +1393745,39 @@
           "projectionWeek": 13,
           "matchupModifier": 1.0506,
           "projectionBeforeMatchup": 1.22
+        },
+        {
+          "id": "7204",
+          "sleeperId": "7204",
+          "name": "Reggie Gilliam",
+          "team": "NE",
+          "pos": "RB",
+          "opp": "vs BUF",
+          "injury": "Questionable",
+          "projection": 1.1,
+          "floor": 0.0,
+          "ceiling": 3.6,
+          "boom": 19,
+          "bust": 42,
+          "confidence": 95,
+          "trend": 0.25,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 1.1
+          },
+          "model": {
+            "projection": 1.3742555555555556,
+            "weightedAverage": 1.2611111111111113,
+            "recentAverage": 1.65,
+            "trend": 0.24523809523809517,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.9365,
+          "projectionBeforeMatchup": 1.17
         },
         {
           "id": "13405",
@@ -1401494,37 +1401579,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 13
-        },
-        {
-          "id": "6806",
-          "sleeperId": "6806",
-          "name": "J.K. Dobbins",
-          "team": "FA",
-          "pos": "RB",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": -1.33,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 4.488205555555555,
-            "weightedAverage": 5.361111111111111,
-            "recentAverage": 3.2,
-            "trend": -1.3297619047619043,
-            "standardDeviation": 5.5059545688541345,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 13
         },
         {
@@ -1431787,7 +1431841,7 @@
           "team": "MIA",
           "pos": "TE",
           "opp": "@ DEN",
-          "injury": "Questionable",
+          "injury": "Out",
           "projection": 0.0,
           "floor": 0,
           "ceiling": 2.6,
@@ -1436226,39 +1436280,6 @@
           "projectionBeforeMatchup": 9.6
         },
         {
-          "id": "9501",
-          "sleeperId": "9501",
-          "name": "DeMario Douglas",
-          "team": "NE",
-          "pos": "WR",
-          "opp": "vs BUF",
-          "injury": "Healthy",
-          "projection": 7.93,
-          "floor": 0.4,
-          "ceiling": 15.4,
-          "boom": 17,
-          "bust": 16,
-          "confidence": 95,
-          "trend": -1.24,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 7.93
-          },
-          "model": {
-            "projection": 9.15889238095238,
-            "weightedAverage": 9.569444444444445,
-            "recentAverage": 9.3,
-            "trend": -1.236904761904761,
-            "standardDeviation": 8.324737233090303,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.8658,
-          "projectionBeforeMatchup": 9.16
-        },
-        {
           "id": "11834",
           "sleeperId": "11834",
           "name": "Devaughn Vele",
@@ -1436754,6 +1436775,39 @@
           "projectionBeforeMatchup": 7.86
         },
         {
+          "id": "9501",
+          "sleeperId": "9501",
+          "name": "DeMario Douglas",
+          "team": "NE",
+          "pos": "WR",
+          "opp": "vs BUF",
+          "injury": "Questionable",
+          "projection": 6.74,
+          "floor": 0.0,
+          "ceiling": 14.2,
+          "boom": 17,
+          "bust": 16,
+          "confidence": 95,
+          "trend": -1.24,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 6.74
+          },
+          "model": {
+            "projection": 9.15889238095238,
+            "weightedAverage": 9.569444444444445,
+            "recentAverage": 9.3,
+            "trend": -1.236904761904761,
+            "standardDeviation": 8.324737233090303,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.8658,
+          "projectionBeforeMatchup": 7.79
+        },
+        {
           "id": "10218",
           "sleeperId": "10218",
           "name": "Xavier Hutchinson",
@@ -1436785,39 +1436839,6 @@
           "projectionWeek": 13,
           "matchupModifier": 0.9775,
           "projectionBeforeMatchup": 7.7
-        },
-        {
-          "id": "9756",
-          "sleeperId": "9756",
-          "name": "Jordan Addison",
-          "team": "MIN",
-          "pos": "WR",
-          "opp": "vs CAR",
-          "injury": "Healthy",
-          "projection": 8.84,
-          "floor": 1.1,
-          "ceiling": 16.6,
-          "boom": 17,
-          "bust": 16,
-          "confidence": 95,
-          "trend": 0.82,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 8.84
-          },
-          "model": {
-            "projection": 7.685566428571429,
-            "weightedAverage": 7.916666666666667,
-            "recentAverage": 7.450000000000001,
-            "trend": 0.8178571428571427,
-            "standardDeviation": 6.449127848011699,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 1.15,
-          "projectionBeforeMatchup": 7.69
         },
         {
           "id": "13394",
@@ -1437082,6 +1437103,39 @@
           "projectionWeek": 13,
           "matchupModifier": 1.0791,
           "projectionBeforeMatchup": 7.05
+        },
+        {
+          "id": "9756",
+          "sleeperId": "9756",
+          "name": "Jordan Addison",
+          "team": "MIN",
+          "pos": "WR",
+          "opp": "vs CAR",
+          "injury": "Questionable",
+          "projection": 7.51,
+          "floor": 0.0,
+          "ceiling": 15.2,
+          "boom": 17,
+          "bust": 16,
+          "confidence": 95,
+          "trend": 0.82,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 7.51
+          },
+          "model": {
+            "projection": 7.685566428571429,
+            "weightedAverage": 7.916666666666667,
+            "recentAverage": 7.450000000000001,
+            "trend": 0.8178571428571427,
+            "standardDeviation": 6.449127848011699,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 1.15,
+          "projectionBeforeMatchup": 6.53
         },
         {
           "id": "8200",
@@ -1439656,6 +1439710,39 @@
           "projectionWeek": 13,
           "matchupModifier": 0.8898,
           "projectionBeforeMatchup": 1.86
+        },
+        {
+          "id": "6847",
+          "sleeperId": "6847",
+          "name": "Devin Duvernay",
+          "team": "BAL",
+          "pos": "WR",
+          "opp": "vs CIN",
+          "injury": "Healthy",
+          "projection": 1.77,
+          "floor": 0.0,
+          "ceiling": 4.4,
+          "boom": 17,
+          "bust": 37,
+          "confidence": 95,
+          "trend": 0.19,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 1.77
+          },
+          "model": {
+            "projection": 1.779727142857143,
+            "weightedAverage": 1.6833333333333333,
+            "recentAverage": 2.075,
+            "trend": 0.18928571428571425,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.9939,
+          "projectionBeforeMatchup": 1.78
         },
         {
           "id": "4351",
@@ -1450512,37 +1450599,6 @@
             "customNflverseModel": 0.0
           },
           "model": {},
-          "projectionWeek": 13
-        },
-        {
-          "id": "6847",
-          "sleeperId": "6847",
-          "name": "Devin Duvernay",
-          "team": "FA",
-          "pos": "WR",
-          "opp": "",
-          "injury": "FREE AGENT",
-          "projection": 0.0,
-          "floor": 0.0,
-          "ceiling": 0.0,
-          "boom": 0,
-          "bust": 100,
-          "confidence": 95,
-          "trend": 0.19,
-          "flexEligible": true,
-          "probabilityMethod": "inactive_player",
-          "sources": {
-            "customNflverseModel": 0.0
-          },
-          "model": {
-            "projection": 1.779727142857143,
-            "weightedAverage": 1.6833333333333333,
-            "recentAverage": 2.075,
-            "trend": 0.18928571428571425,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
           "projectionWeek": 13
         },
         {
@@ -1479931,7 +1479987,7 @@
               "lineupSlotId": 20,
               "lineupSlot": "BENCH",
               "starter": false,
-              "injuryStatus": "ACTIVE",
+              "injuryStatus": "QUESTIONABLE",
               "eligibleSlots": [
                 3,
                 4,
@@ -1479944,7 +1480000,7 @@
               "matchMethod": "exact_name",
               "matchConfidence": 0.99,
               "modelPlayerId": "9501",
-              "projection": 7.93,
+              "projection": 6.74,
               "boom": 17,
               "bust": 16,
               "confidence": 95
@@ -1481007,7 +1481063,7 @@
               "lineupSlotId": 2,
               "lineupSlot": "RB",
               "starter": true,
-              "injuryStatus": "ACTIVE",
+              "injuryStatus": "QUESTIONABLE",
               "eligibleSlots": [
                 2,
                 3,
@@ -1481019,7 +1481075,7 @@
               "matchMethod": "exact_name",
               "matchConfidence": 0.99,
               "modelPlayerId": "8150",
-              "projection": 10.04,
+              "projection": 8.53,
               "boom": 19,
               "bust": 16,
               "confidence": 95
@@ -1481295,7 +1481351,7 @@
               "lineupSlotId": 4,
               "lineupSlot": "WR",
               "starter": true,
-              "injuryStatus": "ACTIVE",
+              "injuryStatus": "QUESTIONABLE",
               "eligibleSlots": [
                 3,
                 4,
@@ -1481308,7 +1481364,7 @@
               "matchMethod": "exact_name",
               "matchConfidence": 0.99,
               "modelPlayerId": "9756",
-              "projection": 8.84,
+              "projection": 7.51,
               "boom": 17,
               "bust": 16,
               "confidence": 95
@@ -1481457,7 +1481513,7 @@
               "lineupSlotId": 2,
               "lineupSlot": "RB",
               "starter": true,
-              "injuryStatus": "ACTIVE",
+              "injuryStatus": "QUESTIONABLE",
               "eligibleSlots": [
                 2,
                 3,
@@ -1484833,7 +1484889,7 @@
               "lineupSlotId": 20,
               "lineupSlot": "BENCH",
               "starter": false,
-              "injuryStatus": "OUT",
+              "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 17,
                 20,
@@ -1488519,7 +1488575,7 @@
               "lineupSlotId": 2,
               "lineupSlot": "RB",
               "starter": true,
-              "injuryStatus": "ACTIVE",
+              "injuryStatus": "QUESTIONABLE",
               "eligibleSlots": [
                 2,
                 3,
@@ -1488531,7 +1488587,7 @@
               "matchMethod": "exact_name",
               "matchConfidence": 0.99,
               "modelPlayerId": "8150",
-              "projection": 10.04,
+              "projection": 8.53,
               "boom": 19,
               "bust": 16,
               "confidence": 95
@@ -1490104,7 +1490160,7 @@
               "lineupSlotId": 4,
               "lineupSlot": "WR",
               "starter": true,
-              "injuryStatus": "ACTIVE",
+              "injuryStatus": "QUESTIONABLE",
               "eligibleSlots": [
                 3,
                 4,
@@ -1490117,7 +1490173,7 @@
               "matchMethod": "exact_name",
               "matchConfidence": 0.99,
               "modelPlayerId": "9756",
-              "projection": 8.84,
+              "projection": 7.51,
               "boom": 17,
               "bust": 16,
               "confidence": 95
@@ -1491065,7 +1491121,7 @@
               "lineupSlotId": 23,
               "lineupSlot": "FLEX",
               "starter": true,
-              "injuryStatus": "ACTIVE",
+              "injuryStatus": "QUESTIONABLE",
               "eligibleSlots": [
                 2,
                 3,
