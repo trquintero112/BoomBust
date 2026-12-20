@@ -20,7 +20,7 @@
     15
   ],
   "scoring": "PPR",
-  "generatedAt": "2026-12-20T05:16:47.481444+00:00",
+  "generatedAt": "2026-12-20T12:36:27.278116+00:00",
   "isDemo": false,
   "providers": [
     {
@@ -1692472,36 +1692472,6 @@
               "confidence": 95
             },
             {
-              "espnId": "4723820",
-              "sleeperId": "13276",
-              "name": "Omar Cooper Jr.",
-              "nameKey": "omar cooper jr",
-              "canonicalName": "omar cooper",
-              "proTeam": "NYJ",
-              "position": "WR",
-              "lineupSlotId": 20,
-              "lineupSlot": "BENCH",
-              "starter": false,
-              "injuryStatus": "ACTIVE",
-              "eligibleSlots": [
-                25,
-                3,
-                4,
-                5,
-                23,
-                7,
-                20,
-                21
-              ],
-              "matchMethod": "exact_name",
-              "matchConfidence": 0.99,
-              "modelPlayerId": "13276",
-              "projection": 12.48,
-              "boom": 17,
-              "bust": 16,
-              "confidence": 80
-            },
-            {
               "espnId": "4360234",
               "sleeperId": "7839",
               "name": "Evan McPherson",
@@ -1692657,6 +1692627,34 @@
               "projection": 5.82,
               "boom": 18,
               "bust": 19,
+              "confidence": 95
+            },
+            {
+              "espnId": "4430871",
+              "sleeperId": "9506",
+              "name": "Sean Tucker",
+              "nameKey": "sean tucker",
+              "canonicalName": "sean tucker",
+              "proTeam": "TB",
+              "position": "RB",
+              "lineupSlotId": 20,
+              "lineupSlot": "BENCH",
+              "starter": false,
+              "injuryStatus": "ACTIVE",
+              "eligibleSlots": [
+                2,
+                3,
+                23,
+                7,
+                20,
+                21
+              ],
+              "matchMethod": "exact_name",
+              "matchConfidence": 0.99,
+              "modelPlayerId": "9506",
+              "projection": 1.91,
+              "boom": 18,
+              "bust": 37,
               "confidence": 95
             }
           ]
@@ -1697854,14 +1697852,6 @@
           "matchMethod": "dst_team",
           "matchConfidence": 1.0
         },
-        "13276": {
-          "isRostered": true,
-          "ownerTeamId": 1,
-          "ownerTeamName": "Team 1",
-          "isMyTeam": false,
-          "matchMethod": "exact_name",
-          "matchConfidence": 0.99
-        },
         "7839": {
           "isRostered": true,
           "ownerTeamId": 1,
@@ -1697909,6 +1697899,14 @@
           "isMyTeam": false,
           "matchMethod": "dst_team",
           "matchConfidence": 1.0
+        },
+        "9506": {
+          "isRostered": true,
+          "ownerTeamId": 1,
+          "ownerTeamName": "Team 1",
+          "isMyTeam": false,
+          "matchMethod": "exact_name",
+          "matchConfidence": 0.99
         },
         "7547": {
           "isRostered": true,
