@@ -22,7 +22,7 @@
     17
   ],
   "scoring": "PPR",
-  "generatedAt": "2026-12-31T06:48:14.897855+00:00",
+  "generatedAt": "2026-12-31T19:58:57.040443+00:00",
   "isDemo": false,
   "providers": [
     {
@@ -19022,39 +19022,6 @@
       "projectionBeforeMatchup": 7.83
     },
     {
-      "id": "12474",
-      "sleeperId": "12474",
-      "name": "Woody Marks",
-      "team": "HOU",
-      "pos": "RB",
-      "opp": "@ GB",
-      "injury": "Healthy",
-      "projection": 8.85,
-      "floor": 5.9,
-      "ceiling": 11.8,
-      "boom": 18,
-      "bust": 16,
-      "confidence": 95,
-      "trend": -0.13,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 8.85
-      },
-      "model": {
-        "projection": 7.698327777777777,
-        "weightedAverage": 7.930555555555555,
-        "recentAverage": 7.725,
-        "trend": -0.13452380952380913,
-        "standardDeviation": 2.5,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 17,
-      "matchupModifier": 1.15,
-      "projectionBeforeMatchup": 7.7
-    },
-    {
       "id": "13287",
       "sleeperId": "13287",
       "name": "Jeremiyah Love",
@@ -19218,6 +19185,39 @@
       "projectionWeek": 17,
       "matchupModifier": 1.15,
       "projectionBeforeMatchup": 6.75
+    },
+    {
+      "id": "12474",
+      "sleeperId": "12474",
+      "name": "Woody Marks",
+      "team": "HOU",
+      "pos": "RB",
+      "opp": "@ GB",
+      "injury": "Questionable",
+      "projection": 7.52,
+      "floor": 4.5,
+      "ceiling": 10.5,
+      "boom": 18,
+      "bust": 16,
+      "confidence": 95,
+      "trend": -0.13,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 7.52
+      },
+      "model": {
+        "projection": 7.698327777777777,
+        "weightedAverage": 7.930555555555555,
+        "recentAverage": 7.725,
+        "trend": -0.13452380952380913,
+        "standardDeviation": 2.5,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 17,
+      "matchupModifier": 1.15,
+      "projectionBeforeMatchup": 6.54
     },
     {
       "id": "8205",
@@ -43813,7 +43813,7 @@
       "floor": 0.0,
       "ceiling": 3.6,
       "boom": 15,
-      "bust": 40,
+      "bust": 39,
       "confidence": 95,
       "trend": -0.23,
       "flexEligible": true,
@@ -64788,39 +64788,6 @@
       "projectionBeforeMatchup": 5.74
     },
     {
-      "id": "8135",
-      "sleeperId": "8135",
-      "name": "Treylon Burks",
-      "team": "WAS",
-      "pos": "WR",
-      "opp": "@ JAX",
-      "injury": "Questionable",
-      "projection": 6.0,
-      "floor": 0.8,
-      "ceiling": 11.2,
-      "boom": 18,
-      "bust": 16,
-      "confidence": 95,
-      "trend": -0.28,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 6.0
-      },
-      "model": {
-        "projection": 6.537580714285714,
-        "weightedAverage": 6.825,
-        "recentAverage": 6.450000000000001,
-        "trend": -0.27857142857142764,
-        "standardDeviation": 4.67882769200027,
-        "games": 8,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 17,
-      "matchupModifier": 1.0786,
-      "projectionBeforeMatchup": 5.56
-    },
-    {
       "id": "13075",
       "sleeperId": "13075",
       "name": "Myles Price",
@@ -66898,39 +66865,6 @@
       "projectionWeek": 17,
       "matchupModifier": 1.15,
       "projectionBeforeMatchup": 1.88
-    },
-    {
-      "id": "8756",
-      "sleeperId": "8756",
-      "name": "Brandon Johnson",
-      "team": "PIT",
-      "pos": "WR",
-      "opp": "@ TEN",
-      "injury": "Healthy",
-      "projection": 2.14,
-      "floor": 0.0,
-      "ceiling": 5.2,
-      "boom": 18,
-      "bust": 36,
-      "confidence": 60,
-      "trend": 0.0,
-      "flexEligible": true,
-      "probabilityMethod": "empirical_position_residuals",
-      "sources": {
-        "customNflverseModel": 2.14
-      },
-      "model": {
-        "projection": 1.8581999999999999,
-        "weightedAverage": 1.9,
-        "recentAverage": 1.9,
-        "trend": 0.0,
-        "standardDeviation": 2.5,
-        "games": 1,
-        "method": "historical_position_model"
-      },
-      "projectionWeek": 17,
-      "matchupModifier": 1.15,
-      "projectionBeforeMatchup": 1.86
     },
     {
       "id": "6920",
@@ -71598,6 +71532,37 @@
         "customNflverseModel": 0.0
       },
       "model": {},
+      "projectionWeek": 17
+    },
+    {
+      "id": "8756",
+      "sleeperId": "8756",
+      "name": "Brandon Johnson",
+      "team": "FA",
+      "pos": "WR",
+      "opp": "",
+      "injury": "FREE AGENT",
+      "projection": 0.0,
+      "floor": 0.0,
+      "ceiling": 0.0,
+      "boom": 0,
+      "bust": 100,
+      "confidence": 60,
+      "trend": 0.0,
+      "flexEligible": true,
+      "probabilityMethod": "inactive_player",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {
+        "projection": 1.8581999999999999,
+        "weightedAverage": 1.9,
+        "recentAverage": 1.9,
+        "trend": 0.0,
+        "standardDeviation": 2.5,
+        "games": 1,
+        "method": "historical_position_model"
+      },
       "projectionWeek": 17
     },
     {
@@ -94972,6 +94937,29 @@
       "projectionWeek": 17
     },
     {
+      "id": "11068",
+      "sleeperId": "11068",
+      "name": "Mitch Tinsley",
+      "team": "FA",
+      "pos": "WR",
+      "opp": "",
+      "injury": "FREE AGENT",
+      "projection": 0.0,
+      "floor": 0.0,
+      "ceiling": 0.0,
+      "boom": 0,
+      "bust": 100,
+      "confidence": 0,
+      "trend": null,
+      "flexEligible": true,
+      "probabilityMethod": "inactive_player",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {},
+      "projectionWeek": 17
+    },
+    {
       "id": "13227",
       "sleeperId": "13227",
       "name": "Mitch Van Vooren",
@@ -102657,6 +102645,29 @@
       "projectionWeek": 17
     },
     {
+      "id": "13356",
+      "sleeperId": "13356",
+      "name": "Trebor Pe\u00f1a",
+      "team": "FA",
+      "pos": "WR",
+      "opp": "",
+      "injury": "FREE AGENT",
+      "projection": 0.0,
+      "floor": 0.0,
+      "ceiling": 0.0,
+      "boom": 0,
+      "bust": 100,
+      "confidence": 0,
+      "trend": null,
+      "flexEligible": true,
+      "probabilityMethod": "inactive_player",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {},
+      "projectionWeek": 17
+    },
+    {
       "id": "2752",
       "sleeperId": "2752",
       "name": "Trent Steelman",
@@ -103000,6 +103011,39 @@
       },
       "model": {},
       "projectionWeek": 17
+    },
+    {
+      "id": "8135",
+      "sleeperId": "8135",
+      "name": "Treylon Burks",
+      "team": "WAS",
+      "pos": "WR",
+      "opp": "@ JAX",
+      "injury": "Out",
+      "projection": 0.0,
+      "floor": 0,
+      "ceiling": 4.9,
+      "boom": 18,
+      "bust": 60,
+      "confidence": 95,
+      "trend": -0.28,
+      "flexEligible": true,
+      "probabilityMethod": "empirical_position_residuals",
+      "sources": {
+        "customNflverseModel": 0.0
+      },
+      "model": {
+        "projection": 6.537580714285714,
+        "weightedAverage": 6.825,
+        "recentAverage": 6.450000000000001,
+        "trend": -0.27857142857142764,
+        "standardDeviation": 4.67882769200027,
+        "games": 8,
+        "method": "historical_position_model"
+      },
+      "projectionWeek": 17,
+      "matchupModifier": 1.0786,
+      "projectionBeforeMatchup": 0.0
     },
     {
       "id": "13862",
@@ -104726,7 +104770,7 @@
       "team": "WAS",
       "pos": "WR",
       "opp": "@ JAX",
-      "injury": "Healthy",
+      "injury": "Out",
       "projection": null,
       "floor": null,
       "ceiling": null,
@@ -105147,9 +105191,9 @@
       "id": "13313",
       "sleeperId": "13313",
       "name": "Emmanuel Henderson Jr.",
-      "team": "SEA",
+      "team": "PHI",
       "pos": "WR",
-      "opp": "@ CAR",
+      "opp": "@ SF",
       "injury": "Healthy",
       "projection": null,
       "floor": null,
@@ -105792,29 +105836,6 @@
       "projectionWeek": 17
     },
     {
-      "id": "11068",
-      "sleeperId": "11068",
-      "name": "Mitch Tinsley",
-      "team": "CIN",
-      "pos": "WR",
-      "opp": "vs BAL",
-      "injury": "Healthy",
-      "projection": null,
-      "floor": null,
-      "ceiling": null,
-      "boom": null,
-      "bust": null,
-      "confidence": 0,
-      "trend": null,
-      "flexEligible": true,
-      "probabilityMethod": "no_projection",
-      "sources": {
-        "customNflverseModel": null
-      },
-      "model": {},
-      "projectionWeek": 17
-    },
-    {
       "id": "3050",
       "sleeperId": "3050",
       "name": "Myles White",
@@ -106084,29 +106105,6 @@
       "team": "CHI",
       "pos": "WR",
       "opp": "vs DET",
-      "injury": "Healthy",
-      "projection": null,
-      "floor": null,
-      "ceiling": null,
-      "boom": null,
-      "bust": null,
-      "confidence": 0,
-      "trend": null,
-      "flexEligible": true,
-      "probabilityMethod": "no_projection",
-      "sources": {
-        "customNflverseModel": null
-      },
-      "model": {},
-      "projectionWeek": 17
-    },
-    {
-      "id": "13356",
-      "sleeperId": "13356",
-      "name": "Trebor Pe\u00f1a",
-      "team": "JAX",
-      "pos": "WR",
-      "opp": "vs WAS",
       "injury": "Healthy",
       "projection": null,
       "floor": null,
@@ -176482,6 +176480,29 @@
           "projectionWeek": 1
         },
         {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 1
+        },
+        {
           "id": "613",
           "sleeperId": "613",
           "name": "Brandon LaFell",
@@ -198665,6 +198686,29 @@
           "projectionWeek": 1
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 1
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -206119,6 +206163,29 @@
           "projectionWeek": 1
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 1
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -208221,29 +208288,6 @@
           "projectionWeek": 1
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "vs ATL",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 1
-        },
-        {
           "id": "7865",
           "sleeperId": "7865",
           "name": "Brandon Smith",
@@ -209016,9 +209060,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "vs NE",
+          "opp": "vs WAS",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -210272,29 +210316,6 @@
           "projectionWeek": 1
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "vs TB",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 1
-        },
-        {
           "id": "13199",
           "sleeperId": "13199",
           "name": "Montorie Foster Jr.",
@@ -210794,29 +210815,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "@ CAR",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 1
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "vs CLE",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -282046,6 +282044,29 @@
           "projectionWeek": 2
         },
         {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 2
+        },
+        {
           "id": "613",
           "sleeperId": "613",
           "name": "Brandon LaFell",
@@ -304361,6 +304382,29 @@
           "projectionWeek": 2
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 2
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -311848,6 +311892,29 @@
           "projectionWeek": 2
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 2
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -313937,29 +314004,6 @@
           "projectionWeek": 2
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "@ NE",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 2
-        },
-        {
           "id": "7865",
           "sleeperId": "7865",
           "name": "Brandon Smith",
@@ -314571,9 +314615,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "@ ARI",
+          "opp": "@ TEN",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -315653,29 +315697,6 @@
           "projectionWeek": 2
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "@ HOU",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 2
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -316106,29 +316127,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "vs MIN",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 2
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "@ DEN",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -387636,6 +387634,29 @@
           "projectionWeek": 3
         },
         {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 3
+        },
+        {
           "id": "613",
           "sleeperId": "613",
           "name": "Brandon LaFell",
@@ -409918,6 +409939,29 @@
           "projectionWeek": 3
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 3
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -417405,6 +417449,29 @@
           "projectionWeek": 3
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 3
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -419494,29 +419561,6 @@
           "projectionWeek": 3
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "vs CIN",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 3
-        },
-        {
           "id": "7865",
           "sleeperId": "7865",
           "name": "Brandon Smith",
@@ -420059,9 +420103,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "@ WAS",
+          "opp": "@ CHI",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -421095,29 +421139,6 @@
           "projectionWeek": 3
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "@ PIT",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 3
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -421548,29 +421569,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "vs PHI",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 3
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "vs NE",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -493234,6 +493232,29 @@
           "projectionWeek": 4
         },
         {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 4
+        },
+        {
           "id": "613",
           "sleeperId": "613",
           "name": "Brandon LaFell",
@@ -515582,6 +515603,29 @@
           "projectionWeek": 4
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 4
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -523102,6 +523146,29 @@
           "projectionWeek": 4
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 4
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -525158,29 +525225,6 @@
           "projectionWeek": 4
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "@ CLE",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 4
-        },
-        {
           "id": "7865",
           "sleeperId": "7865",
           "name": "Brandon Smith",
@@ -525723,9 +525767,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "vs LAC",
+          "opp": "vs LAR",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -526667,29 +526711,6 @@
           "projectionWeek": 4
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "vs JAX",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 4
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -527097,29 +527118,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "vs NYJ",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 4
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "@ CIN",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -598932,6 +598930,29 @@
           "projectionWeek": 5
         },
         {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 5
+        },
+        {
           "id": "613",
           "sleeperId": "613",
           "name": "Brandon LaFell",
@@ -621247,6 +621268,29 @@
           "projectionWeek": 5
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 5
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -628767,6 +628811,29 @@
           "projectionWeek": 5
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 5
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -630823,29 +630890,6 @@
           "projectionWeek": 5
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "vs IND",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 5
-        },
-        {
           "id": "7865",
           "sleeperId": "7865",
           "name": "Brandon Smith",
@@ -631365,9 +631409,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "vs SF",
+          "opp": "@ JAX",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -632286,29 +632330,6 @@
           "projectionWeek": 5
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "@ MIA",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 5
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -632716,29 +632737,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "@ GB",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 5
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "vs PHI",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -704667,6 +704665,29 @@
           "projectionWeek": 6
         },
         {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 6
+        },
+        {
           "id": "613",
           "sleeperId": "613",
           "name": "Brandon LaFell",
@@ -726949,6 +726970,29 @@
           "projectionWeek": 6
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 6
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -734502,6 +734546,29 @@
           "projectionWeek": 6
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 6
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -736558,29 +736625,6 @@
           "projectionWeek": 6
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "@ TB",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 6
-        },
-        {
           "id": "7865",
           "sleeperId": "7865",
           "name": "Brandon Smith",
@@ -737100,9 +737144,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "@ DEN",
+          "opp": "vs CAR",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -738021,29 +738065,6 @@
           "projectionWeek": 6
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "@ GB",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 6
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -738405,29 +738426,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "@ ATL",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 6
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "vs HOU",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -810422,6 +810420,29 @@
           "projectionWeek": 7
         },
         {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 7
+        },
+        {
           "id": "613",
           "sleeperId": "613",
           "name": "Brandon LaFell",
@@ -832737,6 +832758,29 @@
           "projectionWeek": 7
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 7
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -840290,6 +840334,29 @@
           "projectionWeek": 7
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 7
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -842323,29 +842390,6 @@
           "projectionWeek": 7
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "@ NO",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 7
-        },
-        {
           "id": "13011",
           "sleeperId": "13011",
           "name": "Brennan Presley",
@@ -842842,9 +842886,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "vs KC",
+          "opp": "vs DAL",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -843740,29 +843784,6 @@
           "projectionWeek": 7
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "@ BAL",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 7
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -844124,29 +844145,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "vs NE",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 7
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "vs LAR",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -916184,6 +916182,29 @@
           "projectionWeek": 8
         },
         {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 8
+        },
+        {
           "id": "613",
           "sleeperId": "613",
           "name": "Brandon LaFell",
@@ -938499,6 +938520,29 @@
           "projectionWeek": 8
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 8
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -946052,6 +946096,29 @@
           "projectionWeek": 8
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 8
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -948085,29 +948152,6 @@
           "projectionWeek": 8
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "vs CLE",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 8
-        },
-        {
           "id": "13011",
           "sleeperId": "13011",
           "name": "Brennan Presley",
@@ -948604,9 +948648,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "vs CHI",
+          "opp": "@ WAS",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -949502,29 +949546,6 @@
           "projectionWeek": 8
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "vs TEN",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 8
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -949863,29 +949884,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "@ SEA",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 8
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "vs IND",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1017288,39 +1017286,6 @@
           "projectionBeforeMatchup": 2.01
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "vs IND",
-          "injury": "Historical",
-          "projection": 1.64,
-          "floor": 0.0,
-          "ceiling": 4.0,
-          "boom": 17,
-          "bust": 36,
-          "confidence": 60,
-          "trend": 0.0,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 1.64
-          },
-          "model": {
-            "projection": 1.8581999999999999,
-            "weightedAverage": 1.9,
-            "recentAverage": 1.9,
-            "trend": 0.0,
-            "standardDeviation": 2.5,
-            "games": 1,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 9,
-          "matchupModifier": 0.8799,
-          "projectionBeforeMatchup": 1.86
-        },
-        {
           "id": "6920",
           "sleeperId": "6920",
           "name": "Isaiah Hodgins",
@@ -1022052,6 +1022017,37 @@
             "customNflverseModel": 0.0
           },
           "model": {},
+          "projectionWeek": 9
+        },
+        {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 60,
+          "trend": 0.0,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 1.8581999999999999,
+            "weightedAverage": 1.9,
+            "recentAverage": 1.9,
+            "trend": 0.0,
+            "standardDeviation": 2.5,
+            "games": 1,
+            "method": "historical_position_model"
+          },
           "projectionWeek": 9
         },
         {
@@ -1044370,6 +1044366,29 @@
           "projectionWeek": 9
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 9
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -1051890,6 +1051909,29 @@
           "projectionWeek": 9
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 9
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -1054419,9 +1054461,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "vs ARI",
+          "opp": "vs NYG",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1055317,29 +1055359,6 @@
           "projectionWeek": 9
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "@ ATL",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 9
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -1055678,29 +1055697,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "vs TB",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 9
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "@ BAL",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1098202,7 +1098198,7 @@
           "floor": 1.1,
           "ceiling": 6.7,
           "boom": 15,
-          "bust": 16,
+          "bust": 15,
           "confidence": 95,
           "trend": -0.08,
           "flexEligible": true,
@@ -1099984,7 +1099980,7 @@
           "floor": 0.0,
           "ceiling": 4.2,
           "boom": 15,
-          "bust": 38,
+          "bust": 37,
           "confidence": 95,
           "trend": -0.47,
           "flexEligible": true,
@@ -1100017,7 +1100013,7 @@
           "floor": 0.0,
           "ceiling": 4.8,
           "boom": 15,
-          "bust": 38,
+          "bust": 37,
           "confidence": 95,
           "trend": -0.15,
           "flexEligible": true,
@@ -1100050,7 +1100046,7 @@
           "floor": 0.0,
           "ceiling": 3.6,
           "boom": 15,
-          "bust": 38,
+          "bust": 37,
           "confidence": 70,
           "trend": 1.2,
           "flexEligible": true,
@@ -1101168,30 +1101164,30 @@
           "pos": "TE",
           "opp": "vs WAS",
           "injury": "Historical",
-          "projection": 0.06,
+          "projection": 0.05,
           "floor": 0.0,
-          "ceiling": 3.1,
+          "ceiling": 3.2,
           "boom": 15,
           "bust": 55,
-          "confidence": 85,
-          "trend": -0.24,
+          "confidence": 90,
+          "trend": -0.18,
           "flexEligible": true,
           "probabilityMethod": "empirical_position_residuals",
           "sources": {
-            "customNflverseModel": 0.06
+            "customNflverseModel": 0.05
           },
           "model": {
-            "projection": 0.04740571428571429,
-            "weightedAverage": 0.08095238095238096,
+            "projection": 0.03555428571428571,
+            "weightedAverage": 0.06071428571428572,
             "recentAverage": 0.0,
-            "trend": -0.24285714285714288,
+            "trend": -0.18214285714285716,
             "standardDeviation": 2.5,
-            "games": 6,
+            "games": 7,
             "method": "historical_position_model"
           },
           "projectionWeek": 10,
           "matchupModifier": 1.15,
-          "projectionBeforeMatchup": 0.05
+          "projectionBeforeMatchup": 0.04
         },
         {
           "id": "2503",
@@ -1123328,39 +1123324,6 @@
           "projectionBeforeMatchup": 2.01
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "@ CIN",
-          "injury": "Historical",
-          "projection": 1.84,
-          "floor": 0.0,
-          "ceiling": 4.5,
-          "boom": 17,
-          "bust": 36,
-          "confidence": 60,
-          "trend": 0.0,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 1.84
-          },
-          "model": {
-            "projection": 1.8581999999999999,
-            "weightedAverage": 1.9,
-            "recentAverage": 1.9,
-            "trend": 0.0,
-            "standardDeviation": 2.5,
-            "games": 1,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 10,
-          "matchupModifier": 0.9882,
-          "projectionBeforeMatchup": 1.86
-        },
-        {
           "id": "6920",
           "sleeperId": "6920",
           "name": "Isaiah Hodgins",
@@ -1127960,6 +1127923,37 @@
             "customNflverseModel": 0.0
           },
           "model": {},
+          "projectionWeek": 10
+        },
+        {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 60,
+          "trend": 0.0,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 1.8581999999999999,
+            "weightedAverage": 1.9,
+            "recentAverage": 1.9,
+            "trend": 0.0,
+            "standardDeviation": 2.5,
+            "games": 1,
+            "method": "historical_position_model"
+          },
           "projectionWeek": 10
         },
         {
@@ -1150377,6 +1150371,29 @@
           "projectionWeek": 10
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 10
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -1157897,6 +1157914,29 @@
           "projectionWeek": 10
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 10
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -1160403,9 +1160443,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "@ LV",
+          "opp": "@ GB",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1161232,29 +1161272,6 @@
           "projectionWeek": 10
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "vs PIT",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 10
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -1161593,29 +1161610,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "vs NYG",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 10
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "@ TEN",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1202913,7 +1202907,7 @@
           "floor": 5.1,
           "ceiling": 22.7,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 0.28,
           "flexEligible": true,
@@ -1202946,7 +1202940,7 @@
           "floor": 6.5,
           "ceiling": 16.6,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -1.31,
           "flexEligible": true,
@@ -1202979,7 +1202973,7 @@
           "floor": 6.9,
           "ceiling": 22.4,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 1.4,
           "flexEligible": true,
@@ -1203012,7 +1203006,7 @@
           "floor": 2.3,
           "ceiling": 19.0,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 0.16,
           "flexEligible": true,
@@ -1203045,7 +1203039,7 @@
           "floor": 3.2,
           "ceiling": 20.0,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -1.19,
           "flexEligible": true,
@@ -1203078,7 +1203072,7 @@
           "floor": 2.5,
           "ceiling": 18.2,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -1.44,
           "flexEligible": true,
@@ -1203111,7 +1203105,7 @@
           "floor": 0.9,
           "ceiling": 17.5,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -0.41,
           "flexEligible": true,
@@ -1203144,7 +1203138,7 @@
           "floor": 1.5,
           "ceiling": 19.5,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -0.42,
           "flexEligible": true,
@@ -1203177,7 +1203171,7 @@
           "floor": 2.5,
           "ceiling": 13.0,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -1.19,
           "flexEligible": true,
@@ -1203210,7 +1203204,7 @@
           "floor": 2.3,
           "ceiling": 12.7,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 0.27,
           "flexEligible": true,
@@ -1203243,7 +1203237,7 @@
           "floor": 2.6,
           "ceiling": 15.3,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -0.9,
           "flexEligible": true,
@@ -1203276,7 +1203270,7 @@
           "floor": 3.6,
           "ceiling": 13.1,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -0.06,
           "flexEligible": true,
@@ -1203309,7 +1203303,7 @@
           "floor": 3.2,
           "ceiling": 15.3,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -0.33,
           "flexEligible": true,
@@ -1203342,7 +1203336,7 @@
           "floor": 0.2,
           "ceiling": 13.4,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -0.13,
           "flexEligible": true,
@@ -1203375,7 +1203369,7 @@
           "floor": 3.7,
           "ceiling": 14.6,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 0.9,
           "flexEligible": true,
@@ -1203408,7 +1203402,7 @@
           "floor": 2.3,
           "ceiling": 10.8,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 0.1,
           "flexEligible": true,
@@ -1203441,7 +1203435,7 @@
           "floor": 1.3,
           "ceiling": 16.2,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -1.81,
           "flexEligible": true,
@@ -1203474,7 +1203468,7 @@
           "floor": 0.9,
           "ceiling": 14.3,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 0.63,
           "flexEligible": true,
@@ -1203507,7 +1203501,7 @@
           "floor": 0.1,
           "ceiling": 12.6,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -0.8,
           "flexEligible": true,
@@ -1203540,7 +1203534,7 @@
           "floor": 2.4,
           "ceiling": 10.4,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 0.2,
           "flexEligible": true,
@@ -1203573,7 +1203567,7 @@
           "floor": 0.0,
           "ceiling": 12.9,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -1.23,
           "flexEligible": true,
@@ -1203606,7 +1203600,7 @@
           "floor": 2.0,
           "ceiling": 13.2,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 75,
           "trend": 2.8,
           "flexEligible": true,
@@ -1203639,7 +1203633,7 @@
           "floor": 1.7,
           "ceiling": 12.0,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 0.35,
           "flexEligible": true,
@@ -1203672,7 +1203666,7 @@
           "floor": 0.0,
           "ceiling": 15.1,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -2.0,
           "flexEligible": true,
@@ -1203705,7 +1203699,7 @@
           "floor": 0.9,
           "ceiling": 14.8,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -1.18,
           "flexEligible": true,
@@ -1203738,7 +1203732,7 @@
           "floor": 0.3,
           "ceiling": 10.9,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 1.12,
           "flexEligible": true,
@@ -1203771,7 +1203765,7 @@
           "floor": 1.4,
           "ceiling": 9.8,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 1.04,
           "flexEligible": true,
@@ -1203804,7 +1203798,7 @@
           "floor": 1.1,
           "ceiling": 9.6,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 0.73,
           "flexEligible": true,
@@ -1203837,7 +1203831,7 @@
           "floor": 1.7,
           "ceiling": 9.8,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 0.66,
           "flexEligible": true,
@@ -1203870,7 +1203864,7 @@
           "floor": 2.2,
           "ceiling": 10.2,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 0.84,
           "flexEligible": true,
@@ -1203903,7 +1203897,7 @@
           "floor": 1.2,
           "ceiling": 10.0,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -0.37,
           "flexEligible": true,
@@ -1203936,7 +1203930,7 @@
           "floor": 2.2,
           "ceiling": 11.2,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": 0.8,
           "flexEligible": true,
@@ -1203969,7 +1203963,7 @@
           "floor": 0.0,
           "ceiling": 11.5,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -1.62,
           "flexEligible": true,
@@ -1204002,7 +1203996,7 @@
           "floor": 0.6,
           "ceiling": 12.5,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -0.02,
           "flexEligible": true,
@@ -1204035,7 +1204029,7 @@
           "floor": 1.0,
           "ceiling": 12.0,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -0.6,
           "flexEligible": true,
@@ -1204068,7 +1204062,7 @@
           "floor": 0.0,
           "ceiling": 10.5,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -1.75,
           "flexEligible": true,
@@ -1204101,7 +1204095,7 @@
           "floor": 0.0,
           "ceiling": 10.8,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -0.18,
           "flexEligible": true,
@@ -1204134,7 +1204128,7 @@
           "floor": 0.0,
           "ceiling": 11.1,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 95,
           "trend": -0.79,
           "flexEligible": true,
@@ -1204167,7 +1204161,7 @@
           "floor": 0.0,
           "ceiling": 14.8,
           "boom": 15,
-          "bust": 14,
+          "bust": 13,
           "confidence": 75,
           "trend": 2.09,
           "flexEligible": true,
@@ -1205256,7 +1205250,7 @@
           "floor": 0.0,
           "ceiling": 8.4,
           "boom": 15,
-          "bust": 31,
+          "bust": 30,
           "confidence": 95,
           "trend": -1.58,
           "flexEligible": true,
@@ -1207135,28 +1207129,28 @@
           "injury": "Historical",
           "projection": 0.03,
           "floor": 0.0,
-          "ceiling": 2.0,
+          "ceiling": 2.6,
           "boom": 15,
           "bust": 56,
-          "confidence": 90,
-          "trend": -0.18,
+          "confidence": 95,
+          "trend": -0.14,
           "flexEligible": true,
           "probabilityMethod": "empirical_position_residuals",
           "sources": {
             "customNflverseModel": 0.03
           },
           "model": {
-            "projection": 0.03555428571428571,
-            "weightedAverage": 0.06071428571428572,
+            "projection": 0.027653333333333335,
+            "weightedAverage": 0.04722222222222223,
             "recentAverage": 0.0,
-            "trend": -0.18214285714285716,
+            "trend": -0.14166666666666658,
             "standardDeviation": 2.5,
-            "games": 7,
+            "games": 8,
             "method": "historical_position_model"
           },
           "projectionWeek": 11,
           "matchupModifier": 0.8501,
-          "projectionBeforeMatchup": 0.04
+          "projectionBeforeMatchup": 0.03
         },
         {
           "id": "2503",
@@ -1229458,39 +1229452,6 @@
           "projectionBeforeMatchup": 1.96
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "@ PHI",
-          "injury": "Historical",
-          "projection": 2.14,
-          "floor": 0.0,
-          "ceiling": 5.2,
-          "boom": 17,
-          "bust": 36,
-          "confidence": 60,
-          "trend": 0.0,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 2.14
-          },
-          "model": {
-            "projection": 1.8581999999999999,
-            "weightedAverage": 1.9,
-            "recentAverage": 1.9,
-            "trend": 0.0,
-            "standardDeviation": 2.5,
-            "games": 1,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 11,
-          "matchupModifier": 1.15,
-          "projectionBeforeMatchup": 1.86
-        },
-        {
           "id": "13670",
           "sleeperId": "13670",
           "name": "Harrison Wallace III",
@@ -1234024,6 +1233985,37 @@
             "customNflverseModel": 0.0
           },
           "model": {},
+          "projectionWeek": 11
+        },
+        {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 60,
+          "trend": 0.0,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 1.8581999999999999,
+            "weightedAverage": 1.9,
+            "recentAverage": 1.9,
+            "trend": 0.0,
+            "standardDeviation": 2.5,
+            "games": 1,
+            "method": "historical_position_model"
+          },
           "projectionWeek": 11
         },
         {
@@ -1256507,6 +1256499,29 @@
           "projectionWeek": 11
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 11
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -1264027,6 +1264042,29 @@
           "projectionWeek": 11
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 11
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -1266487,9 +1266525,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "@ LAR",
+          "opp": "vs PIT",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1267247,29 +1267285,6 @@
           "projectionWeek": 11
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "@ WAS",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 11
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -1267608,29 +1267623,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "vs NO",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 11
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "@ NYG",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1310588,7 +1310580,7 @@
           "floor": 0.4,
           "ceiling": 7.3,
           "boom": 15,
-          "bust": 20,
+          "bust": 19,
           "confidence": 95,
           "trend": 0.05,
           "flexEligible": true,
@@ -1312403,7 +1312395,7 @@
           "floor": 0.0,
           "ceiling": 3.9,
           "boom": 15,
-          "bust": 44,
+          "bust": 43,
           "confidence": 95,
           "trend": -0.7,
           "flexEligible": true,
@@ -1312887,39 +1312879,6 @@
           "projectionBeforeMatchup": 0.64
         },
         {
-          "id": "3048",
-          "sleeperId": "3048",
-          "name": "Chris Manhertz",
-          "team": "NYG",
-          "pos": "TE",
-          "opp": "@ IND",
-          "injury": "Historical",
-          "projection": 0.52,
-          "floor": 0.0,
-          "ceiling": 2.9,
-          "boom": 15,
-          "bust": 50,
-          "confidence": 95,
-          "trend": 0.06,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 0.52
-          },
-          "model": {
-            "projection": 0.5780088888888889,
-            "weightedAverage": 0.5805555555555556,
-            "recentAverage": 0.6000000000000001,
-            "trend": 0.058333333333333376,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 12,
-          "matchupModifier": 0.8913,
-          "projectionBeforeMatchup": 0.58
-        },
-        {
           "id": "4602",
           "sleeperId": "4602",
           "name": "Robert Tonyan",
@@ -1312951,6 +1312910,39 @@
           "projectionWeek": 12,
           "matchupModifier": 1.15,
           "projectionBeforeMatchup": 0.57
+        },
+        {
+          "id": "3048",
+          "sleeperId": "3048",
+          "name": "Chris Manhertz",
+          "team": "NYG",
+          "pos": "TE",
+          "opp": "@ IND",
+          "injury": "Historical",
+          "projection": 0.5,
+          "floor": 0.0,
+          "ceiling": 2.9,
+          "boom": 15,
+          "bust": 50,
+          "confidence": 95,
+          "trend": 0.2,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.5
+          },
+          "model": {
+            "projection": 0.5595733333333335,
+            "weightedAverage": 0.5333333333333334,
+            "recentAverage": 0.6000000000000001,
+            "trend": 0.19999999999999996,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 12,
+          "matchupModifier": 0.8913,
+          "projectionBeforeMatchup": 0.56
         },
         {
           "id": "13308",
@@ -1335582,39 +1335574,6 @@
           "projectionBeforeMatchup": 1.97
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "vs DEN",
-          "injury": "Historical",
-          "projection": 1.77,
-          "floor": 0.0,
-          "ceiling": 4.3,
-          "boom": 18,
-          "bust": 36,
-          "confidence": 60,
-          "trend": 0.0,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 1.77
-          },
-          "model": {
-            "projection": 1.8581999999999999,
-            "weightedAverage": 1.9,
-            "recentAverage": 1.9,
-            "trend": 0.0,
-            "standardDeviation": 2.5,
-            "games": 1,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 12,
-          "matchupModifier": 0.9511,
-          "projectionBeforeMatchup": 1.86
-        },
-        {
           "id": "6920",
           "sleeperId": "6920",
           "name": "Isaiah Hodgins",
@@ -1340115,6 +1340074,37 @@
             "customNflverseModel": 0.0
           },
           "model": {},
+          "projectionWeek": 12
+        },
+        {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 60,
+          "trend": 0.0,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 1.8581999999999999,
+            "weightedAverage": 1.9,
+            "recentAverage": 1.9,
+            "trend": 0.0,
+            "standardDeviation": 2.5,
+            "games": 1,
+            "method": "historical_position_model"
+          },
           "projectionWeek": 12
         },
         {
@@ -1362598,6 +1362588,29 @@
           "projectionWeek": 12
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 12
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -1370118,6 +1370131,29 @@
           "projectionWeek": 12
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 12
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -1372578,9 +1372614,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "@ SF",
+          "opp": "@ DAL",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1373315,29 +1373351,6 @@
           "projectionWeek": 12
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "vs NO",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 12
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -1373653,29 +1373666,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "@ DET",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 12
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "vs TEN",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1417257,7 +1417247,7 @@
           "floor": 0.0,
           "ceiling": 6.2,
           "boom": 15,
-          "bust": 27,
+          "bust": 26,
           "confidence": 75,
           "trend": 2.28,
           "flexEligible": true,
@@ -1418577,7 +1418567,7 @@
           "floor": 0.0,
           "ceiling": 3.0,
           "boom": 15,
-          "bust": 47,
+          "bust": 46,
           "confidence": 95,
           "trend": -0.05,
           "flexEligible": true,
@@ -1418610,7 +1418600,7 @@
           "floor": 0.0,
           "ceiling": 3.1,
           "boom": 15,
-          "bust": 47,
+          "bust": 46,
           "confidence": 95,
           "trend": -0.09,
           "flexEligible": true,
@@ -1419028,39 +1419018,6 @@
           "projectionBeforeMatchup": 0.64
         },
         {
-          "id": "3048",
-          "sleeperId": "3048",
-          "name": "Chris Manhertz",
-          "team": "NYG",
-          "pos": "TE",
-          "opp": "vs SF",
-          "injury": "Historical",
-          "projection": 0.56,
-          "floor": 0.0,
-          "ceiling": 3.1,
-          "boom": 15,
-          "bust": 50,
-          "confidence": 95,
-          "trend": 0.06,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 0.56
-          },
-          "model": {
-            "projection": 0.5780088888888889,
-            "weightedAverage": 0.5805555555555556,
-            "recentAverage": 0.6000000000000001,
-            "trend": 0.058333333333333376,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.9578,
-          "projectionBeforeMatchup": 0.58
-        },
-        {
           "id": "4602",
           "sleeperId": "4602",
           "name": "Robert Tonyan",
@@ -1419092,6 +1419049,39 @@
           "projectionWeek": 13,
           "matchupModifier": 0.85,
           "projectionBeforeMatchup": 0.57
+        },
+        {
+          "id": "3048",
+          "sleeperId": "3048",
+          "name": "Chris Manhertz",
+          "team": "NYG",
+          "pos": "TE",
+          "opp": "vs SF",
+          "injury": "Historical",
+          "projection": 0.54,
+          "floor": 0.0,
+          "ceiling": 3.1,
+          "boom": 15,
+          "bust": 50,
+          "confidence": 95,
+          "trend": 0.2,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.54
+          },
+          "model": {
+            "projection": 0.5595733333333335,
+            "weightedAverage": 0.5333333333333334,
+            "recentAverage": 0.6000000000000001,
+            "trend": 0.19999999999999996,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 13,
+          "matchupModifier": 0.9578,
+          "projectionBeforeMatchup": 0.56
         },
         {
           "id": "11595",
@@ -1441591,39 +1441581,6 @@
           "projectionBeforeMatchup": 2.01
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "vs HOU",
-          "injury": "Historical",
-          "projection": 1.86,
-          "floor": 0.0,
-          "ceiling": 4.5,
-          "boom": 17,
-          "bust": 36,
-          "confidence": 60,
-          "trend": 0.0,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 1.86
-          },
-          "model": {
-            "projection": 1.8581999999999999,
-            "weightedAverage": 1.9,
-            "recentAverage": 1.9,
-            "trend": 0.0,
-            "standardDeviation": 2.5,
-            "games": 1,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 13,
-          "matchupModifier": 0.9995,
-          "projectionBeforeMatchup": 1.86
-        },
-        {
           "id": "6920",
           "sleeperId": "6920",
           "name": "Isaiah Hodgins",
@@ -1446256,6 +1446213,37 @@
             "customNflverseModel": 0.0
           },
           "model": {},
+          "projectionWeek": 13
+        },
+        {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 60,
+          "trend": 0.0,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 1.8581999999999999,
+            "weightedAverage": 1.9,
+            "recentAverage": 1.9,
+            "trend": 0.0,
+            "standardDeviation": 2.5,
+            "games": 1,
+            "method": "historical_position_model"
+          },
           "projectionWeek": 13
         },
         {
@@ -1468706,6 +1468694,29 @@
           "projectionWeek": 13
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 13
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -1476226,6 +1476237,29 @@
           "projectionWeek": 13
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 13
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -1478663,9 +1478697,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "vs DAL",
+          "opp": "@ ARI",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1479400,29 +1479434,6 @@
           "projectionWeek": 13
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "@ CLE",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 13
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -1479738,29 +1479749,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "vs JAX",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 13
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "@ CHI",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1522503,7 +1522491,7 @@
           "floor": 0.2,
           "ceiling": 7.7,
           "boom": 15,
-          "bust": 17,
+          "bust": 16,
           "confidence": 95,
           "trend": -0.03,
           "flexEligible": true,
@@ -1524483,7 +1524471,7 @@
           "floor": 0.0,
           "ceiling": 3.9,
           "boom": 15,
-          "bust": 42,
+          "bust": 41,
           "confidence": 95,
           "trend": 0.03,
           "flexEligible": true,
@@ -1547616,39 +1547604,6 @@
           "projectionBeforeMatchup": 1.98
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "@ JAX",
-          "injury": "Historical",
-          "projection": 2.02,
-          "floor": 0.0,
-          "ceiling": 4.9,
-          "boom": 17,
-          "bust": 36,
-          "confidence": 60,
-          "trend": 0.0,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 2.02
-          },
-          "model": {
-            "projection": 1.8581999999999999,
-            "weightedAverage": 1.9,
-            "recentAverage": 1.9,
-            "trend": 0.0,
-            "standardDeviation": 2.5,
-            "games": 1,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 14,
-          "matchupModifier": 1.0847,
-          "projectionBeforeMatchup": 1.86
-        },
-        {
           "id": "6920",
           "sleeperId": "6920",
           "name": "Isaiah Hodgins",
@@ -1552479,6 +1552434,37 @@
             "customNflverseModel": 0.0
           },
           "model": {},
+          "projectionWeek": 14
+        },
+        {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 60,
+          "trend": 0.0,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 1.8581999999999999,
+            "weightedAverage": 1.9,
+            "recentAverage": 1.9,
+            "trend": 0.0,
+            "standardDeviation": 2.5,
+            "games": 1,
+            "method": "historical_position_model"
+          },
           "projectionWeek": 14
         },
         {
@@ -1574896,6 +1574882,29 @@
           "projectionWeek": 14
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 14
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -1582449,6 +1582458,29 @@
           "projectionWeek": 14
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 14
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -1584886,9 +1584918,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "vs NYG",
+          "opp": "vs IND",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1585577,29 +1585609,6 @@
           "projectionWeek": 14
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "vs KC",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 14
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -1585892,29 +1585901,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "@ MIA",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 14
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "vs PIT",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1629383,7 +1629369,7 @@
           "floor": 0.3,
           "ceiling": 6.4,
           "boom": 15,
-          "bust": 25,
+          "bust": 24,
           "confidence": 95,
           "trend": 0.6,
           "flexEligible": true,
@@ -1631033,7 +1631019,7 @@
           "floor": 0.0,
           "ceiling": 4.0,
           "boom": 15,
-          "bust": 47,
+          "bust": 46,
           "confidence": 95,
           "trend": -0.85,
           "flexEligible": true,
@@ -1653803,39 +1653789,6 @@
           "projectionBeforeMatchup": 1.99
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "vs BAL",
-          "injury": "Historical",
-          "projection": 1.98,
-          "floor": 0.0,
-          "ceiling": 4.8,
-          "boom": 17,
-          "bust": 36,
-          "confidence": 60,
-          "trend": 0.0,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 1.98
-          },
-          "model": {
-            "projection": 1.8581999999999999,
-            "weightedAverage": 1.9,
-            "recentAverage": 1.9,
-            "trend": 0.0,
-            "standardDeviation": 2.5,
-            "games": 1,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 15,
-          "matchupModifier": 1.0657,
-          "projectionBeforeMatchup": 1.86
-        },
-        {
           "id": "6920",
           "sleeperId": "6920",
           "name": "Isaiah Hodgins",
@@ -1658699,6 +1658652,37 @@
             "customNflverseModel": 0.0
           },
           "model": {},
+          "projectionWeek": 15
+        },
+        {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 60,
+          "trend": 0.0,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 1.8581999999999999,
+            "weightedAverage": 1.9,
+            "recentAverage": 1.9,
+            "trend": 0.0,
+            "standardDeviation": 2.5,
+            "games": 1,
+            "method": "historical_position_model"
+          },
           "projectionWeek": 15
         },
         {
@@ -1681050,6 +1681034,29 @@
           "projectionWeek": 15
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 15
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -1688603,6 +1688610,29 @@
           "projectionWeek": 15
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 15
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -1691040,9 +1691070,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "@ PHI",
+          "opp": "vs SEA",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1691731,29 +1691761,6 @@
           "projectionWeek": 15
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "@ CAR",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 15
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -1692046,29 +1692053,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "@ BUF",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 15
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "@ HOU",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1735603,7 +1735587,7 @@
           "floor": 0.0,
           "ceiling": 9.3,
           "boom": 15,
-          "bust": 25,
+          "bust": 24,
           "confidence": 95,
           "trend": -1.28,
           "flexEligible": true,
@@ -1737121,7 +1737105,7 @@
           "floor": 0.0,
           "ceiling": 3.1,
           "boom": 15,
-          "bust": 45,
+          "bust": 44,
           "confidence": 85,
           "trend": 0.2,
           "flexEligible": true,
@@ -1759967,39 +1759951,6 @@
           "projectionBeforeMatchup": 1.87
         },
         {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "vs CAR",
-          "injury": "Historical",
-          "projection": 2.14,
-          "floor": 0.0,
-          "ceiling": 5.2,
-          "boom": 18,
-          "bust": 36,
-          "confidence": 60,
-          "trend": 0.0,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 2.14
-          },
-          "model": {
-            "projection": 1.8581999999999999,
-            "weightedAverage": 1.9,
-            "recentAverage": 1.9,
-            "trend": 0.0,
-            "standardDeviation": 2.5,
-            "games": 1,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 16,
-          "matchupModifier": 1.15,
-          "projectionBeforeMatchup": 1.86
-        },
-        {
           "id": "6920",
           "sleeperId": "6920",
           "name": "Isaiah Hodgins",
@@ -1764830,6 +1764781,37 @@
             "customNflverseModel": 0.0
           },
           "model": {},
+          "projectionWeek": 16
+        },
+        {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 60,
+          "trend": 0.0,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 1.8581999999999999,
+            "weightedAverage": 1.9,
+            "recentAverage": 1.9,
+            "trend": 0.0,
+            "standardDeviation": 2.5,
+            "games": 1,
+            "method": "historical_position_model"
+          },
           "projectionWeek": 16
         },
         {
@@ -1787214,6 +1787196,29 @@
           "projectionWeek": 16
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 16
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -1794800,6 +1794805,29 @@
           "projectionWeek": 16
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 16
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -1797237,9 +1797265,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "vs LAR",
+          "opp": "vs HOU",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1797928,29 +1797956,6 @@
           "projectionWeek": 16
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "@ IND",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 16
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -1798220,29 +1798225,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "vs GB",
-          "injury": "Historical",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 16
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "@ DAL",
           "injury": "Historical",
           "projection": null,
           "floor": null,
@@ -1817412,39 +1817394,6 @@
           "projectionBeforeMatchup": 7.83
         },
         {
-          "id": "12474",
-          "sleeperId": "12474",
-          "name": "Woody Marks",
-          "team": "HOU",
-          "pos": "RB",
-          "opp": "@ GB",
-          "injury": "Healthy",
-          "projection": 8.85,
-          "floor": 5.9,
-          "ceiling": 11.8,
-          "boom": 18,
-          "bust": 16,
-          "confidence": 95,
-          "trend": -0.13,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 8.85
-          },
-          "model": {
-            "projection": 7.698327777777777,
-            "weightedAverage": 7.930555555555555,
-            "recentAverage": 7.725,
-            "trend": -0.13452380952380913,
-            "standardDeviation": 2.5,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 17,
-          "matchupModifier": 1.15,
-          "projectionBeforeMatchup": 7.7
-        },
-        {
           "id": "13287",
           "sleeperId": "13287",
           "name": "Jeremiyah Love",
@@ -1817608,6 +1817557,39 @@
           "projectionWeek": 17,
           "matchupModifier": 1.15,
           "projectionBeforeMatchup": 6.75
+        },
+        {
+          "id": "12474",
+          "sleeperId": "12474",
+          "name": "Woody Marks",
+          "team": "HOU",
+          "pos": "RB",
+          "opp": "@ GB",
+          "injury": "Questionable",
+          "projection": 7.52,
+          "floor": 4.5,
+          "ceiling": 10.5,
+          "boom": 18,
+          "bust": 16,
+          "confidence": 95,
+          "trend": -0.13,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 7.52
+          },
+          "model": {
+            "projection": 7.698327777777777,
+            "weightedAverage": 7.930555555555555,
+            "recentAverage": 7.725,
+            "trend": -0.13452380952380913,
+            "standardDeviation": 2.5,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 17,
+          "matchupModifier": 1.15,
+          "projectionBeforeMatchup": 6.54
         },
         {
           "id": "8205",
@@ -1842203,7 +1842185,7 @@
           "floor": 0.0,
           "ceiling": 3.6,
           "boom": 15,
-          "bust": 40,
+          "bust": 39,
           "confidence": 95,
           "trend": -0.23,
           "flexEligible": true,
@@ -1863178,39 +1863160,6 @@
           "projectionBeforeMatchup": 5.74
         },
         {
-          "id": "8135",
-          "sleeperId": "8135",
-          "name": "Treylon Burks",
-          "team": "WAS",
-          "pos": "WR",
-          "opp": "@ JAX",
-          "injury": "Questionable",
-          "projection": 6.0,
-          "floor": 0.8,
-          "ceiling": 11.2,
-          "boom": 18,
-          "bust": 16,
-          "confidence": 95,
-          "trend": -0.28,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 6.0
-          },
-          "model": {
-            "projection": 6.537580714285714,
-            "weightedAverage": 6.825,
-            "recentAverage": 6.450000000000001,
-            "trend": -0.27857142857142764,
-            "standardDeviation": 4.67882769200027,
-            "games": 8,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 17,
-          "matchupModifier": 1.0786,
-          "projectionBeforeMatchup": 5.56
-        },
-        {
           "id": "13075",
           "sleeperId": "13075",
           "name": "Myles Price",
@@ -1865288,39 +1865237,6 @@
           "projectionWeek": 17,
           "matchupModifier": 1.15,
           "projectionBeforeMatchup": 1.88
-        },
-        {
-          "id": "8756",
-          "sleeperId": "8756",
-          "name": "Brandon Johnson",
-          "team": "PIT",
-          "pos": "WR",
-          "opp": "@ TEN",
-          "injury": "Healthy",
-          "projection": 2.14,
-          "floor": 0.0,
-          "ceiling": 5.2,
-          "boom": 18,
-          "bust": 36,
-          "confidence": 60,
-          "trend": 0.0,
-          "flexEligible": true,
-          "probabilityMethod": "empirical_position_residuals",
-          "sources": {
-            "customNflverseModel": 2.14
-          },
-          "model": {
-            "projection": 1.8581999999999999,
-            "weightedAverage": 1.9,
-            "recentAverage": 1.9,
-            "trend": 0.0,
-            "standardDeviation": 2.5,
-            "games": 1,
-            "method": "historical_position_model"
-          },
-          "projectionWeek": 17,
-          "matchupModifier": 1.15,
-          "projectionBeforeMatchup": 1.86
         },
         {
           "id": "6920",
@@ -1869988,6 +1869904,37 @@
             "customNflverseModel": 0.0
           },
           "model": {},
+          "projectionWeek": 17
+        },
+        {
+          "id": "8756",
+          "sleeperId": "8756",
+          "name": "Brandon Johnson",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 60,
+          "trend": 0.0,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 1.8581999999999999,
+            "weightedAverage": 1.9,
+            "recentAverage": 1.9,
+            "trend": 0.0,
+            "standardDeviation": 2.5,
+            "games": 1,
+            "method": "historical_position_model"
+          },
           "projectionWeek": 17
         },
         {
@@ -1893362,6 +1893309,29 @@
           "projectionWeek": 17
         },
         {
+          "id": "11068",
+          "sleeperId": "11068",
+          "name": "Mitch Tinsley",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 17
+        },
+        {
           "id": "13227",
           "sleeperId": "13227",
           "name": "Mitch Van Vooren",
@@ -1901047,6 +1901017,29 @@
           "projectionWeek": 17
         },
         {
+          "id": "13356",
+          "sleeperId": "13356",
+          "name": "Trebor Pe\u00f1a",
+          "team": "FA",
+          "pos": "WR",
+          "opp": "",
+          "injury": "FREE AGENT",
+          "projection": 0.0,
+          "floor": 0.0,
+          "ceiling": 0.0,
+          "boom": 0,
+          "bust": 100,
+          "confidence": 0,
+          "trend": null,
+          "flexEligible": true,
+          "probabilityMethod": "inactive_player",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {},
+          "projectionWeek": 17
+        },
+        {
           "id": "2752",
           "sleeperId": "2752",
           "name": "Trent Steelman",
@@ -1901390,6 +1901383,39 @@
           },
           "model": {},
           "projectionWeek": 17
+        },
+        {
+          "id": "8135",
+          "sleeperId": "8135",
+          "name": "Treylon Burks",
+          "team": "WAS",
+          "pos": "WR",
+          "opp": "@ JAX",
+          "injury": "Out",
+          "projection": 0.0,
+          "floor": 0,
+          "ceiling": 4.9,
+          "boom": 18,
+          "bust": 60,
+          "confidence": 95,
+          "trend": -0.28,
+          "flexEligible": true,
+          "probabilityMethod": "empirical_position_residuals",
+          "sources": {
+            "customNflverseModel": 0.0
+          },
+          "model": {
+            "projection": 6.537580714285714,
+            "weightedAverage": 6.825,
+            "recentAverage": 6.450000000000001,
+            "trend": -0.27857142857142764,
+            "standardDeviation": 4.67882769200027,
+            "games": 8,
+            "method": "historical_position_model"
+          },
+          "projectionWeek": 17,
+          "matchupModifier": 1.0786,
+          "projectionBeforeMatchup": 0.0
         },
         {
           "id": "13862",
@@ -1903116,7 +1903142,7 @@
           "team": "WAS",
           "pos": "WR",
           "opp": "@ JAX",
-          "injury": "Healthy",
+          "injury": "Out",
           "projection": null,
           "floor": null,
           "ceiling": null,
@@ -1903537,9 +1903563,9 @@
           "id": "13313",
           "sleeperId": "13313",
           "name": "Emmanuel Henderson Jr.",
-          "team": "SEA",
+          "team": "PHI",
           "pos": "WR",
-          "opp": "@ CAR",
+          "opp": "@ SF",
           "injury": "Healthy",
           "projection": null,
           "floor": null,
@@ -1904182,29 +1904208,6 @@
           "projectionWeek": 17
         },
         {
-          "id": "11068",
-          "sleeperId": "11068",
-          "name": "Mitch Tinsley",
-          "team": "CIN",
-          "pos": "WR",
-          "opp": "vs BAL",
-          "injury": "Healthy",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 17
-        },
-        {
           "id": "3050",
           "sleeperId": "3050",
           "name": "Myles White",
@@ -1904474,29 +1904477,6 @@
           "team": "CHI",
           "pos": "WR",
           "opp": "vs DET",
-          "injury": "Healthy",
-          "projection": null,
-          "floor": null,
-          "ceiling": null,
-          "boom": null,
-          "bust": null,
-          "confidence": 0,
-          "trend": null,
-          "flexEligible": true,
-          "probabilityMethod": "no_projection",
-          "sources": {
-            "customNflverseModel": null
-          },
-          "model": {},
-          "projectionWeek": 17
-        },
-        {
-          "id": "13356",
-          "sleeperId": "13356",
-          "name": "Trebor Pe\u00f1a",
-          "team": "JAX",
-          "pos": "WR",
-          "opp": "vs WAS",
           "injury": "Healthy",
           "projection": null,
           "floor": null,
@@ -1904895,9 +1904875,9 @@
               "canonicalName": "vikings dst",
               "proTeam": "MIN",
               "position": "DST",
-              "lineupSlotId": 20,
-              "lineupSlot": "BENCH",
-              "starter": false,
+              "lineupSlotId": 16,
+              "lineupSlot": "DST",
+              "starter": true,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 16,
@@ -1904948,9 +1904928,9 @@
               "canonicalName": "patrick mahomes",
               "proTeam": "KC",
               "position": "QB",
-              "lineupSlotId": 20,
-              "lineupSlot": "BENCH",
-              "starter": false,
+              "lineupSlotId": 0,
+              "lineupSlot": "QB",
+              "starter": true,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 0,
@@ -1905109,9 +1905089,9 @@
               "canonicalName": "bo nix",
               "proTeam": "DEN",
               "position": "QB",
-              "lineupSlotId": 0,
-              "lineupSlot": "QB",
-              "starter": true,
+              "lineupSlotId": 20,
+              "lineupSlot": "BENCH",
+              "starter": false,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 0,
@@ -1905135,9 +1905115,9 @@
               "canonicalName": "jets dst",
               "proTeam": "NYJ",
               "position": "DST",
-              "lineupSlotId": 16,
-              "lineupSlot": "DST",
-              "starter": true,
+              "lineupSlotId": 20,
+              "lineupSlot": "BENCH",
+              "starter": false,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 16,
@@ -1907663,7 +1907643,7 @@
               "lineupSlotId": 20,
               "lineupSlot": "BENCH",
               "starter": false,
-              "injuryStatus": "ACTIVE",
+              "injuryStatus": "QUESTIONABLE",
               "eligibleSlots": [
                 2,
                 3,
@@ -1907675,7 +1907655,7 @@
               "matchMethod": "exact_name",
               "matchConfidence": 0.99,
               "modelPlayerId": "12474",
-              "projection": 8.85,
+              "projection": 7.52,
               "boom": 18,
               "bust": 16,
               "confidence": 95
@@ -1908404,8 +1908384,8 @@
               "canonicalName": "jakobi meyers",
               "proTeam": "JAX",
               "position": "WR",
-              "lineupSlotId": 23,
-              "lineupSlot": "FLEX",
+              "lineupSlotId": 4,
+              "lineupSlot": "WR",
               "starter": true,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
@@ -1908566,9 +1908546,9 @@
               "canonicalName": "jeremiyah love",
               "proTeam": "ARI",
               "position": "RB",
-              "lineupSlotId": 20,
-              "lineupSlot": "BENCH",
-              "starter": false,
+              "lineupSlotId": 2,
+              "lineupSlot": "RB",
+              "starter": true,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 25,
@@ -1908624,9 +1908604,9 @@
               "canonicalName": "jacory croskey merritt",
               "proTeam": "WAS",
               "position": "RB",
-              "lineupSlotId": 2,
-              "lineupSlot": "RB",
-              "starter": true,
+              "lineupSlotId": 20,
+              "lineupSlot": "BENCH",
+              "starter": false,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 2,
@@ -1908652,9 +1908632,9 @@
               "canonicalName": "brenton strange",
               "proTeam": "JAX",
               "position": "TE",
-              "lineupSlotId": 20,
-              "lineupSlot": "BENCH",
-              "starter": false,
+              "lineupSlotId": 6,
+              "lineupSlot": "TE",
+              "starter": true,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 5,
@@ -1908708,8 +1908688,8 @@
               "canonicalName": "luther burden",
               "proTeam": "CHI",
               "position": "WR",
-              "lineupSlotId": 4,
-              "lineupSlot": "WR",
+              "lineupSlotId": 23,
+              "lineupSlot": "FLEX",
               "starter": true,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
@@ -1908819,9 +1908799,9 @@
               "canonicalName": "tommy tremble",
               "proTeam": "CAR",
               "position": "TE",
-              "lineupSlotId": 6,
-              "lineupSlot": "TE",
-              "starter": true,
+              "lineupSlotId": 20,
+              "lineupSlot": "BENCH",
+              "starter": false,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 5,
@@ -1914234,9 +1914214,9 @@
               "canonicalName": "zach charbonnet",
               "proTeam": "SEA",
               "position": "RB",
-              "lineupSlotId": 20,
-              "lineupSlot": "BENCH",
-              "starter": false,
+              "lineupSlotId": 2,
+              "lineupSlot": "RB",
+              "starter": true,
               "injuryStatus": "QUESTIONABLE",
               "eligibleSlots": [
                 2,
@@ -1914262,9 +1914242,9 @@
               "canonicalName": "vikings dst",
               "proTeam": "MIN",
               "position": "DST",
-              "lineupSlotId": 16,
-              "lineupSlot": "DST",
-              "starter": true,
+              "lineupSlotId": 20,
+              "lineupSlot": "BENCH",
+              "starter": false,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 16,
@@ -1914287,9 +1914267,9 @@
               "canonicalName": "jaguars dst",
               "proTeam": "JAX",
               "position": "DST",
-              "lineupSlotId": 20,
-              "lineupSlot": "BENCH",
-              "starter": false,
+              "lineupSlotId": 16,
+              "lineupSlot": "DST",
+              "starter": true,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 16,
@@ -1914528,34 +1914508,6 @@
               "confidence": 85
             },
             {
-              "espnId": "4372780",
-              "sleeperId": "7694",
-              "name": "Tommy Tremble",
-              "nameKey": "tommy tremble",
-              "canonicalName": "tommy tremble",
-              "proTeam": "CAR",
-              "position": "TE",
-              "lineupSlotId": 6,
-              "lineupSlot": "TE",
-              "starter": true,
-              "injuryStatus": "ACTIVE",
-              "eligibleSlots": [
-                5,
-                6,
-                23,
-                7,
-                20,
-                21
-              ],
-              "matchMethod": "exact_name",
-              "matchConfidence": 0.99,
-              "modelPlayerId": "7694",
-              "projection": 10.35,
-              "boom": 15,
-              "bust": 13,
-              "confidence": 95
-            },
-            {
               "espnId": "4241985",
               "sleeperId": "6806",
               "name": "J.K. Dobbins",
@@ -1914563,9 +1914515,9 @@
               "canonicalName": "j k dobbins",
               "proTeam": "JAX",
               "position": "RB",
-              "lineupSlotId": 2,
-              "lineupSlot": "RB",
-              "starter": true,
+              "lineupSlotId": 20,
+              "lineupSlot": "BENCH",
+              "starter": false,
               "injuryStatus": "ACTIVE",
               "eligibleSlots": [
                 2,
@@ -1914580,6 +1914532,34 @@
               "modelPlayerId": "6806",
               "projection": 6.12,
               "boom": 18,
+              "bust": 16,
+              "confidence": 95
+            },
+            {
+              "espnId": "3116164",
+              "sleeperId": "4993",
+              "name": "Mike Gesicki",
+              "nameKey": "mike gesicki",
+              "canonicalName": "mike gesicki",
+              "proTeam": "CIN",
+              "position": "TE",
+              "lineupSlotId": 6,
+              "lineupSlot": "TE",
+              "starter": true,
+              "injuryStatus": "ACTIVE",
+              "eligibleSlots": [
+                5,
+                6,
+                23,
+                7,
+                20,
+                21
+              ],
+              "matchMethod": "espn_id",
+              "matchConfidence": 1.0,
+              "modelPlayerId": "4993",
+              "projection": 4.97,
+              "boom": 15,
               "bust": 16,
               "confidence": 95
             }
@@ -1915414,7 +1915394,7 @@
               "lineupSlotId": 20,
               "lineupSlot": "BENCH",
               "starter": false,
-              "injuryStatus": "ACTIVE",
+              "injuryStatus": "QUESTIONABLE",
               "eligibleSlots": [
                 2,
                 3,
@@ -1915426,7 +1915406,7 @@
               "matchMethod": "exact_name",
               "matchConfidence": 0.99,
               "modelPlayerId": "12474",
-              "projection": 8.85,
+              "projection": 7.52,
               "boom": 18,
               "bust": 16,
               "confidence": 95
@@ -1917215,15 +1917195,15 @@
           "matchMethod": "exact_name",
           "matchConfidence": 0.99
         },
-        "7694": {
+        "6806": {
           "isRostered": true,
           "ownerTeamId": 8,
           "ownerTeamName": "Team 8",
           "isMyTeam": false,
-          "matchMethod": "exact_name",
-          "matchConfidence": 0.99
+          "matchMethod": "espn_id",
+          "matchConfidence": 1.0
         },
-        "6806": {
+        "4993": {
           "isRostered": true,
           "ownerTeamId": 8,
           "ownerTeamName": "Team 8",
